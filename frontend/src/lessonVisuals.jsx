@@ -5,6 +5,8 @@
 // classes (see `.lv` in index.css) that read the theme tokens, so every diagram
 // follows light / dark mode. A lesson section opts in with `"visual": "<key>"`.
 
+import { LESSON_ILLUSTRATIONS } from './lessonIllustrations'
+
 /* --------------------------------- helpers -------------------------------- */
 
 function T({ x, y, children, c = '', a = 'start', s = 13, w }) {
@@ -404,6 +406,7 @@ export const LESSON_VISUALS = {
   directions: { title: '圖解：三個方向與指路地圖', render: Directions },
   'pronoun-position': { title: '圖解：à + 人 → lui，放到動詞前面', render: PronounPosition },
   'trois-moi': { title: '圖解：je / me / moi 怎麼選', render: TroisMoi },
+  ...LESSON_ILLUSTRATIONS,
 }
 
 export default function LessonVisual({ id }) {

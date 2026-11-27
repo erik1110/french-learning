@@ -3820,7 +3820,7 @@ kbd {
   font-weight: 700;
   color: var(--text-2);
 }
-.lv-canvas svg {
+.lv-canvas > svg {
   display: block;
   width: 100%;
   max-width: 560px;
@@ -3829,6 +3829,7 @@ kbd {
   overflow: visible;
 }
 .lv text { fill: var(--text); font-family: var(--font); }
+.lv .t-ink { fill: var(--text); }
 .lv .t-muted { fill: var(--muted); }
 .lv .t-text2 { fill: var(--text-2); }
 .lv .t-brand { fill: var(--brand); }
@@ -3909,3 +3910,229 @@ kbd {
 }
 .qz-result.perfect { background: var(--success-soft); border-color: var(--success); }
 .qz-result-score { margin: 0; font-weight: 700; }
+
+/* ---------- Lessons: picture cards (lessonIllustrations.jsx) ---------- */
+.lv .il-fr { margin: 0; font-weight: 700; color: var(--text); line-height: 1.35; }
+.lv .il-zh { margin: 0; font-size: var(--fs-xs); color: var(--muted); line-height: 1.4; }
+.lv .il-tip { font-size: 0.68rem; color: var(--muted); }
+.lv .il-icon { font-size: 1.15rem; line-height: 1; }
+.lv .il-icon.big { font-size: 1.9rem; }
+.lv .il-icon.huge { font-size: 2.6rem; }
+.lv .il-note {
+  margin: var(--sp-3) 0 0;
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--warn-soft);
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  line-height: 1.6;
+}
+.lv .il-grid { display: grid; gap: var(--sp-2); }
+.lv .il-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lv .il-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lv .il-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lv .il-grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 760px) {
+  .lv .il-grid-4, .lv .il-grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .lv .il-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.lv .il-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: var(--sp-3) var(--sp-2);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  text-align: center;
+}
+.lv .il-card.alt { background: var(--brand-softer); border-color: color-mix(in srgb, var(--brand) 35%, var(--border)); }
+.lv .il-faces { display: flex; justify-content: center; margin-bottom: 2px; }
+.lv .il-faces .avatar + .avatar { margin-left: -12px; }
+.lv .avatar { color: var(--surface); flex: none; }
+
+/* coloured columns */
+.lv .il-col {
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--c, var(--border-strong));
+  background: var(--surface-2);
+}
+.lv .il-c-masc { --c: var(--masc); }
+.lv .il-c-fem { --c: var(--fem); }
+.lv .il-c-plural { --c: var(--warn); }
+.lv .il-c-city, .lv .il-c-vowel { --c: var(--success); }
+.lv .il-c-person { --c: var(--danger); }
+.lv .il-c-brand { --c: var(--brand); }
+.lv .il-c-ok { --c: var(--success); }
+.lv .il-c-warn { --c: var(--warn); }
+.lv .il-col-head { margin: 0; font-size: var(--fs-lg); font-weight: 800; color: var(--c, var(--text)); }
+.lv .il-list { list-style: none; margin: var(--sp-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.lv .il-list li { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: var(--fs-sm); }
+.lv .il-formula { margin: 0 0 6px; font-size: var(--fs-sm); color: var(--text-2); }
+.lv .il-formula b { color: var(--c); font-size: var(--fs-lg); }
+
+/* week, steps */
+.lv .il-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.lv .il-day {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: var(--sp-2) 2px;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.lv .il-day.weekend { background: var(--success-soft); border-color: color-mix(in srgb, var(--success) 40%, var(--border)); }
+.lv .il-day .il-fr { font-size: var(--fs-sm); }
+@media (max-width: 600px) {
+  .lv .il-week { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.lv .il-strip { display: flex; gap: 6px; margin-top: var(--sp-3); flex-wrap: wrap; }
+.lv .il-step {
+  flex: 1 1 0; min-width: 84px;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 6px 4px;
+  border-radius: var(--r-full);
+  background: var(--surface-3);
+  text-align: center;
+}
+.lv .il-step.now { background: var(--brand); }
+.lv .il-step.now .il-fr, .lv .il-step.now .il-zh { color: var(--brand-contrast); }
+
+/* seasons — fixed pastel tiles with dark text so they read in both themes */
+.lv .il-season {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: var(--sp-3) var(--sp-2);
+  border-radius: var(--r-md);
+  text-align: center;
+}
+.lv .il-season .il-fr { color: #1c2030; }
+.lv .il-season .il-zh { color: #4a5266; }
+.lv .il-season.winter { background: #dbe9fb; }
+.lv .il-season.spring { background: #fbe1ec; }
+.lv .il-season.summer { background: #fdf0c4; }
+.lv .il-season.autumn { background: #f8dcc4; }
+.lv .il-months { list-style: none; margin: 6px 0 0; padding: 0; font-size: var(--fs-sm); color: #2b3142; line-height: 1.6; }
+
+/* date order chips */
+.lv .il-order-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.lv .il-order-label { width: 36px; font-size: var(--fs-xs); color: var(--muted); font-weight: 700; }
+.lv .il-order-flip { margin: 6px 0 6px 42px; font-size: var(--fs-xs); color: var(--muted); }
+.lv .il-chip { padding: 6px 12px; border-radius: var(--r-full); font-weight: 700; border: 2px solid; }
+.lv .il-chip.c-y { border-color: var(--warn); background: var(--warn-soft); }
+.lv .il-chip.c-m { border-color: var(--success); background: var(--success-soft); }
+.lv .il-chip.c-d { border-color: var(--brand); background: var(--brand-soft); }
+.lv .il-chip.c-w { border-color: var(--fem); background: var(--fem-soft); }
+
+/* professions */
+.lv .il-pairs { display: flex; flex-direction: column; gap: 6px; }
+.lv .il-pair {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 18px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.lv .il-person { display: flex; align-items: center; gap: 8px; font-weight: 600; min-width: 0; }
+.lv .il-arrow { color: var(--muted); text-align: center; }
+.lv .il-rule { font-size: var(--fs-xs); color: var(--muted); white-space: nowrap; }
+.lv .il-end.masc { color: var(--masc); }
+.lv .il-end.fem { color: var(--fem); }
+@media (max-width: 600px) {
+  .lv .il-pair { grid-template-columns: minmax(0, 1fr) 12px minmax(0, 1fr); gap: 6px; padding: 6px 8px; font-size: 0.82rem; }
+  .lv .il-pair > .il-icon { display: none; }
+  .lv .il-pair .il-rule { grid-column: 1 / -1; }
+  .lv .il-person { gap: 6px; white-space: nowrap; }
+  .lv .il-person .avatar { width: 24px; height: 24px; }
+}
+
+/* likes scale: green → red */
+.lv .il-scale { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.lv .il-scale-step {
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  padding: var(--sp-2) 2px;
+  border-radius: var(--r-md);
+  text-align: center;
+  background: color-mix(in srgb, color-mix(in srgb, var(--danger) calc(var(--i) * 16.6%), var(--success)) 18%, var(--surface));
+}
+.lv .il-scale-step .il-fr { font-size: var(--fs-xs); }
+@media (max-width: 600px) {
+  .lv .il-scale { grid-template-columns: 1fr; }
+  .lv .il-scale-step { flex-direction: row; justify-content: flex-start; gap: 10px; padding: 6px 12px; }
+  .lv .il-scale-step .il-icon.big { font-size: 1.4rem; }
+  .lv .il-scale-step .il-fr { font-size: var(--fs-sm); }
+}
+
+/* restaurant scene */
+.lv .il-scene {
+  position: relative;
+  aspect-ratio: 400 / 220;
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+.lv .il-scene-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lv .il-scene-cast {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; justify-content: space-between;
+  padding: 0 14%;
+  height: 72%;
+}
+.lv .il-scene-char { height: 100%; width: auto; }
+.lv .il-bubble {
+  position: absolute; top: 6%;
+  max-width: 42%;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: #fff;
+  color: #1c2030;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  line-height: 1.35;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+.lv .il-bubble small { display: block; font-weight: 400; font-size: 0.72rem; color: #5a6275; }
+.lv .il-bubble.left { left: 4%; }
+.lv .il-bubble.right { right: 4%; }
+@media (max-width: 600px) {
+  .lv .il-scene-cast { height: 56%; padding: 0 16%; }
+  .lv .il-bubble { font-size: 0.7rem; padding: 4px 7px; max-width: 46%; top: 4%; }
+  .lv .il-bubble small { font-size: 0.62rem; }
+}
+
+/* clock */
+.lv .il-clock { display: block; width: 100%; max-width: 440px; margin: 0 auto; }
+
+/* day parts — fixed sky colours */
+.lv .il-day-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-radius: var(--r-md); overflow: hidden; }
+.lv .il-part { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: var(--sp-3) 2px; text-align: center; }
+.lv .il-part .il-fr { color: #1c2030; font-size: var(--fs-sm); }
+.lv .il-part .il-zh, .lv .il-part .il-tip { color: #3c4459; }
+.lv .il-part.morning { background: #ffe2b8; }
+.lv .il-part.noon { background: #fff3a6; }
+.lv .il-part.afternoon { background: #cfe6ff; }
+.lv .il-part.evening { background: #f6bfa6; }
+.lv .il-part.night { background: #2c3566; }
+.lv .il-part.night .il-fr { color: #f2f4ff; }
+.lv .il-part.night .il-zh, .lv .il-part.night .il-tip { color: #c5cbea; }
+
+/* c'est / il est */
+.lv .il-cest-head, .lv .il-cest-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+}
+.lv .il-cest-row { margin-top: 8px; }
+.lv .il-cest-who { display: flex; justify-content: center; }
+.lv .il-tag { font-size: var(--fs-xs); font-weight: 700; }
+.lv .il-tag.il-c-brand { color: var(--brand); }
+.lv .il-tag.il-c-ok { color: var(--success); }
+.lv .il-say { padding: 8px 12px; border-radius: 14px; font-weight: 700; }
+.lv .il-say.il-c-brand { background: var(--brand-soft); color: var(--brand); }
+.lv .il-say.il-c-ok { background: var(--success-soft); color: var(--success); }

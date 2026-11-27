@@ -45,7 +45,8 @@
             "fr": "Elles sont",
             "zh": "她們是"
           }
-        ]
+        ],
+        "visual": "etre-people"
       },
       {
         "heading": "實際造句練習",
@@ -270,7 +271,8 @@
             "fr": "dimanche",
             "zh": "星期日"
           }
-        ]
+        ],
+        "visual": "semaine"
       },
       {
         "heading": "相對的日子",
@@ -412,7 +414,8 @@
             "fr": "décembre",
             "zh": "十二月"
           }
-        ]
+        ],
+        "visual": "mois-saisons"
       }
     ],
     "points": [
@@ -595,7 +598,8 @@
             "fr": "à Taipei",
             "zh": "在台北（城市一律用 à）"
           }
-        ]
+        ],
+        "visual": "pays-prep"
       },
       {
         "heading": "完整句：認識・居住・國籍",
@@ -829,7 +833,8 @@
             "fr": "chanteur, chanteuse",
             "zh": "歌手（chanteur → chanteuse／singer）"
           }
-        ]
+        ],
+        "visual": "professions"
       },
       {
         "heading": "2. 陽性字尾 + e",
@@ -1173,7 +1178,8 @@
             "fr": "J'ai froid.",
             "zh": "我覺得冷。"
           }
-        ]
+        ],
+        "visual": "avoir-feelings"
       },
       {
         "heading": "心情表達",
@@ -1425,7 +1431,8 @@
             "fr": "Je déteste.",
             "zh": "我討厭。✖✖✖"
           }
-        ]
+        ],
+        "visual": "aimer-scale"
       },
       {
         "heading": "aimer + 定冠詞 + 名詞",
@@ -1753,7 +1760,8 @@
             "fr": "Je connais Taïwan. J'habite au Royaume-Uni, à Londres. Je suis taïwanais. Je suis ingénieur logiciel.",
             "zh": "我認識台灣。我住在英國倫敦。我是台灣人。我是軟體工程師。"
           }
-        ]
+        ],
+        "visual": "etre-people"
       }
     ],
     "points": [
@@ -2458,7 +2466,8 @@
             "fr": "C'est Jamie Oliver. Il est anglais. Il est cuisinier. C'est un cuisinier anglais.",
             "zh": "這是傑米奧利佛。他是英國人。他是廚師。"
           }
-        ]
+        ],
+        "visual": "cest-ilest"
       },
       {
         "heading": "職業的陰陽性",
@@ -2492,7 +2501,8 @@
             "fr": "écrivain, écrivaine",
             "zh": "作家（男／女）"
           }
-        ]
+        ],
+        "visual": "professions"
       },
       {
         "heading": "國籍的陰陽性",
@@ -2849,7 +2859,8 @@
             "fr": "C'est une rose. Elle est belle.",
             "zh": "指認：這是一朵玫瑰。描述：它很美。"
           }
-        ]
+        ],
+        "visual": "cest-ilest"
       },
       {
         "heading": "常見錯誤：不要說 Qui est-il ? Il est Peter.",
@@ -3096,7 +3107,8 @@
             "fr": "Je fais des exercices.",
             "zh": "我做運動／練習。"
           }
-        ]
+        ],
+        "visual": "faire-jouer"
       },
       {
         "heading": "JOUER + à → 遊戲、球類運動",
@@ -3573,7 +3585,8 @@
             "fr": "Je déteste le shopping.",
             "zh": "我討厭購物。（最討厭）"
           }
-        ]
+        ],
+        "visual": "aimer-scale"
       },
       {
         "heading": "主題一：LES BOISSONS 飲料",
@@ -3902,7 +3915,8 @@
             "fr": "Installez-vous ici.",
             "zh": "請坐這裡。（服務生）"
           }
-        ]
+        ],
+        "visual": "restaurant"
       },
       {
         "heading": "② 要菜單與點餐 — Demander la carte et commander",
@@ -4736,7 +4750,8 @@
             "fr": "為什麼小時要進位？",
             "zh": "因為 8:50 在法文的想法是「快到 9 點了，還差 10 分」，所以講的是 9 點不是 8 點。這跟中文「八點五十」的思路不一樣，要特別轉過來。"
           }
-        ]
+        ],
+        "visual": "horloge"
       },
       {
         "heading": "④ 完整示範：從 8 點走到 9 點（最重要的一張表）",
@@ -5151,7 +5166,8 @@
             "fr": "Bonne soirée !",
             "zh": "祝有美好的夜晚！（傍晚以後道別）"
           }
-        ]
+        ],
+        "visual": "journee"
       },
       {
         "heading": "② jour 還是 journée？matin 還是 matinée？",
@@ -5606,7 +5622,8 @@
             "fr": "Je travaille du lundi au vendredi.",
             "zh": "我週一到週五上班。← du... au... 表示範圍"
           }
-        ]
+        ],
+        "visual": "semaine"
       },
       {
         "heading": "③ lundi 還是 le lundi？差一個冠詞，意思完全不同",
@@ -5666,7 +5683,8 @@
             "fr": "au mois de mai",
             "zh": "在五月（比較正式的說法）"
           }
-        ]
+        ],
+        "visual": "mois-saisons"
       },
       {
         "heading": "⑤ 日期公式：le ＋ 日 ＋ 月（順序跟中文相反！）",
@@ -5696,7 +5714,8 @@
             "fr": "三個常見錯誤，不要這樣寫",
             "zh": "✗ le 17 de août（中間不加 de）｜✗ le dix-septième août（除了 1 號都用一般數字）｜✗ août 17、le 17 Août（順序不能顛倒，月份不大寫）"
           }
-        ]
+        ],
+        "visual": "date-order"
       },
       {
         "heading": "⑥ 問日期、答日期：三種問法配三種答法",
@@ -6414,7 +6433,8 @@
             "fr": "Il fait 30 degrés.",
             "zh": "有 30 度。"
           }
-        ]
+        ],
+        "visual": "meteo"
       },
       {
         "heading": "③ 無人稱動詞 — Il pleut / Il neige",
@@ -7019,7 +7039,8 @@
             "fr": "Je vais à Berlin.",
             "zh": "我去柏林。← 城市名前面不加冠詞，直接 à + 城市"
           }
-        ]
+        ],
+        "visual": "aller-a"
       },
       {
         "heading": "④ 陽性地點 — 用 au",
@@ -7482,7 +7503,8 @@
             "fr": "à Paris",
             "zh": "城市不分陰陽性，一律用 à：à Berlin、à Taipei。"
           }
-        ]
+        ],
+        "visual": "pays-prep"
       },
       {
         "heading": "② 常見國家一覽",
@@ -7590,7 +7612,8 @@
             "fr": "Tu y vas comment ?",
             "zh": "你要怎麼去？（問交通方式）"
           }
-        ]
+        ],
+        "visual": "transport"
       },
       {
         "heading": "④ 交通工具單字 — en 這一組",
@@ -8094,7 +8117,8 @@
             "fr": "le vélo",
             "zh": "10. 腳踏車（陽性，也可說 la bicyclette）"
           }
-        ]
+        ],
+        "visual": "transport"
       },
       {
         "heading": "⑤ 交通工具的陰陽性怎麼記",
