@@ -11,6 +11,7 @@ import {
   SpeakButton,
 } from '../ui'
 import { speakFrench } from '../speech'
+import LessonVisual from '../lessonVisuals'
 
 const WEEKDAY_LABELS = ['一', '二', '三', '四', '五', '六', '日']
 
@@ -441,6 +442,7 @@ export default function LessonsView({ route }) {
               <div key={i} className="conj-block">
                 <h3 className="conj-title">{sec.heading}</h3>
                 {sec.note && <p className="muted">{sec.note}</p>}
+                {sec.visual && <LessonVisual id={sec.visual} />}
                 <StudyItems items={sec.items} />
               </div>
             ))}

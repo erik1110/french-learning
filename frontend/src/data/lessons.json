@@ -8394,7 +8394,8 @@
             "fr": "這一課只教複合過去式",
             "zh": "imparfait 是下一個階段的內容，先把「事件、動作」用複合過去式講好就夠了。"
           }
-        ]
+        ],
+        "visual": "timeline-pc"
       },
       {
         "heading": "③ AVOIR 的六個人稱（助動詞第一步）",
@@ -8915,7 +8916,8 @@
             "fr": "revenir",
             "zh": "再回來（venir 家族）"
           }
-        ]
+        ],
+        "visual": "maison-etre"
       },
       {
         "heading": "③ 這 15 個動詞的過去分詞",
@@ -9019,7 +9021,8 @@
             "fr": "Nous sommes arrivés.",
             "zh": "我們到了。（一群人裡只要有一個男生就用陽性複數）"
           }
-        ]
+        ],
+        "visual": "accord-pp"
       },
       {
         "heading": "⑤ 一張表看懂 AVOIR 和 ÊTRE 的差別",
@@ -9605,7 +9608,8 @@
             "fr": "Je pars dans deux ans.",
             "zh": "我兩年後要走。（指未來的那個時間點）"
           }
-        ]
+        ],
+        "visual": "timeline-duree"
       },
       {
         "heading": "② PENDANT ＋ 一段時間（課堂重點一）",
@@ -12079,7 +12083,8 @@
             "fr": "J'ai travaillé pendant deux heures.",
             "zh": "我工作了兩小時。（已經做完了）"
           }
-        ]
+        ],
+        "visual": "timeline-duree"
       },
       {
         "heading": "⑤ 怎麼問「多久了？」",
@@ -12547,7 +12552,8 @@
             "fr": "Il y a trois ans que j'habite ici.",
             "zh": "★ 陷阱：加了 que 就變成「已經三年了」，事情還在繼續。"
           }
-        ]
+        ],
+        "visual": "timeline-duree"
       },
       {
         "heading": "④ ② DEPUIS ＋ 時間 ＝ 「從…到現在還在繼續」",
@@ -13375,7 +13381,8 @@
             "fr": "On peut compter les fois ou pas ?",
             "zh": "★ 判斷法：能不能回答「做了幾次」？可以數次數 → passé composé；在描述當時的樣子 → imparfait。"
           }
-        ]
+        ],
+        "visual": "timeline-pc"
       },
       {
         "heading": "③ ★ 現在式 vs 複合過去式 — 同一件事的兩種時態",
@@ -13501,7 +13508,8 @@
             "fr": "il est mort en 1978",
             "zh": "他 1978 年去世。（MOURIR 死亡 → mort，★ 最不規則的一個）"
           }
-        ]
+        ],
+        "visual": "maison-etre"
       },
       {
         "heading": "⑥ ★ 課堂練習 AVEC ÊTRE — 八題詳解",
@@ -14062,7 +14070,8 @@
             "fr": "Je me suis levé.",
             "zh": "代動詞（se lever…）的複合過去式也一律用 être"
           }
-        ]
+        ],
+        "visual": "maison-etre"
       },
       {
         "heading": "③ 例外：後面接受詞時改用 avoir",
@@ -14138,7 +14147,8 @@
             "fr": "Elle a mangé.",
             "zh": "★ 用 avoir 時過去分詞通常不變（不寫 mangée）"
           }
-        ]
+        ],
+        "visual": "accord-pp"
       },
       {
         "heading": "⑤ 發音：大多聽不出差別",
@@ -15286,7 +15296,8 @@
             "fr": "Ce monument, là-bas, c'est l'Opéra.",
             "zh": "那邊那座建築是歌劇院。（là-bas = 那邊）"
           }
-        ]
+        ],
+        "visual": "ce-ci-la"
       },
       {
         "heading": "③ 例句：Regarde !",
@@ -15710,7 +15721,8 @@
             "fr": "Celui-là, il parle trop !",
             "zh": "那傢伙話太多了！（指人，口語，有點不客氣）"
           }
-        ]
+        ],
+        "visual": "ce-ci-la"
       },
       {
         "heading": "④ celui de + 人 ＝ 某人的那個",
@@ -16042,7 +16054,8 @@
             "fr": "Mes parents et moi, nous…",
             "zh": "英文正式寫 my parents and I，法文一律用 moi"
           }
-        ]
+        ],
+        "visual": "trois-moi"
       },
       {
         "heading": "③ 用法 1：強調、對比",
@@ -16397,7 +16410,8 @@
             "fr": "Paul parle à Marie. → Paul lui parle.",
             "zh": "Paul 跟 Marie 說話 → Paul 跟她說話。"
           }
-        ]
+        ],
+        "visual": "pronoun-position"
       },
       {
         "heading": "② ★ lui 和 leur：不分男女",
@@ -16757,7 +16771,8 @@
             "fr": "tout droit",
             "zh": "直直地：droit [dʁwa]，t 不唸"
           }
-        ]
+        ],
+        "visual": "directions"
       },
       {
         "heading": "② 路上的地點",

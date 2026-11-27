@@ -3805,3 +3805,64 @@ kbd {
   border-color: var(--success);
   background: var(--success-soft);
 }
+
+/* ---------- Lessons: grammar diagram cards (lessonVisuals.jsx) ---------- */
+.lv {
+  margin: var(--sp-3) 0 var(--sp-4);
+  padding: var(--sp-3) var(--sp-3) var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.lv-title {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--text-2);
+}
+.lv-canvas svg {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+.lv text { fill: var(--text); font-family: var(--font); }
+.lv .t-muted { fill: var(--muted); }
+.lv .t-text2 { fill: var(--text-2); }
+.lv .t-brand { fill: var(--brand); }
+.lv .t-masc { fill: var(--masc); }
+.lv .t-fem { fill: var(--fem); }
+.lv .t-ok { fill: var(--success); }
+.lv .t-warn { fill: var(--warn); }
+.lv .t-danger { fill: var(--danger); }
+
+.lv .f-ink { fill: var(--text-2); }
+.lv .f-brand { fill: var(--brand); }
+.lv .f-masc { fill: var(--masc); }
+.lv .f-fem { fill: var(--fem); }
+.lv .f-ok { fill: var(--success); }
+.lv .f-warn { fill: var(--warn); }
+.lv .f-danger { fill: var(--danger); }
+.lv .f-muted { fill: var(--border-strong); }
+.lv .f-surface { fill: var(--surface); }
+.lv .f-surface2 { fill: var(--surface-2); }
+.lv .f-road { fill: var(--surface-3); }
+.lv .f-brand-soft { fill: var(--brand-soft); }
+.lv .f-ok-soft { fill: var(--success-soft); }
+.lv .f-warn-soft { fill: var(--warn-soft); }
+.lv .f-danger-soft { fill: var(--danger-soft); }
+
+.lv .s-ink { stroke: var(--text-2); }
+.lv .s-brand { stroke: var(--brand); }
+.lv .s-masc { stroke: var(--masc); }
+.lv .s-fem { stroke: var(--fem); }
+.lv .s-ok { stroke: var(--success); }
+.lv .s-warn { stroke: var(--warn); }
+.lv .s-danger { stroke: var(--danger); }
+.lv .s-muted { stroke: var(--border-strong); }
+@media (max-width: 600px) {
+  .lv { padding: var(--sp-2) 4px 4px; margin-left: -4px; margin-right: -4px; }
+  .lv-title { padding: 0 var(--sp-2); }
+}
