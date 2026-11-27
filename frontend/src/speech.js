@@ -105,6 +105,8 @@ export function isSpeaking() {
 export function cleanForSpeech(text) {
   return String(text)
     .replace(/[★☆✓✔✗✘❌✅⚠️]/g, ' ')
+    // emoji and flags would be read out by name ("car", "France flag")
+    .replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D]/gu, ' ')
     .replace(/\s*[→←↔⇒⇐⇔➜➔⟶⟵⇄⇆＝=＋+≈]\s*/g, ' \u0001 ') // \u0001 = long pause
     .replace(/\s*[／/|·・]\s*/g, ' \u0002 ') // \u0002 = short pause
     // A pause right after "..." or "." is already there; otherwise insert one.

@@ -5,7 +5,10 @@
 // classes (see `.lv` in index.css) that read the theme tokens, so every diagram
 // follows light / dark mode. A lesson section opts in with `"visual": "<key>"`.
 
+import { useEffect, useRef } from 'react'
 import { LESSON_ILLUSTRATIONS } from './lessonIllustrations'
+import { speakFrench } from './speech'
+import { frenchFromLine, hasFrench } from './ui'
 
 /* --------------------------------- helpers -------------------------------- */
 
@@ -409,14 +412,66 @@ export const LESSON_VISUALS = {
   ...LESSON_ILLUSTRATIONS,
 }
 
+// Everything in a picture that can carry French. Each match that really holds
+// French (not just a Chinese label) becomes tap-to-speak.
+const SPEAKABLE =
+  'text, .il-fr, .il-say, .il-list li, .il-chip, .il-bubble, .il-formula, .il-col-head, .il-person > span, .il-months li'
+
+function sayText(el) {
+  return frenchFromLine(el.textContent || '').trim()
+}
+
 export default function LessonVisual({ id }) {
   const v = LESSON_VISUALS[id]
+  const ref = useRef(null)
+
+  // Mark the speakable bits once the picture is drawn.
+  useEffect(() => {
+    const root = ref.current
+    if (!root) return
+    for (const el of root.querySelectorAll(SPEAKABLE)) {
+      const say = sayText(el)
+      if (!hasFrench(say)) continue
+      el.classList.add('lv-say')
+      el.setAttribute('data-say', say)
+      el.setAttribute('tabindex', '0')
+      el.setAttribute('role', 'button')
+      el.setAttribute('aria-label', `唸「${say}」`)
+    }
+  }, [id])
+
   if (!v) return null
   const Render = v.render
+
+  function play(el) {
+    speakFrench(el.getAttribute('data-say'))
+    el.classList.add('lv-playing')
+    setTimeout(() => el.classList.remove('lv-playing'), 900)
+  }
+
   return (
     <figure className="lv">
-      <figcaption className="lv-title">🖼️ {v.title}</figcaption>
-      <div className="lv-canvas" role="img" aria-label={v.title}>
+      <figcaption className="lv-title">
+        🖼️ {v.title}
+        <span className="lv-hint">🔊 點圖上的法文聽發音</span>
+      </figcaption>
+      <div
+        ref={ref}
+        className="lv-canvas"
+        role="group"
+        aria-label={v.title}
+        onClick={(e) => {
+          const el = e.target.closest?.('.lv-say')
+          if (el && ref.current?.contains(el)) play(el)
+        }}
+        onKeyDown={(e) => {
+          if (e.key !== 'Enter' && e.key !== ' ') return
+          const el = e.target.closest?.('.lv-say')
+          if (!el) return
+          e.preventDefault()
+          play(el)
+        }}
+      >
         <Render />
       </div>
     </figure>

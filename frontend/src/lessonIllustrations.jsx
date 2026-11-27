@@ -612,6 +612,376 @@ function CestIlEst() {
   )
 }
 
+/* ------------------------------ vocab picture grids ----------------------- */
+
+function vocabGrid(items, note) {
+  function VocabGrid() {
+    return (
+      <div>
+        <div className="il-grid il-grid-3">
+          {items.map(([icon, fr, zh]) => (
+            <div key={fr} className="il-card">
+              <span className="il-icon big">{icon}</span>
+              <p className="il-fr">{fr}</p>
+              <p className="il-zh">{zh}</p>
+            </div>
+          ))}
+        </div>
+        {note && <p className="il-note">{note}</p>}
+      </div>
+    )
+  }
+  return VocabGrid
+}
+
+const VocabBoissons = vocabGrid([
+  ['☕', 'le café', '咖啡'],
+  ['🍵', 'le thé', '茶'],
+  ['🧃', 'les jus de fruits', '果汁'],
+  ['💧', "l'eau", '水'],
+  ['🥤', 'le Coca', '可樂'],
+  ['🍫', 'le chocolat chaud', '熱巧克力'],
+])
+const VocabNourriture = vocabGrid([
+  ['🍜', 'les nouilles', '麵'],
+  ['🍕', 'la pizza', '披薩'],
+  ['🍰', 'les gâteaux', '蛋糕'],
+  ['🍎', 'les fruits', '水果'],
+  ['🐟', 'le poisson', '魚'],
+  ['🥩', 'la viande', '肉'],
+])
+const VocabLoisirs = vocabGrid([
+  ['🥾', 'la randonnée', '健行'],
+  ['🎬', 'le cinéma', '電影'],
+  ['✈️', 'les voyages', '旅行'],
+  ['🏅', 'le sport', '運動'],
+  ['🎤', 'le KTV', '唱 KTV'],
+  ['🛍️', 'le shopping', '逛街'],
+])
+const VocabSport = vocabGrid([
+  ['🏊', 'la natation', '游泳'],
+  ['⚾', 'le base-ball', '棒球'],
+  ['⚽', 'le football', '足球'],
+  ['🧘', 'le yoga', '瑜伽'],
+  ['💃', 'la danse', '跳舞'],
+  ['🏃', 'le jogging', '慢跑'],
+])
+const VocabMusique = vocabGrid([
+  ['🎷', 'le jazz', '爵士'],
+  ['🎻', 'le classique', '古典'],
+  ['🎭', "l'opéra", '歌劇'],
+  ['🎵', 'la pop', '流行'],
+  ['🎸', 'le rock', '搖滾'],
+  ['🎧', 'le hip-hop', '嘻哈'],
+])
+const VocabAnimaux = vocabGrid(
+  [
+    ['🐱', 'les chats', '貓'],
+    ['🐶', 'les chiens', '狗'],
+    ['🪳', 'les cafards', '蟑螂'],
+    ['🐍', 'les serpents', '蛇'],
+    ['🕷️', 'les araignées', '蜘蛛'],
+    ['🐰', 'les lapins', '兔子'],
+  ],
+  '💡 講「喜歡一類東西」用定冠詞：J\'aime les chats.（我喜歡貓）——不是 des chats。',
+)
+
+const VocabContenants = vocabGrid(
+  [
+    ['💧', "une bouteille d'eau", '一瓶水'],
+    ['🍷', 'un verre de vin', '一杯酒'],
+    ['☕', 'une tasse de café', '一杯咖啡'],
+    ['🥤', 'une canette de Coca', '一罐可樂'],
+    ['🐟', 'une boîte de thon', '一罐鮪魚'],
+    ['📦', 'un paquet de café', '一包咖啡'],
+    ['🫙', 'un pot de moutarde', '一罐芥末醬'],
+    ['🧈', 'une plaquette de beurre', '一塊奶油'],
+    ['🍓', 'une barquette de fraises', '一盒草莓'],
+    ['🍫', 'une tablette de chocolat', '一片巧克力'],
+    ['🥚', "une douzaine d'œufs", '一打蛋'],
+    ['🍞', 'une tranche de pain', '一片麵包'],
+  ],
+  '💡 容器、量詞後面一律接 de（母音前 d\'），不管原本是 du、de la 還是 des。',
+)
+
+/* ------------------------------ daily routine ----------------------------- */
+
+const ROUTINE = [
+  ['⏰', '6h30', 'Je me réveille.', '我醒來'],
+  ['🛏️', '7h', 'Je me lève.', '我起床'],
+  ['🚿', '7h10', 'Je prends une douche.', '我洗澡'],
+  ['🪥', '7h20', 'Je me brosse les dents.', '我刷牙'],
+  ['💇', '7h25', 'Je me coiffe.', '我梳頭'],
+  ['👔', '7h30', "Je m'habille.", '我穿衣服'],
+  ['🛌', '23h', 'Je me couche.', '我上床'],
+  ['😴', '23h30', "Je m'endors.", '我睡著'],
+]
+
+function Routine() {
+  return (
+    <div>
+      <ol className="il-routine">
+        {ROUTINE.map(([icon, h, fr, zh]) => (
+          <li key={fr} className="il-routine-step">
+            <span className="il-routine-time">{h}</span>
+            <span className="il-icon big">{icon}</span>
+            <span className="il-fr">{fr}</span>
+            <span className="il-zh">{zh}</span>
+          </li>
+        ))}
+      </ol>
+      <p className="il-note">
+        💡 反身代名詞跟著主詞變：je <b>me</b>、tu <b>te</b>、il <b>se</b>、nous <b>nous</b>、vous <b>vous</b>、ils <b>se</b>；母音前縮寫成 m'、t'、s'。
+      </p>
+    </div>
+  )
+}
+
+function ReflexifReciproque() {
+  return (
+    <div className="il-grid il-grid-2">
+      <div className="il-col il-c-brand il-center">
+        <p className="il-col-head">反身：對自己</p>
+        <div className="il-mirror">
+          <Avatar id="emma" size={56} />
+          <span className="il-loop">↻</span>
+          <span className="il-icon huge">🪞</span>
+        </div>
+        <p className="il-fr">Elle se regarde.</p>
+        <p className="il-zh">她看著自己</p>
+      </div>
+      <div className="il-col il-c-ok il-center">
+        <p className="il-col-head">相互：對彼此</p>
+        <div className="il-mirror">
+          <Avatar id="thomas" size={56} />
+          <span className="il-loop">⇄</span>
+          <Avatar id="julie" size={56} />
+        </div>
+        <p className="il-fr">Ils se regardent.</p>
+        <p className="il-zh">他們互相看著對方</p>
+      </div>
+    </div>
+  )
+}
+
+/* -------------------------------- quantities ------------------------------ */
+
+function QuantitesRule() {
+  const from = [
+    ['du', 'du sucre'],
+    ['de la', 'de la farine'],
+    ["de l'", "de l'eau"],
+    ['des', 'des pommes'],
+  ]
+  const to = [
+    ['⚖️', 'un kilo de sucre', '計量單位'],
+    ['📈', 'beaucoup de farine', '程度副詞'],
+    ['🚫', "pas d'eau", '量是零'],
+    ['🧺', 'un kilo de pommes', '計量單位'],
+  ]
+  return (
+    <div>
+      <div className="il-flow">
+        <div className="il-col il-c-warn">
+          <p className="il-col-head">不確定的量</p>
+          <ul className="il-list">
+            {from.map(([a, ex]) => (
+              <li key={a}>
+                <b className="il-art">{a}</b>
+                {ex}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="il-flow-arrow">
+          <span>有「量」</span>
+          <b>→ de</b>
+        </div>
+        <div className="il-col il-c-brand">
+          <p className="il-col-head">說出量來</p>
+          <ul className="il-list">
+            {to.map(([icon, ex, why]) => (
+              <li key={ex}>
+                <span className="il-icon">{icon}</span>
+                {ex}
+                <span className="il-zh">　{why}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <p className="il-note">💡 只要說出量（單位、多少、零），冠詞一律變成 de；母音前縮寫成 d'。例外：être 後面不變（Ce n'est pas du sucre）。</p>
+    </div>
+  )
+}
+
+/* ------------------------------ past participles -------------------------- */
+
+function Groupes() {
+  const g = [
+    { n: '①', head: '-er', pp: '-é', ex: 'parler → parlé', note: '最多、最規則（aller 除外）', cls: 'il-c-ok' },
+    { n: '②', head: '-ir（nous -issons）', pp: '-i', ex: 'finir → fini', note: 'nous finissons', cls: 'il-c-brand' },
+    { n: '③', head: '其他', pp: '不規則', ex: 'prendre → pris', note: 'venir → venu・faire → fait', cls: 'il-c-warn' },
+  ]
+  return (
+    <div className="il-grid il-grid-3">
+      {g.map((x) => (
+        <div key={x.n} className={`il-col ${x.cls} il-center`}>
+          <p className="il-big-num">{x.n}</p>
+          <p className="il-col-head">{x.head}</p>
+          <p className="il-formula">
+            過去分詞 <b>{x.pp}</b>
+          </p>
+          <p className="il-fr">{x.ex}</p>
+          <p className="il-zh">{x.note}</p>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function PpEndings() {
+  const buckets = [
+    { end: '-u', cls: 'il-c-brand', words: ['lu', 'vu', 'bu', 'pu', 'su', 'dû', 'cru', 'voulu', 'attendu', 'reçu', 'connu', 'venu', 'vécu'] },
+    { end: '-i / -is / -it', cls: 'il-c-ok', words: ['fini', 'choisi', 'pris', 'appris', 'compris', 'mis', 'dit', 'écrit', 'conduit'] },
+    { end: '其他', cls: 'il-c-warn', words: ['fait', 'été', 'eu', 'ouvert', 'offert', 'découvert', 'peint', 'craint'] },
+  ]
+  return (
+    <div className="il-grid il-grid-3">
+      {buckets.map((b) => (
+        <div key={b.end} className={`il-col ${b.cls}`}>
+          <p className="il-col-head">{b.end}</p>
+          <div className="il-bag">
+            {b.words.map((w) => (
+              <span key={w} className="il-chip il-chip-sm">{w}</span>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function PcSteps() {
+  const steps = [
+    { n: '1', q: '移動動詞或反身動詞？', yes: 'être', no: 'avoir', ex: 'Je suis allé / J\'ai mangé' },
+    { n: '2', q: '助動詞跟主詞變位', yes: 'je suis・tu es…', no: "j'ai・tu as…", ex: 'Elles sont… / Tu as…' },
+    { n: '3', q: '用 être？過去分詞要配合', yes: '+e / +s / +es', no: 'avoir 不變', ex: 'Elles sont arrivées.' },
+  ]
+  return (
+    <div className="il-steps">
+      {steps.map((s, i) => (
+        <div key={s.n} className="il-step-card">
+          <span className="il-step-num">{s.n}</span>
+          <div className="il-step-body">
+            <p className="il-step-q">{s.q}</p>
+            <p className="il-step-ans">
+              <span className="il-tag il-c-brand">是 → {s.yes}</span>
+              <span className="il-tag il-c-warn">否 → {s.no}</span>
+            </p>
+            <p className="il-fr">{s.ex}</p>
+          </div>
+          {i < steps.length - 1 && <span className="il-step-arrow">↓</span>}
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/* -------------------------- plaire / aller–venir -------------------------- */
+
+function Plaire() {
+  return (
+    <div className="il-plaire">
+      <div className="il-plaire-row">
+        <span className="il-order-label">中文</span>
+        <span className="il-who">
+          <Avatar id="player" size={40} />
+          <b>我</b>
+        </span>
+        <span className="il-arrow-big">→ 喜歡 →</span>
+        <span className="il-who">
+          <span className="il-icon huge">📕</span>
+          <b>這本書</b>
+        </span>
+      </div>
+      <div className="il-plaire-row">
+        <span className="il-order-label">法文</span>
+        <span className="il-who">
+          <span className="il-icon huge">📕</span>
+          <b className="il-fr">Ce livre</b>
+        </span>
+        <span className="il-arrow-big">→ me plaît →</span>
+        <span className="il-who">
+          <Avatar id="player" size={40} />
+          <b>（給）我</b>
+        </span>
+      </div>
+      <p className="il-fr il-center-text">Ce livre me plaît. ＝ J'aime ce livre.</p>
+      <p className="il-note">💡 plaire 的主詞是「被喜歡的東西」，動詞跟著它變：Ces livres me <b>plaisent</b>。</p>
+    </div>
+  )
+}
+
+function AllerVenir() {
+  return (
+    <div className="il-av">
+      <div className="il-av-row">
+        <span className="il-who">
+          <Avatar id="player" size={48} />
+          <b>我（說話者）</b>
+        </span>
+        <span className="il-av-arrow il-c-ok">
+          <span className="il-fr">Je viens chez toi.</span>
+          <span className="il-av-line">⟶</span>
+          <span className="il-zh">往「你」那邊 → venir</span>
+        </span>
+        <span className="il-who">
+          <Avatar id="lea" size={48} />
+          <b>你（聽話者）</b>
+        </span>
+      </div>
+      <div className="il-av-row">
+        <span className="il-who">
+          <Avatar id="player" size={48} />
+          <b>我</b>
+        </span>
+        <span className="il-av-arrow il-c-warn">
+          <span className="il-fr">Je vais à Paris.</span>
+          <span className="il-av-line">⟶</span>
+          <span className="il-zh">往別的地方 → aller</span>
+        </span>
+        <span className="il-who">
+          <span className="il-icon huge">🗼</span>
+          <b>巴黎</b>
+        </span>
+      </div>
+      <p className="il-note">💡 中文往對方那邊說「去」，法文要用 venir：我明天<b>去</b>你家 → Je <b>viens</b> chez toi demain.</p>
+    </div>
+  )
+}
+
+/* ------------------------------ date + time ------------------------------- */
+
+function OnEstIlEst() {
+  return (
+    <div className="il-grid il-grid-2">
+      <div className="il-col il-c-brand il-center">
+        <span className="il-icon huge">📅</span>
+        <p className="il-col-head">日期 → On est / Nous sommes</p>
+        <p className="il-fr">On est le mardi 1er septembre.</p>
+        <p className="il-zh">今天是 9 月 1 日星期二</p>
+      </div>
+      <div className="il-col il-c-warn il-center">
+        <span className="il-icon huge">🕖</span>
+        <p className="il-col-head">時間 → Il est</p>
+        <p className="il-fr">Il est dix-neuf heures vingt.</p>
+        <p className="il-zh">現在 19:20</p>
+      </div>
+    </div>
+  )
+}
+
 export const LESSON_ILLUSTRATIONS = {
   'etre-people': { title: '圖解：être 的九個人稱', render: EtrePeople },
   semaine: { title: '圖解：一週七天與前天、今天、後天', render: Semaine },
@@ -629,4 +999,20 @@ export const LESSON_ILLUSTRATIONS = {
   'aller-a': { title: '圖解：aller ＋ à 遇到冠詞要縮寫', render: AllerA },
   transport: { title: '圖解：en 坐進去，à 跨上去', render: Transport },
   'cest-ilest': { title: "圖解：C'est 還是 Il est？", render: CestIlEst },
+  'vocab-boissons': { title: '圖解：Les boissons 飲料', render: VocabBoissons },
+  'vocab-nourriture': { title: '圖解：La nourriture 食物', render: VocabNourriture },
+  'vocab-loisirs': { title: '圖解：Les loisirs 休閒', render: VocabLoisirs },
+  'vocab-sport': { title: '圖解：Le sport 運動', render: VocabSport },
+  'vocab-musique': { title: '圖解：La musique 音樂', render: VocabMusique },
+  'vocab-animaux': { title: '圖解：Les animaux 動物', render: VocabAnimaux },
+  'vocab-contenants': { title: '圖解：容器與量詞', render: VocabContenants },
+  routine: { title: '圖解：一天的作息（反身動詞）', render: Routine },
+  'reflexif-reciproque': { title: '圖解：反身 vs 相互', render: ReflexifReciproque },
+  'quantites-rule': { title: '圖解：有「量」，冠詞就變 de', render: QuantitesRule },
+  groupes: { title: '圖解：動詞三組與過去分詞', render: Groupes },
+  'pp-endings': { title: '圖解：過去分詞依字尾分類', render: PpEndings },
+  'pc-steps': { title: '圖解：複合過去式作答三步驟', render: PcSteps },
+  plaire: { title: '圖解：plaire 的順序跟中文相反', render: Plaire },
+  'aller-venir': { title: '圖解：aller 還是 venir？', render: AllerVenir },
+  'on-est-il-est': { title: '圖解：日期用 On est，時間用 Il est', render: OnEstIlEst },
 }

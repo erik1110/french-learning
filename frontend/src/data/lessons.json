@@ -1999,7 +1999,8 @@
             "fr": "le chocolat chaud",
             "zh": "熱可可"
           }
-        ]
+        ],
+        "visual": "vocab-boissons"
       },
       {
         "heading": "主題單字 2 · La nourriture 食物",
@@ -2028,7 +2029,8 @@
             "fr": "la viande",
             "zh": "肉"
           }
-        ]
+        ],
+        "visual": "vocab-nourriture"
       },
       {
         "heading": "主題單字 3 · Les loisirs 休閒",
@@ -2057,7 +2059,8 @@
             "fr": "le shopping",
             "zh": "購物"
           }
-        ]
+        ],
+        "visual": "vocab-loisirs"
       },
       {
         "heading": "主題單字 4 · Le sport 運動",
@@ -2086,7 +2089,8 @@
             "fr": "le jogging",
             "zh": "慢跑（也可說 la course à pied）"
           }
-        ]
+        ],
+        "visual": "vocab-sport"
       },
       {
         "heading": "主題單字 5 · La musique 音樂",
@@ -2115,7 +2119,8 @@
             "fr": "le hip-hop",
             "zh": "嘻哈"
           }
-        ]
+        ],
+        "visual": "vocab-musique"
       },
       {
         "heading": "主題單字 6 · Les animaux 動物",
@@ -2145,7 +2150,8 @@
             "fr": "les lapins",
             "zh": "兔子"
           }
-        ]
+        ],
+        "visual": "vocab-animaux"
       },
       {
         "heading": "用 ça 回答：j'aime ça / je déteste ça",
@@ -5974,7 +5980,8 @@
             "fr": "Nous sommes le 1er septembre.",
             "zh": "✗ Il est mardi. 是錯的 —— 日期不能用 il est，要用 on est／nous sommes／c'est。"
           }
-        ]
+        ],
+        "visual": "on-est-il-est"
       },
       {
         "heading": "② 一步一步組出完整句：「2026 年 9 月 1 日星期二 19:20」",
@@ -6106,7 +6113,8 @@
             "fr": "la semaine dernière",
             "zh": "上星期（le mois dernier 上個月）"
           }
-        ]
+        ],
+        "visual": "semaine"
       },
       {
         "heading": "⑥ 介係詞總表：什麼時候用 à / le / en / au",
@@ -6174,7 +6182,8 @@
             "fr": "Quelle est ta saison préférée ?",
             "zh": "你最喜歡哪個季節？"
           }
-        ]
+        ],
+        "visual": "mois-saisons"
       },
       {
         "heading": "⑧ 常見錯誤總整理",
@@ -9281,7 +9290,8 @@
             "fr": "第 3 步：過去分詞要不要配合？",
             "zh": "★ 用 être → 要（陰加 e、複加 s）；用 avoir → 不用，寫原形就好。"
           }
-        ]
+        ],
+        "visual": "pc-steps"
       },
       {
         "heading": "② 練習一 · AVEC ÊTRE（八題全部用 être）",
@@ -9319,7 +9329,8 @@
             "fr": "Samedi dernier, Elsa et sa sœur sont sorties en boîte.",
             "zh": "8.（sortir）上週六艾爾莎和她妹妹去夜店了。★ 兩個都是女生 → 陰性複數 sorties（加 es）。en boîte = 去夜店。"
           }
-        ]
+        ],
+        "visual": "accord-pp"
       },
       {
         "heading": "③ 練習二 · ÊTRE et AVOIR（混合題，要自己判斷）",
@@ -10272,7 +10283,8 @@
             "fr": "une dent",
             "zh": "一顆牙（複數 les dents，刷牙時用複數）"
           }
-        ]
+        ],
+        "visual": "routine"
       },
       {
         "heading": "⑥ ★ 老師特別標的陷阱：lever ≠ laver",
@@ -10616,7 +10628,8 @@
             "fr": "Nous nous aidons les uns les autres.",
             "zh": "我們互相幫助。（三人以上用 les uns les autres）"
           }
-        ]
+        ],
+        "visual": "reflexif-reciproque"
       },
       {
         "heading": "⑭ 相互動詞的過去式：一樣用 ÊTRE",
@@ -10994,7 +11007,8 @@
             "fr": "★ 不管原本是 du、de la 還是 des",
             "zh": "只要前面出現量詞，全部一視同仁變成 de。這就是為什麼叫「DE 取代它們」。"
           }
-        ]
+        ],
+        "visual": "quantites-rule"
       },
       {
         "heading": "④ 情況一：計量單位 — un kilo de, un verre de…",
@@ -11476,7 +11490,8 @@
             "fr": "un demi-litre de lait",
             "zh": "半公升牛奶"
           }
-        ]
+        ],
+        "visual": "vocab-contenants"
       },
       {
         "heading": "⑰ 容器量詞大全 — 包裝與盒裝",
@@ -14404,7 +14419,8 @@
             "fr": "第三組：其他（-ir、-re、-oir、aller）",
             "zh": "過去分詞不規則｜venir → venu"
           }
-        ]
+        ],
+        "visual": "groupes"
       },
       {
         "heading": "② 怎麼判斷 -ir 動詞是第二組還是第三組？",
@@ -14542,7 +14558,8 @@
             "fr": "vivre → vécu",
             "zh": "生活"
           }
-        ]
+        ],
+        "visual": "pp-endings"
       },
       {
         "heading": "⑤ 字尾 -i / -is / -it",
@@ -14929,7 +14946,8 @@
             "fr": "J'aime ce film. ≈ Ce film me plaît.",
             "zh": "aimer 和 plaire 意思接近，但主詞相反"
           }
-        ]
+        ],
+        "visual": "plaire"
       },
       {
         "heading": "④ avec plaisir（很樂意）與相關說法",
@@ -14997,7 +15015,8 @@
             "fr": "Ça m'a plu.",
             "zh": "我很喜歡。（plaire 的過去分詞 plu）"
           }
-        ]
+        ],
+        "visual": "meteo"
       },
       {
         "heading": "⑥ 課堂造句：他昨天晚上去你家",
@@ -15045,7 +15064,8 @@
             "fr": "J'arrive !",
             "zh": "我來了！（口語，往對方那邊）"
           }
-        ]
+        ],
+        "visual": "aller-venir"
       },
       {
         "heading": "⑧ 我已經住在倫敦一年 — depuis 還是 pendant？",
