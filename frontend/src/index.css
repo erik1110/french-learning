@@ -3866,3 +3866,46 @@ kbd {
   .lv { padding: var(--sp-2) 4px 4px; margin-left: -4px; margin-right: -4px; }
   .lv-title { padding: 0 var(--sp-2); }
 }
+
+/* ---------- Lessons: handout / drill / quiz tabs ---------- */
+.lesson-tabs {
+  margin: var(--sp-3) 0 var(--sp-4);
+  scroll-margin-top: 80px;
+}
+@media (max-width: 600px) {
+  .lesson-tabs .segmented { display: flex; flex-wrap: nowrap; width: 100%; }
+  .lesson-tabs .segment { flex: 1; justify-content: center; gap: 3px; padding: 7px 4px; white-space: nowrap; }
+  .lesson-tabs .segment-count { padding: 0 4px; }
+}
+.lesson-next-step {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  justify-content: flex-end;
+  margin-top: var(--sp-4);
+}
+.qz-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  font-size: var(--fs-sm);
+}
+.qz-bar .qz-ok { color: var(--success); }
+.qz-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--brand-softer);
+}
+.qz-result.perfect { background: var(--success-soft); border-color: var(--success); }
+.qz-result-score { margin: 0; font-weight: 700; }

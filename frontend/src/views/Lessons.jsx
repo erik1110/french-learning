@@ -224,8 +224,7 @@ function shuffled(options, answer, seedText) {
   return out
 }
 
-function QuizQuestion({ item, index, lessonId }) {
-  const [picked, setPicked] = useState(null)
+function QuizQuestion({ item, index, lessonId, picked, onPick }) {
   const options = useMemo(
     () => shuffled(item.options, item.answer, `${lessonId}:${index}`),
     [item, index, lessonId],
@@ -248,7 +247,7 @@ function QuizQuestion({ item, index, lessonId }) {
                 ? 'qz-opt wrong'
                 : 'qz-opt dim'
           return (
-            <button key={i} type="button" className={cls} disabled={answered} onClick={() => setPicked(i)}>
+            <button key={i} type="button" className={cls} disabled={answered} onClick={() => onPick(index, i, o.correct)}>
               <span className="qz-mark" aria-hidden="true">
                 {answered ? (o.correct ? '✓' : picked === i ? '✕' : '·') : String.fromCharCode(65 + i)}
               </span>
@@ -266,17 +265,87 @@ function QuizQuestion({ item, index, lessonId }) {
   )
 }
 
+const K_QUIZ_BEST = 'fl_lesson_quiz_best'
+
+function readBest() {
+  try {
+    return JSON.parse(localStorage.getItem(K_QUIZ_BEST) || '{}')
+  } catch {
+    return {}
+  }
+}
+
+function saveBest(id, score) {
+  try {
+    const all = readBest()
+    if ((all[id] ?? -1) < score) {
+      all[id] = score
+      localStorage.setItem(K_QUIZ_BEST, JSON.stringify(all))
+    }
+  } catch {
+    /* storage unavailable — ignore */
+  }
+}
+
 function LessonQuiz({ lesson }) {
-  // Remount every question when the lesson changes, so answers never carry over.
+  // answers[i] = { picked, correct } once question i is answered
+  const [answers, setAnswers] = useState({})
+  const [round, setRound] = useState(0)
+  const total = lesson.quiz.length
+  const done = Object.keys(answers).length
+  const correct = Object.values(answers).filter((a) => a.correct).length
+  const finished = done === total
+
+  function pick(qi, oi, isRight) {
+    setAnswers((prev) => {
+      if (prev[qi]) return prev
+      const next = { ...prev, [qi]: { picked: oi, correct: isRight } }
+      if (Object.keys(next).length === total) {
+        const score = Object.values(next).filter((a) => a.correct).length
+        saveBest(lesson.id, score)
+      }
+      return next
+    })
+  }
+
+  function retry() {
+    setAnswers({})
+    setRound((r) => r + 1)
+    document.querySelector('.lesson-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
+  const best = readBest()[lesson.id]
+
   return (
-    <div className="quiz-block" key={lesson.id}>
-      <h3 className="block-title">✏️ 牛刀小試</h3>
-      <p className="block-hint">{lesson.quiz.length} 題，點選項立刻看答案和詳解。</p>
-      <ol className="qz-list">
+    <div className="quiz-block">
+      <div className="qz-bar">
+        <span>
+          已作答 <b>{done}</b> / {total} · 答對 <b className="qz-ok">{correct}</b>
+        </span>
+        {best != null && <span className="muted">最佳紀錄 {best} / {total}</span>}
+      </div>
+      <ol className="qz-list" key={round}>
         {lesson.quiz.map((item, i) => (
-          <QuizQuestion key={i} item={item} index={i} lessonId={lesson.id} />
+          <QuizQuestion
+            key={i}
+            item={item}
+            index={i}
+            lessonId={lesson.id}
+            picked={answers[i]?.picked ?? null}
+            onPick={pick}
+          />
         ))}
       </ol>
+      {finished && (
+        <div className={correct === total ? 'qz-result perfect' : 'qz-result'}>
+          <p className="qz-result-score">
+            {correct === total ? '🎉 全對！' : correct >= total * 0.7 ? '👍 不錯！' : '💪 再複習一下講義'}　答對 {correct} / {total}
+          </p>
+          <button type="button" className="btn btn-sm" onClick={retry}>
+            🔄 重新作答
+          </button>
+        </div>
+      )}
     </div>
   )
 }
@@ -302,6 +371,16 @@ function LessonDrill({ lesson }) {
 export default function LessonsView({ route }) {
   const [view, setView] = useState('topics')
   const [reviewed, setReviewed] = useState(() => getReviewedLessons())
+  // Which part of the lesson is showing; kept when moving between lessons so
+  // you can quiz yourself lesson after lesson.
+  const [tab, setTab] = useState('notes')
+  const goTab = (key) => {
+    setTab(key)
+    // the buttons that call this sit at the bottom of a long handout
+    requestAnimationFrame(() =>
+      document.querySelector('.lesson-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+    )
+  }
   const toggleReviewed = (id) => setReviewed(new Set(toggleLessonReviewed(id)))
   const pick = (id) => {
     navigate(`/lessons/${encodeURIComponent(id)}`)
@@ -328,6 +407,9 @@ export default function LessonsView({ route }) {
   )
   const sameDay = lesson ? byDate[lesson.date] ?? [] : []
   const allLines = lesson ? lesson.sections.flatMap((s) => s.items.map((it) => it.fr)) : []
+  // fall back to the handout when this lesson has no drill / quiz
+  const shownTab =
+    (tab === 'drill' && !lesson?.drill?.length) || (tab === 'quiz' && !lesson?.quiz?.length) ? 'notes' : tab
 
   if (!lesson) {
     return <EmptyState icon="📅" title="還沒有上課紀錄" />
@@ -438,6 +520,21 @@ export default function LessonsView({ route }) {
               </div>
             </div>
 
+            <div className="lesson-tabs">
+              <Segmented
+                ariaLabel="這一課的內容"
+                options={[
+                  { key: 'notes', label: '📖 講義', count: lesson.sections.length },
+                  ...(lesson.drill?.length ? [{ key: 'drill', label: '🔊 發音練習', count: lesson.drill.length }] : []),
+                  ...(lesson.quiz?.length ? [{ key: 'quiz', label: '✏️ 牛刀小試', count: lesson.quiz.length }] : []),
+                ]}
+                value={shownTab}
+                onChange={setTab}
+              />
+            </div>
+
+            {shownTab === 'notes' && (
+            <>
             {lesson.sections.map((sec, i) => (
               <div key={i} className="conj-block">
                 <h3 className="conj-title">{sec.heading}</h3>
@@ -458,8 +555,23 @@ export default function LessonsView({ route }) {
               </div>
             )}
 
-            {lesson.drill?.length > 0 && <LessonDrill lesson={lesson} />}
-            {lesson.quiz?.length > 0 && <LessonQuiz lesson={lesson} />}
+            <div className="lesson-next-step">
+              {lesson.drill?.length > 0 && (
+                <button type="button" className="btn btn-sm" onClick={() => goTab('drill')}>
+                  🔊 去發音練習
+                </button>
+              )}
+              {lesson.quiz?.length > 0 && (
+                <button type="button" className="btn btn-sm btn-primary" onClick={() => goTab('quiz')}>
+                  ✏️ 讀完了，做牛刀小試
+                </button>
+              )}
+            </div>
+            </>
+            )}
+
+            {shownTab === 'drill' && <LessonDrill lesson={lesson} />}
+            {shownTab === 'quiz' && <LessonQuiz key={lesson.id} lesson={lesson} />}
 
             <TopicNav lesson={lesson} reviewed={reviewed} onToggle={toggleReviewed} onPick={pick} />
           </section>
