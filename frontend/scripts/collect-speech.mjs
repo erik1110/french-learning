@@ -25,12 +25,12 @@ const vite = await createServer({
 
 try {
   const load = (p) => vite.ssrLoadModule(p)
-  const store = await load('/src/store.js')
-  const ui = await load('/src/ui.jsx')
-  const speech = await load('/src/speech.js')
-  const { audioKey } = await load('/src/audioKey.js')
-  const { ZHUYIN } = await load('/src/pronunciation.js')
-  const { GLOSS } = await load('/src/dictionary.js')
+  const store = await load('/src/lib/store.js')
+  const text = await load('/src/lib/text.js')
+  const speech = await load('/src/lib/speech.js')
+  const { audioKey } = await load('/src/lib/audioKey.js')
+  const { ZHUYIN } = await load('/src/lib/pronunciation.js')
+  const { GLOSS } = await load('/src/lib/dictionary.js')
   const json = async (name) => (await load(`/src/data/${name}.json`)).default
 
   const raw = new Set()
@@ -39,8 +39,8 @@ try {
   }
   const addLine = (t) => {
     if (typeof t !== 'string') return
-    const fr = ui.frenchFromLine(t)
-    if (ui.hasFrench(fr)) add(fr)
+    const fr = text.frenchFromLine(t)
+    if (text.hasFrench(fr)) add(fr)
   }
 
   // Every string under one of these keys, anywhere in a data file.
@@ -75,7 +75,7 @@ try {
   const out = {}
   for (const t of raw) {
     const cleaned = speech.cleanForSpeech(t)
-    if (!ui.hasFrench(cleaned)) continue
+    if (!text.hasFrench(cleaned)) continue
     out[audioKey(cleaned)] = cleaned
   }
   const file = path.join(here, 'speech-texts.json')

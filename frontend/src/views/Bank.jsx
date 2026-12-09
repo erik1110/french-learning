@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
-import { deleteCustomCard, toggleUnfamiliar, updateCustomCard } from '../store'
-import { countsFor, dayKey, getSrs, masteryOf } from '../srs'
-import { navigate } from '../router'
-import { EmptyState, Flashcard, PageHeader, Segmented } from '../ui'
+import { deleteCustomCard, toggleUnfamiliar, updateCustomCard } from '../lib/store'
+import { countsFor, dayKey, getSrs, masteryOf } from '../lib/srs'
+import { navigate } from '../app/router'
+import { EmptyState, Flashcard, PageHeader, Segmented } from '../components'
 
 export default function BankView({ cards, reload }) {
   const [filter, setFilter] = useState('all')

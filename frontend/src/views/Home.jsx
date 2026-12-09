@@ -5,10 +5,10 @@ import {
   LESSONS,
   getDoneLessons,
   nextCourseLesson,
-} from '../store'
-import { countsFor, getGoal, getStreak, recentActivity, todayStats } from '../srs'
-import { navigate } from '../router'
-import { ProgressBar, ProgressRing, SearchField } from '../ui'
+} from '../lib/store'
+import { countsFor, getGoal, getStreak, recentActivity, todayStats } from '../lib/srs'
+import { navigate } from '../app/router'
+import { ProgressBar, ProgressRing, SearchField } from '../components'
 
 const SHORTCUTS = [
   { path: '/cards', icon: '📇', label: '單字卡', desc: 'A1–B1 主題單字' },

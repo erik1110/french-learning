@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LEVELS } from '../store'
-import { dayKey, getSrs, gradeCard } from '../srs'
-import { speakFrench } from '../speech'
-import { replaceQuery } from '../router'
-import { CopyButton, EmptyState, PageHeader, Segmented } from '../ui'
+import { LEVELS } from '../lib/store'
+import { dayKey, getSrs, gradeCard } from '../lib/srs'
+import { speakFrench } from '../lib/speech'
+import { replaceQuery } from '../app/router'
+import { CopyButton, EmptyState, PageHeader, Segmented } from '../components'
 
 const MODES = [
   { key: 'fr-zh', label: '法 → 中', hint: '看法文選中文' },

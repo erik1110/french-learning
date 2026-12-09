@@ -7,8 +7,8 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { speakFrench, stopSpeaking } from './speech'
-import REAL_WORLD from './data/realWorld.json'
+import { speakFrench, stopSpeaking } from '../lib/speech'
+import REAL_WORLD from '../data/realWorld.json'
 
 const SCRIPT_SRC = 'https://youglish.com/public/emb/widget.js'
 

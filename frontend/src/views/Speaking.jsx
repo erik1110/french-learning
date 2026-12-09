@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import speaking from '../data/speaking.json'
-import { navigate } from '../router'
-import { speakFrench } from '../speech'
-import { PageHeader, PlayAllButton, Segmented, SpeakButton, WordText } from '../ui'
+import { navigate } from '../app/router'
+import { speakFrench } from '../lib/speech'
+import { PageHeader, PlayAllButton, Segmented, SpeakButton, WordText } from '../components'
 
 const { coach, pairs, words, texts } = speaking
 const TAGS = [...new Set(words.map((w) => w.tag))]

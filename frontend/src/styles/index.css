@@ -1,0 +1,20 @@
+/* Global styles, split by area. Order matters: later files may override
+   earlier ones (responsive.css adjusts everything above it). */
+
+@import './base.css';
+@import './layout.css';
+@import './controls.css';
+@import './home.css';
+@import './flashcards.css';
+@import './study.css';
+@import './dialogues.css';
+@import './verbs.css';
+@import './course.css';
+@import './review.css';
+@import './quiz.css';
+@import './search.css';
+@import './responsive.css';
+@import './game.css';
+@import './lessons.css';
+@import './speaking.css';
+@import './real-voice.css';

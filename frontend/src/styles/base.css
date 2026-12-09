@@ -1,0 +1,173 @@
+/* =========================================================================
+   法文學習 — design system
+   Tokens first, then shell, then components. Every colour goes through a
+   token so light/dark mode is a single switch on <html data-theme>.
+   ========================================================================= */
+
+:root {
+  /* palette — light */
+  --brand: #2f56f0;
+  --brand-strong: #2444cc;
+  --brand-soft: #eaefff;
+  --brand-softer: #f4f7ff;
+  --brand-contrast: #ffffff;
+
+  --success: #12a06a;
+  --success-soft: #e6f7ef;
+  --warn: #d97706;
+  --warn-soft: #fef6e7;
+  --danger: #dc2f4b;
+  --danger-soft: #fdeaee;
+
+  --masc: #2563eb;
+  --masc-soft: #e3ecfe;
+  --fem: #c0267d;
+  --fem-soft: #fce8f3;
+
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --surface-2: #f7f8fc;
+  --surface-3: #eef1f8;
+  --border: #e3e7f0;
+  --border-strong: #cdd4e4;
+
+  --text: #171a23;
+  --text-2: #454d5f;
+  --muted: #6c7488;
+
+  /* type */
+  --font: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC",
+    "Microsoft JhengHei", system-ui, sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.85rem;
+  --fs-md: 0.95rem;
+  --fs-lg: 1.05rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.6rem;
+
+  /* space */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* shape */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 22px;
+  --r-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(16, 20, 32, 0.05), 0 1px 3px rgba(16, 20, 32, 0.04);
+  --shadow-md: 0 4px 14px rgba(16, 20, 32, 0.08);
+  --shadow-lg: 0 16px 40px rgba(16, 20, 32, 0.14);
+
+  --sidebar-w: 250px;
+  --ring: 0 0 0 3px color-mix(in srgb, var(--brand) 30%, transparent);
+
+  color-scheme: light;
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:root[data-theme='dark'] {
+  --brand: #7f9dff;
+  --brand-strong: #9ab1ff;
+  --brand-soft: #1c2440;
+  --brand-softer: #161c2e;
+  --brand-contrast: #0d101a;
+
+  --success: #35c48c;
+  --success-soft: #12291f;
+  --warn: #f0b357;
+  --warn-soft: #2c2314;
+  --danger: #ff6b83;
+  --danger-soft: #2f151c;
+
+  --masc: #7fa6ff;
+  --masc-soft: #1a2340;
+  --fem: #f07fbc;
+  --fem-soft: #331a2a;
+
+  --bg: #0d1016;
+  --surface: #151922;
+  --surface-2: #1b202b;
+  --surface-3: #232937;
+  --border: #272d3b;
+  --border-strong: #3b4356;
+
+  --text: #e9ebf2;
+  --text-2: #b3bacb;
+  --muted: #838da3;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 46px rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.35;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--brand) 25%, transparent);
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.35em;
+  padding: 1px 5px;
+  border: 1px solid var(--border-strong);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+.warn {
+  color: var(--danger);
+}

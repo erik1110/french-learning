@@ -10,9 +10,8 @@ import {
   getDoneLessons,
   toggleLessonDone,
   vocabFor,
-} from '../store'
-import { navigate } from '../router'
-import { speakFrenchSequence } from '../speech'
+} from '../lib/store'
+import { navigate } from '../app/router'
 import {
   DialogueLines,
   EmptyState,
@@ -23,7 +22,7 @@ import {
   ProgressBar,
   SpeakableItems,
   VocabItems,
-} from '../ui'
+} from '../components'
 
 const SECTION_BADGES = {
   teach: '🔤 發音教學',

@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LEVELS, categoriesFor, addCustomCard, deleteCustomCard, toggleUnfamiliar, updateCustomCard } from '../store'
-import { getCardState } from '../srs'
-import { replaceQuery } from '../router'
-import { EmptyState, Flashcard, PageHeader, SearchField, Segmented } from '../ui'
+import { LEVELS, categoriesFor, addCustomCard, deleteCustomCard, toggleUnfamiliar, updateCustomCard } from '../lib/store'
+import { getCardState } from '../lib/srs'
+import { replaceQuery } from '../app/router'
+import { EmptyState, Flashcard, PageHeader, SearchField, Segmented } from '../components'
 
 const PAGE = 48
 const VISIBLE_TAGS = 12

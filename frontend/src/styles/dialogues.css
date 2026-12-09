@@ -1,0 +1,96 @@
+/* =============================== dialogues ================================ */
+
+.dlg-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin-top: var(--sp-4);
+}
+.dlg-line {
+  display: flex;
+  gap: var(--sp-3);
+}
+.speaker {
+  flex: 0 0 auto;
+  min-width: 46px;
+  height: fit-content;
+  padding: 2px 8px;
+  border-radius: var(--r-sm);
+  background: var(--surface-3);
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+.dlg-text {
+  flex: 1;
+  min-width: 0;
+}
+.dlg-fr {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--fs-lg);
+}
+.dlg-zh {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+/* ============================ split list layout =========================== */
+
+.split {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: var(--sp-4);
+  align-items: start;
+}
+.split-list-wrap {
+  position: sticky;
+  top: 76px;
+}
+.split-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.split-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: var(--r-sm);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.split-item:hover {
+  background: var(--surface-2);
+}
+.split-item.active {
+  background: var(--brand-soft);
+}
+.split-item.active .split-item-title {
+  color: var(--brand);
+  font-weight: 600;
+}
+.split-item-title {
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+.split-item-sub {
+  font-size: var(--fs-xs);
+  color: var(--muted);
+}
+.split-main {
+  min-width: 0;
+}
+.split-main .panel {
+  margin-bottom: 0;
+}

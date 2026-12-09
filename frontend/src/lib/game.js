@@ -3,7 +3,7 @@
 //
 //   fl_game { xp, coins, scenes: { [sceneId]: { correct, total, stars, done } } }
 
-import gameData from './data/game.json'
+import gameData from '../data/game.json'
 
 const KEY = 'fl_game'
 

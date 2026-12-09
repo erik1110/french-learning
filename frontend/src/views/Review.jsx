@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LEVELS, toggleUnfamiliar } from '../store'
-import { GRADES, buildQueue, countsFor, getGoal, gradeCard, masteryOf, getCardState, todayStats } from '../srs'
-import { speakFrench } from '../speech'
-import { navigate, replaceQuery } from '../router'
+import { LEVELS, toggleUnfamiliar } from '../lib/store'
+import { GRADES, buildQueue, countsFor, getGoal, gradeCard, masteryOf, getCardState, todayStats } from '../lib/srs'
+import { speakFrench } from '../lib/speech'
+import { navigate, replaceQuery } from '../app/router'
 import {
   CopyButton,
   EmptyState,
@@ -11,7 +11,7 @@ import {
   ProgressBar,
   Segmented,
   genderInfo,
-} from '../ui'
+} from '../components'
 
 const SCOPES = [
   { key: 'bank', label: '⭐ 單字庫' },

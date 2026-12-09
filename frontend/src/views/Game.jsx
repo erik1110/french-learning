@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { SCENES, finishScene, gameStats, loadGame, starsFor } from '../game'
-import { navigate } from '../router'
-import { speakFrench, stopSpeaking } from '../speech'
-import Avatar, { Character } from '../avatars'
-import Scenery from '../scenery'
-import { PageHeader, SpeakButton } from '../ui'
+import { SCENES, finishScene, gameStats, loadGame, starsFor } from '../lib/game'
+import { navigate } from '../app/router'
+import { speakFrench, stopSpeaking } from '../lib/speech'
+import Avatar, { Character } from '../illustrations/avatars'
+import Scenery from '../illustrations/scenery'
+import { PageHeader, SpeakButton } from '../components'
 
 function Stars({ n, max = 3 }) {
   return (

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
-import { DIALOGUES, DIALOGUE_CATEGORIES } from '../store'
-import { navigate } from '../router'
+import { DIALOGUES, DIALOGUE_CATEGORIES } from '../lib/store'
+import { navigate } from '../app/router'
 import {
   DialogueLines,
   EmptyState,
@@ -9,7 +9,7 @@ import {
   PlayAllButton,
   SearchField,
   SpeakableItems,
-} from '../ui'
+} from '../components'
 
 export default function DialoguesView({ route }) {
   const [q, setQ] = useState('')

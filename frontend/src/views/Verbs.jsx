@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { VERBS, conjugate } from '../store'
-import { speakFrench } from '../speech'
-import { navigate } from '../router'
-import { ConjGrid, CopyButton, GrammarContent, PageHeader, SearchField } from '../ui'
+import { VERBS, conjugate } from '../lib/store'
+import { speakFrench } from '../lib/speech'
+import { navigate } from '../app/router'
+import { ConjGrid, CopyButton, GrammarContent, PageHeader, SearchField } from '../components'
 
 const VERB_GUIDE = [
   {

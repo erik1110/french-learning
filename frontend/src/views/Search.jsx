@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { conjugate, searchAll, toggleUnfamiliar } from '../store'
-import { navigate, replaceQuery } from '../router'
+import { conjugate, searchAll, toggleUnfamiliar } from '../lib/store'
+import { navigate, replaceQuery } from '../app/router'
 import {
   ConjGrid,
   DialogueLines,
@@ -12,7 +12,7 @@ import {
   SearchField,
   Segmented,
   SpeakableItems,
-} from '../ui'
+} from '../components'
 
 const SUGGESTIONS = ['國籍', '有', '游泳', '時間', '日期', '顏色', '家人', '點餐']
 const CARD_LIMIT = 18

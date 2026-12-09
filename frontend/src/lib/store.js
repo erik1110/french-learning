@@ -4,16 +4,16 @@
 //   time) — no API/server needed, so the site can be hosted statically.
 // • User data (word bank marks + custom cards) is stored in localStorage.
 
-import a1 from './data/a1.json'
-import a2 from './data/a2.json'
-import b1 from './data/b1.json'
-import grammarData from './data/grammar.json'
-import dialoguesData from './data/dialogues.json'
-import unitsData from './data/units.json'
-import verbsData from './data/verbs.json'
-import lessonsData from './data/lessons.json'
-import courseData from './data/course.json'
-import lessonTopicsData from './data/lessonTopics.json'
+import a1 from '../data/a1.json'
+import a2 from '../data/a2.json'
+import b1 from '../data/b1.json'
+import grammarData from '../data/grammar.json'
+import dialoguesData from '../data/dialogues.json'
+import unitsData from '../data/units.json'
+import verbsData from '../data/verbs.json'
+import lessonsData from '../data/lessons.json'
+import courseData from '../data/course.json'
+import lessonTopicsData from '../data/lessonTopics.json'
 
 export const LEVELS = ['A1', 'A2', 'B1']
 

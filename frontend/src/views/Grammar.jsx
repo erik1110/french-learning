@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
-import { GRAMMAR } from '../store'
-import { navigate } from '../router'
-import { EmptyState, GrammarBody, PageHeader, SearchField, Segmented } from '../ui'
+import { GRAMMAR } from '../lib/store'
+import { navigate } from '../app/router'
+import { EmptyState, GrammarBody, PageHeader, SearchField, Segmented } from '../components'
 
 const LEVELS = ['A1', 'A2']
 

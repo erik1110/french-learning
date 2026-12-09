@@ -1,18 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LESSONS, LESSON_TOPICS, getReviewedLessons, toggleLessonReviewed, topicOfLesson } from '../store'
-import { navigate } from '../router'
+import { LESSONS, LESSON_TOPICS, getReviewedLessons, toggleLessonReviewed, topicOfLesson } from '../lib/store'
+import { navigate } from '../app/router'
 import {
   EmptyState,
   PageHeader,
   PlayAllButton,
+  RealWorldBlock,
   SearchField,
   Segmented,
   StudyItems,
-  SpeakButton,
-} from '../ui'
-import { speakFrench } from '../speech'
-import { RealWorldBlock } from '../realVoice'
-import LessonVisual from '../lessonVisuals'
+} from '../components'
+import LessonVisual from '../illustrations/lessonVisuals'
 
 const WEEKDAY_LABELS = ['一', '二', '三', '四', '五', '六', '日']
 

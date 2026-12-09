@@ -36,16 +36,23 @@ for free on GitHub Pages (no backend or database required).
 french-learning/
 ├── frontend/                    React + Vite
 │   ├── src/
-│   │   ├── App.jsx              app shell: sidebar / bottom nav, top bar, settings
-│   │   ├── router.js            hash routing (#/cards?level=A1) — back button + shareable links
-│   │   ├── store.js             loads JSON data + localStorage + number generator + search
-│   │   ├── srs.js               spaced-repetition schedule, daily stats, study streak
-│   │   ├── theme.js             light / dark / follow-system colour scheme
-│   │   ├── speech.js            Web Speech API pronunciation (single line / whole sequence)
-│   │   ├── ui.jsx               shared components (flashcard, panels, progress, term lists…)
-│   │   ├── index.css            design tokens + all component styles (both themes)
+│   │   ├── main.jsx / App.jsx   entry point + app shell (sidebar, top bar, bottom nav)
+│   │   ├── app/                 shell pieces: hash router, theme, nav config, ⚙️ settings panel
+│   │   ├── lib/                 non-UI logic
+│   │   │   ├── store.js         loads JSON data + localStorage + number generator + search
+│   │   │   ├── srs.js           spaced-repetition schedule, daily stats, study streak
+│   │   │   ├── speech.js        playback: pre-recorded clips, Web Speech fallback
+│   │   │   ├── audioKey.js      phrase → clip file name (shared with scripts/)
+│   │   │   ├── text.js          pull the French out of mixed zh/fr lines
+│   │   │   └── game.js, dictionary.js, pronunciation.js
+│   │   ├── components/          shared UI, imported via '../components'
+│   │   │                        (Flashcard, study lists, word popup, layout, 🎬 RealVoice…)
+│   │   ├── illustrations/       hand-drawn avatars, scenery and lesson diagrams
 │   │   ├── views/               one file per section (Home, Course, Cards, Review, Quiz…)
-│   │   └── data/                JSON data: words, grammar, dialogues, themed units
+│   │   ├── styles/              CSS split by area; index.css sets the cascade order
+│   │   └── data/                JSON data: words, grammar, dialogues, lessons, units
+│   ├── scripts/                 collect-speech.mjs + gen_audio.py (see Regenerating audio)
+│   ├── public/audio/            pre-recorded neural-voice clips
 │   └── vite.config.js           base: './' (works under a GitHub Pages sub-path)
 └── .github/workflows/deploy.yml GitHub Actions: build and deploy to Pages automatically
 ```
@@ -92,9 +99,9 @@ and deploys it to Pages. You only need to do this once in the repo:
 - Words: `a1.json`, `a2.json`, `b1.json` — one file per level
   (fields: `french`, `translation`, `gender` (m/f/null), `partOfSpeech`, `tag`, `example`, `exampleTranslation`)
 - Grammar: `grammar.json` (`level`, `title`, `summary`, `content`, `orderIndex`, `examples[]`)
-- Verbs: `verbs.json` (`inf`, `zh`, `group`, `aux`, `pp`, `futureStem`, `present[6]`); passé composé and futur are derived in `store.js`
+- Verbs: `verbs.json` (`inf`, `zh`, `group`, `aux`, `pp`, `futureStem`, `present[6]`); passé composé and futur are derived in `lib/store.js`
 - Dialogues: `dialogues.json` (`category`, `title`, `scene`, `lines[]`, `keyPoints[]`)
-- Themed units: `units.json` (`title`, `intro`, `items[]`); numbers 0–100 are generated in `store.js`
+- Themed units: `units.json` (`title`, `intro`, `items[]`); numbers 0–100 are generated in `lib/store.js`
 - Learning path: `course.json` — stages containing lessons; lesson `sections[]` either carry
   their own `teach` items or reference existing content by `grammar` (level + orderIndex),
   `unit` (id), `dialogue` (title), or `vocab` (level + tag)

@@ -1,0 +1,53 @@
+/* =============================== conjugation ============================== */
+
+.conj-block {
+  margin-top: var(--sp-4);
+}
+.conj-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0 0 var(--sp-2);
+  color: var(--brand);
+  font-size: var(--fs-md);
+}
+.conj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--sp-2);
+}
+.conj-cell {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.conj-cell:hover {
+  border-color: var(--brand);
+  background: var(--brand-softer);
+}
+.conj-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 4px 9px 12px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: var(--fs-md);
+  cursor: pointer;
+}
+.guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--sp-4);
+}
+.guide-item h3 {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-md);
+  color: var(--brand);
+}

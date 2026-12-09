@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { UNITS, findUnit } from '../store'
-import { navigate } from '../router'
-import { PageHeader, PlayAllButton, StudyItems } from '../ui'
-import { SOUND_RULES } from '../pronunciation'
+import { UNITS, findUnit } from '../lib/store'
+import { navigate } from '../app/router'
+import { PageHeader, PlayAllButton, StudyItems } from '../components'
+import { SOUND_RULES } from '../lib/pronunciation'
 
 /** Collapsible cheat sheet: French spelling → the closest 注音 sound. */
 function SoundCard() {

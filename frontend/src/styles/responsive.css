@@ -1,0 +1,161 @@
+/* =============================== responsive =============================== */
+
+@media (max-width: 1024px) {
+  .split {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 60;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: var(--shadow-lg);
+  }
+  .sidebar.open {
+    transform: none;
+  }
+  .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: rgba(10, 12, 20, 0.5);
+  }
+  .menu-btn {
+    display: inline-flex;
+  }
+
+  .view {
+    padding-bottom: 96px;
+  }
+
+  .bottomnav {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    padding: 6px 2px calc(6px + env(safe-area-inset-bottom, 0px));
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border);
+  }
+  .bottomnav-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 5px 2px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .bottomnav-item.active {
+    color: var(--brand);
+  }
+  .bottomnav-icon {
+    position: relative;
+    font-size: 1.3rem;
+    line-height: 1.1;
+  }
+  .bottomnav-icon .dot {
+    position: absolute;
+    top: 0;
+    right: -3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--danger);
+  }
+  .bottomnav-label {
+    font-size: 0.68rem;
+  }
+
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .split-list-wrap {
+    position: static;
+  }
+  .split-list {
+    max-height: 240px;
+  }
+
+  .today-body {
+    justify-content: center;
+  }
+  .pager {
+    grid-template-columns: 1fr;
+  }
+  .pager-btn.primary {
+    text-align: left;
+  }
+}
+
+@media (max-width: 560px) {
+  .view {
+    padding-left: var(--sp-4);
+    padding-right: var(--sp-4);
+  }
+  .panel {
+    padding: var(--sp-4);
+  }
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  .term-grid,
+  .conj-grid {
+    grid-template-columns: 1fr;
+  }
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+  .scoreboard {
+    grid-template-columns: repeat(3, 1fr);
+    padding: var(--sp-2);
+  }
+  .page-head-actions,
+  .lesson-head-actions {
+    width: 100%;
+  }
+  .page-head-actions .btn,
+  .lesson-head-actions .btn {
+    flex: 1;
+  }
+  .grade {
+    padding: var(--sp-3) 4px;
+  }
+  .grade-hint {
+    display: none;
+  }
+  .segmented {
+    width: 100%;
+  }
+  .stat-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .sidebar,
+  .topbar,
+  .bottomnav {
+    display: none;
+  }
+}

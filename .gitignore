@@ -8,3 +8,6 @@ frontend/dist/
 
 # Python venv for scripts/gen_audio.py
 frontend/scripts/.venv/
+
+# Claude Code local settings
+.claude/

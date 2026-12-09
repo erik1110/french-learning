@@ -2,13 +2,13 @@
 //
 // Inline SVG, drawn in the same flat style as the Paris game scenery, so there
 // is no asset pipeline and they stay sharp at any size. Colours come from CSS
-// classes (see `.lv` in index.css) that read the theme tokens, so every diagram
+// classes (see `.lv` in styles/lessons.css) that read the theme tokens, so every diagram
 // follows light / dark mode. A lesson section opts in with `"visual": "<key>"`.
 
 import { useEffect, useRef } from 'react'
 import { LESSON_ILLUSTRATIONS } from './lessonIllustrations'
-import { speakFrench } from './speech'
-import { frenchFromLine, hasFrench } from './ui'
+import { speakFrench } from '../lib/speech'
+import { frenchFromLine, hasFrench } from '../lib/text'
 
 /* --------------------------------- helpers -------------------------------- */
 
