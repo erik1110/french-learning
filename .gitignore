@@ -5,3 +5,6 @@ frontend/dist/
 # Misc
 .DS_Store
 *.log
+
+# Python venv for scripts/gen_audio.py
+frontend/scripts/.venv/

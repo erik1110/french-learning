@@ -1,11 +1,19 @@
-// Pronounce French text using the browser's built-in SpeechSynthesis API.
-// No backend, no API key — works offline in modern browsers.
+// Pronounce French text.
 //
-// Playback rate (speed) and voice (音色) are user-configurable and persisted
-// in localStorage so the choice survives reloads.
+// Two sources:
+//   natural — clips pre-recorded with a neural voice (public/audio, made by
+//             scripts/gen_audio.py). Used whenever a clip exists for the text.
+//   system  — the browser's built-in SpeechSynthesis voice. Always the
+//             fallback for phrases that have no clip (e.g. custom cards).
+//
+// Playback rate (speed), source and voice (音色) are user-configurable and
+// persisted in localStorage so the choice survives reloads.
+
+import { audioKey, audioPath } from './audioKey.js'
 
 const K_RATE = 'fl_speech_rate'
 const K_VOICE = 'fl_speech_voice' // stores voiceURI
+const K_SOURCE = 'fl_speech_source' // 'natural' | 'system'
 
 const DEFAULT_RATE = 0.8 // slower by default, easier for learners
 
@@ -67,8 +75,21 @@ function resolveVoice() {
   return voices[0] || null
 }
 
+/** 'natural' (pre-recorded neural voice, default) or 'system' (browser voice). */
+export function getSource() {
+  return read(K_SOURCE, 'natural') === 'system' ? 'system' : 'natural'
+}
+
+export function setSource(source) {
+  write(K_SOURCE, source === 'system' ? 'system' : 'natural')
+}
+
 export function isSpeechSupported() {
   return typeof window !== 'undefined' && 'speechSynthesis' in window
+}
+
+function canPlayAudio() {
+  return typeof window !== 'undefined' && typeof Audio !== 'undefined'
 }
 
 // --- playback state, so the UI can show "playing" and offer a stop button ---
@@ -118,46 +139,122 @@ export function cleanForSpeech(text) {
     .trim()
 }
 
-function buildUtterance(text) {
+function buildUtterance(text, onDone) {
   const voice = resolveVoice()
-  const utterance = new SpeechSynthesisUtterance(cleanForSpeech(text))
+  const utterance = new SpeechSynthesisUtterance(text)
   utterance.lang = voice?.lang || 'fr-FR'
   if (voice) utterance.voice = voice
   utterance.rate = getRate()
-  const done = () => {
-    queued = Math.max(0, queued - 1)
-    notify()
-  }
-  utterance.onend = done
-  utterance.onerror = done
+  utterance.onend = onDone
+  utterance.onerror = onDone
   return utterance
+}
+
+// --- pre-recorded clips ---
+const BASE = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || './'
+const missing = new Set() // keys whose clip failed to load: go straight to the system voice
+let audio = null
+let run = 0 // bumped on every new request; stale callbacks compare against it
+
+/**
+ * Clips were recorded at a natural pace, and the slider's default (0.8) was
+ * tuned for the robotic system voice — so 0.8 means "as recorded" here.
+ */
+function clipRate() {
+  return Math.min(2, Math.max(0.5, getRate() / DEFAULT_RATE))
+}
+
+function speakWithSystem(text, onDone) {
+  if (!isSpeechSupported()) return onDone()
+  window.speechSynthesis.speak(buildUtterance(text, onDone))
+}
+
+/** Say one line, then call onDone exactly once (unless a newer request took over). */
+function playLine(raw, token, onDone) {
+  const text = cleanForSpeech(raw)
+  let finished = false
+  const done = () => {
+    if (finished || token !== run) return
+    finished = true
+    onDone()
+  }
+  if (!text) return done()
+
+  const key = audioKey(text)
+  if (getSource() !== 'natural' || !canPlayAudio() || missing.has(key)) {
+    return speakWithSystem(text, done)
+  }
+
+  if (!audio) audio = new Audio()
+  const el = audio
+  let fellBack = false
+  const fallback = () => {
+    if (fellBack || token !== run) return
+    fellBack = true
+    missing.add(key)
+    speakWithSystem(text, done)
+  }
+  el.onended = done
+  el.onerror = fallback
+  el.src = `${BASE}${audioPath(key)}`
+  el.preservesPitch = true
+  el.playbackRate = clipRate()
+  el.defaultPlaybackRate = clipRate()
+  el.play().catch((e) => {
+    // AbortError = interrupted by a newer request; anything else → system voice
+    if (e?.name !== 'AbortError') fallback()
+  })
+}
+
+function halt() {
+  run++
+  if (audio) {
+    audio.onended = null
+    audio.onerror = null
+    audio.pause()
+  }
+  if (isSpeechSupported()) window.speechSynthesis.cancel()
+}
+
+function finishOne() {
+  queued = Math.max(0, queued - 1)
+  if (queued === 0) sequence = false
+  notify()
 }
 
 /** Speak a single French string, cancelling anything already playing. */
 export function speakFrench(text) {
-  if (!isSpeechSupported() || !text) return
-  window.speechSynthesis.cancel()
+  if (!text || (!isSpeechSupported() && !canPlayAudio())) return
+  halt()
+  const token = run
   queued = 1
   sequence = false
   notify()
-  window.speechSynthesis.speak(buildUtterance(text))
+  playLine(text, token, finishOne)
 }
 
 /** Speak several French lines back-to-back (used to play a whole dialogue). */
 export function speakFrenchSequence(texts) {
-  if (!isSpeechSupported()) return
-  window.speechSynthesis.cancel()
+  if (!isSpeechSupported() && !canPlayAudio()) return
+  halt()
+  const token = run
   const lines = texts.filter(Boolean)
   queued = lines.length
   sequence = true
   notify()
-  lines.forEach((t) => window.speechSynthesis.speak(buildUtterance(t)))
+  const next = (i) => {
+    if (i >= lines.length || token !== run) return
+    playLine(lines[i], token, () => {
+      finishOne()
+      next(i + 1)
+    })
+  }
+  next(0)
 }
 
 /** Stop any ongoing speech. */
 export function stopSpeaking() {
-  if (!isSpeechSupported()) return
-  window.speechSynthesis.cancel()
+  halt()
   queued = 0
   sequence = false
   notify()

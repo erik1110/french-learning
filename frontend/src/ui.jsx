@@ -6,6 +6,7 @@ import { genderOf, hintsFor, isSentence, zhuyinFor } from './pronunciation'
 import { lookup } from './dictionary'
 import { getCardState, masteryOf } from './srs'
 import { bankedWord, toggleWordInBank } from './store'
+import { RealVoiceButton } from './realVoice'
 
 /* ------------------------------ speech helpers ---------------------------- */
 
@@ -348,6 +349,7 @@ export function Flashcard({ card, onToggleUnfamiliar, onDelete, onSave, autoFlip
             🔊 例句
           </button>
         )}
+        <RealVoiceButton text={card.french} label="🎬" className="speak icon-action" title={`聽法國人在影片裡怎麼說「${card.french}」`} />
         {/* one button — the action bar is too narrow on phones for two */}
         <CopyButton
           text={card.example ? `${card.french}\n${card.example}` : card.french}
@@ -570,6 +572,7 @@ function Word({ raw }) {
             >
               🔊
             </button>
+            <RealVoiceButton text={entry.word} label="🎬" className="w-pop-play rv-pop" />
             <button
               type="button"
               className={starred ? 'w-pop-star on' : 'w-pop-star'}

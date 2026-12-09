@@ -6,9 +6,11 @@ import { THEMES, useTheme } from './theme'
 import {
   getFrenchVoices,
   getRate,
+  getSource,
   getVoiceURI,
   isSpeechSupported,
   setRate as persistRate,
+  setSource as persistSource,
   setVoiceURI as persistVoiceURI,
   speakFrench,
   stopSpeaking,
@@ -79,6 +81,7 @@ function SettingsPanel({ onClose }) {
   const [voices, setVoices] = useState([])
   const [voiceURI, setVoiceURIState] = useState(getVoiceURI())
   const [rate, setRateState] = useState(getRate())
+  const [source, setSourceState] = useState(getSource())
   const [goal, setGoalState] = useState(getGoal())
 
   useEffect(() => {
@@ -150,7 +153,33 @@ function SettingsPanel({ onClose }) {
           </div>
 
           <div className="settings-row">
-            <span className="settings-label">音色</span>
+            <span className="settings-label">發音</span>
+            <div className="segmented compact">
+              {[
+                ['natural', '🎙️ 自然語音'],
+                ['system', '🤖 系統語音'],
+              ].map(([key, label]) => (
+                <button
+                  key={key}
+                  type="button"
+                  className={source === key ? 'segment active' : 'segment'}
+                  aria-pressed={source === key}
+                  onClick={() => {
+                    setSourceState(key)
+                    persistSource(key)
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+          {source === 'natural' && (
+            <p className="muted">預先錄好的神經網路語音，接近真人；沒錄到的句子（例如自己新增的卡片）會自動改用系統語音。</p>
+          )}
+
+          <div className="settings-row">
+            <span className="settings-label">{source === 'natural' ? '備用音色' : '音色'}</span>
             <select
               value={voiceURI}
               onChange={(e) => {

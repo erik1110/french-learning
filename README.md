@@ -6,7 +6,7 @@ repetition, grammar lessons, themed units, and situational dialogues. It is a
 for free on GitHub Pages (no backend or database required).
 
 - **Frontend:** React 18 + Vite (reads bundled JSON data)
-- **Pronunciation:** the browser's built-in Web Speech API (free, no API key)
+- **Pronunciation:** pre-recorded neural-voice clips in `frontend/public/audio` (see *Regenerating audio*), falling back to the browser's Web Speech API for anything without a clip; 🎬 buttons open real native-speaker clips via YouGlish
 - **Personal data:** word bank, custom cards, review schedule, course progress and
   settings all live in the browser's **localStorage**
 - **Every view has its own URL** (`#/cards?level=A1&tag=動物`), so the back button,
@@ -64,6 +64,22 @@ Build the static site:
 npm run build    # output in frontend/dist/
 npm run preview  # preview the build locally
 ```
+
+## Regenerating audio
+
+Every phrase the site can speak is recorded once with a neural French voice
+(edge-tts, `fr-FR-YvetteNeural`). After adding or editing content:
+
+```bash
+cd frontend
+python3 -m venv scripts/.venv && scripts/.venv/bin/pip install edge-tts   # once
+node scripts/collect-speech.mjs          # list phrases → scripts/speech-texts.json
+scripts/.venv/bin/python scripts/gen_audio.py --prune   # record only new ones
+```
+
+Phrases without a clip still play through the browser voice, so this can be
+run whenever convenient. Per-lesson 🌍「本課在真實世界」phrases live in
+`src/data/realWorld.json`, keyed by lesson id.
 
 ## Deploy to GitHub Pages
 

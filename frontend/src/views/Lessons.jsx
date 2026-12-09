@@ -11,6 +11,7 @@ import {
   SpeakButton,
 } from '../ui'
 import { speakFrench } from '../speech'
+import { RealWorldBlock } from '../realVoice'
 import LessonVisual from '../lessonVisuals'
 
 const WEEKDAY_LABELS = ['一', '二', '三', '四', '五', '六', '日']
@@ -554,6 +555,8 @@ export default function LessonsView({ route }) {
                 </ul>
               </div>
             )}
+
+            <RealWorldBlock lessonId={lesson.id} />
 
             <div className="lesson-next-step">
               {lesson.drill?.length > 0 && (

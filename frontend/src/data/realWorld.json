@@ -1,0 +1,349 @@
+{
+  "etre": {
+    "phrases": [
+      { "fr": "je suis", "zh": "我是" },
+      { "fr": "vous êtes", "zh": "您是／你們是" },
+      { "fr": "nous sommes", "zh": "我們是" },
+      { "fr": "ils sont", "zh": "他們是" }
+    ],
+    "search": "se présenter"
+  },
+  "la-date": {
+    "phrases": [
+      { "fr": "on est le combien", "zh": "今天幾號？" },
+      { "fr": "le premier janvier", "zh": "一月一日" },
+      { "fr": "au mois de mai", "zh": "在五月" }
+    ],
+    "search": "la date"
+  },
+  "pays-nationalite": {
+    "phrases": [
+      { "fr": "je viens de", "zh": "我來自…" },
+      { "fr": "j'habite à Paris", "zh": "我住在巴黎" },
+      { "fr": "aux États-Unis", "zh": "在美國" },
+      { "fr": "il est français", "zh": "他是法國人" }
+    ],
+    "search": "d'où viens-tu"
+  },
+  "professions": {
+    "phrases": [
+      { "fr": "qu'est-ce que vous faites dans la vie", "zh": "您是做什麼的？" },
+      { "fr": "je travaille comme", "zh": "我的工作是…" },
+      { "fr": "je suis étudiant", "zh": "我是學生" }
+    ],
+    "search": "métier"
+  },
+  "avoir-possession": {
+    "phrases": [
+      { "fr": "j'ai faim", "zh": "我餓了" },
+      { "fr": "j'ai besoin de", "zh": "我需要…" },
+      { "fr": "il y a", "zh": "有…" },
+      { "fr": "j'ai vingt ans", "zh": "我二十歲" }
+    ],
+    "search": "avoir"
+  },
+  "aimer-gouts": {
+    "phrases": [
+      { "fr": "j'adore", "zh": "我超愛" },
+      { "fr": "j'aime bien", "zh": "我滿喜歡" },
+      { "fr": "je déteste", "zh": "我討厭" }
+    ],
+    "search": "qu'est-ce que tu aimes"
+  },
+  "self-intro-questions": {
+    "phrases": [
+      { "fr": "tu as quel âge", "zh": "你幾歲？" },
+      { "fr": "tu fais quoi dans la vie", "zh": "你是做什麼的？" },
+      { "fr": "tu viens d'où", "zh": "你從哪裡來？" }
+    ],
+    "search": "se présenter"
+  },
+  "aimer-themes-ca-preferer": {
+    "phrases": [
+      { "fr": "je préfère", "zh": "我比較喜歡" },
+      { "fr": "ça me plaît", "zh": "我喜歡這個" },
+      { "fr": "j'aime ça", "zh": "我喜歡（這件事）" }
+    ],
+    "search": "préférer"
+  },
+  "connaitre-qui-est-ce": {
+    "phrases": [
+      { "fr": "tu connais", "zh": "你認識／你知道…嗎？" },
+      { "fr": "qui est-ce", "zh": "這是誰？" },
+      { "fr": "je ne connais pas", "zh": "我不認識" }
+    ],
+    "search": "connaître"
+  },
+  "cest-il-est": {
+    "phrases": [
+      { "fr": "c'est", "zh": "這是" },
+      { "fr": "il est", "zh": "他是" },
+      { "fr": "c'est un ami", "zh": "這是一個朋友" }
+    ],
+    "search": "c'est il est"
+  },
+  "faire-jouer": {
+    "phrases": [
+      { "fr": "je fais du sport", "zh": "我做運動" },
+      { "fr": "jouer au foot", "zh": "踢足球" },
+      { "fr": "jouer du piano", "zh": "彈鋼琴" }
+    ],
+    "search": "sport"
+  },
+  "aimer-jaime-jenaimepas": {
+    "phrases": [
+      { "fr": "je n'aime pas", "zh": "我不喜歡" },
+      { "fr": "j'aime beaucoup", "zh": "我很喜歡" },
+      { "fr": "pas du tout", "zh": "一點也不" }
+    ],
+    "search": "j'aime"
+  },
+  "restaurant-commander": {
+    "phrases": [
+      { "fr": "je vais prendre", "zh": "我要點…" },
+      { "fr": "l'addition s'il vous plaît", "zh": "請給我帳單" },
+      { "fr": "une carafe d'eau", "zh": "一壺水" },
+      { "fr": "vous avez choisi", "zh": "您決定好了嗎？" }
+    ],
+    "search": "restaurant"
+  },
+  "le-temps-heure": {
+    "phrases": [
+      { "fr": "quelle heure est-il", "zh": "現在幾點？" },
+      { "fr": "il est midi", "zh": "現在中午十二點" },
+      { "fr": "et quart", "zh": "…點十五分" },
+      { "fr": "et demie", "zh": "…點半" }
+    ],
+    "search": "l'heure"
+  },
+  "le-temps-journee": {
+    "phrases": [
+      { "fr": "le matin", "zh": "早上" },
+      { "fr": "l'après-midi", "zh": "下午" },
+      { "fr": "toute la journée", "zh": "一整天" }
+    ],
+    "search": "journée"
+  },
+  "le-temps-date": {
+    "phrases": [
+      { "fr": "le week-end", "zh": "週末" },
+      { "fr": "lundi prochain", "zh": "下週一" },
+      { "fr": "quel jour on est", "zh": "今天星期幾？" }
+    ],
+    "search": "jours de la semaine"
+  },
+  "le-temps-complet": {
+    "phrases": [
+      { "fr": "rendez-vous à", "zh": "約在…" },
+      { "fr": "demain matin", "zh": "明天早上" },
+      { "fr": "ce soir", "zh": "今晚" }
+    ],
+    "search": "rendez-vous"
+  },
+  "la-meteo-saisons": {
+    "phrases": [
+      { "fr": "il fait beau", "zh": "天氣很好" },
+      { "fr": "il fait froid", "zh": "天氣很冷" },
+      { "fr": "il pleut", "zh": "下雨" },
+      { "fr": "en hiver", "zh": "在冬天" }
+    ],
+    "search": "météo"
+  },
+  "aller-lieu": {
+    "phrases": [
+      { "fr": "je vais au", "zh": "我去…（陽性地點）" },
+      { "fr": "on va chez", "zh": "我們去…家" },
+      { "fr": "tu vas où", "zh": "你要去哪？" }
+    ],
+    "search": "aller"
+  },
+  "aller-pays-transport": {
+    "phrases": [
+      { "fr": "en voiture", "zh": "開車" },
+      { "fr": "à pied", "zh": "走路" },
+      { "fr": "je vais partir", "zh": "我要出發了" },
+      { "fr": "on va voir", "zh": "我們等著看" }
+    ],
+    "search": "transports"
+  },
+  "aller-devoirs": {
+    "phrases": [
+      { "fr": "en métro", "zh": "搭地鐵" },
+      { "fr": "en train", "zh": "搭火車" },
+      { "fr": "à vélo", "zh": "騎腳踏車" }
+    ],
+    "search": "métro"
+  },
+  "passe-compose-avoir": {
+    "phrases": [
+      { "fr": "j'ai mangé", "zh": "我吃了" },
+      { "fr": "j'ai fait", "zh": "我做了" },
+      { "fr": "tu as vu", "zh": "你看到了嗎？" },
+      { "fr": "j'ai pris", "zh": "我拿了／我搭了" }
+    ],
+    "search": "passé composé"
+  },
+  "passe-compose-etre": {
+    "phrases": [
+      { "fr": "je suis allé", "zh": "我去了" },
+      { "fr": "elle est partie", "zh": "她離開了" },
+      { "fr": "je suis né", "zh": "我出生於" }
+    ],
+    "search": "passé composé"
+  },
+  "passe-compose-exercices": {
+    "phrases": [
+      { "fr": "on a passé", "zh": "我們度過了" },
+      { "fr": "je suis rentré", "zh": "我回家了" },
+      { "fr": "il a dit", "zh": "他說了" }
+    ],
+    "search": "vacances"
+  },
+  "duree-prepositions": {
+    "phrases": [
+      { "fr": "depuis longtemps", "zh": "很久以來" },
+      { "fr": "il y a deux ans", "zh": "兩年前" },
+      { "fr": "dans une heure", "zh": "一小時後" },
+      { "fr": "pendant les vacances", "zh": "假期期間" }
+    ],
+    "search": "depuis"
+  },
+  "verbes-pronominaux": {
+    "phrases": [
+      { "fr": "je me lève", "zh": "我起床" },
+      { "fr": "je m'appelle", "zh": "我叫…" },
+      { "fr": "on se voit", "zh": "我們見面吧／回頭見" },
+      { "fr": "je me souviens", "zh": "我記得" }
+    ],
+    "search": "routine"
+  },
+  "les-quantites": {
+    "phrases": [
+      { "fr": "un peu de", "zh": "一點點…" },
+      { "fr": "beaucoup de", "zh": "很多…" },
+      { "fr": "un kilo de", "zh": "一公斤的…" },
+      { "fr": "du pain", "zh": "（一些）麵包" }
+    ],
+    "search": "marché"
+  },
+  "ca-fait-que": {
+    "phrases": [
+      { "fr": "ça fait longtemps", "zh": "好久了／好久不見" },
+      { "fr": "ça fait deux ans", "zh": "已經兩年了" }
+    ],
+    "search": "ça fait"
+  },
+  "pour-en-duree": {
+    "phrases": [
+      { "fr": "pour une semaine", "zh": "（預計）一個星期" },
+      { "fr": "en deux heures", "zh": "花兩小時（完成）" },
+      { "fr": "depuis hier", "zh": "從昨天起" }
+    ],
+    "search": "depuis pendant"
+  },
+  "temps-indicatif-resume": {
+    "phrases": [
+      { "fr": "hier j'ai", "zh": "昨天我…" },
+      { "fr": "la semaine dernière", "zh": "上星期" },
+      { "fr": "le week-end dernier", "zh": "上週末" }
+    ],
+    "search": "week-end"
+  },
+  "passe-compose-etre-accord": {
+    "phrases": [
+      { "fr": "elle est allée", "zh": "她去了" },
+      { "fr": "nous sommes arrivés", "zh": "我們到了" },
+      { "fr": "ils sont venus", "zh": "他們來了" }
+    ],
+    "search": "voyage"
+  },
+  "participes-passes-groupes": {
+    "phrases": [
+      { "fr": "j'ai fini", "zh": "我完成了" },
+      { "fr": "j'ai compris", "zh": "我懂了" },
+      { "fr": "j'ai dû", "zh": "我不得不" },
+      { "fr": "j'ai pu", "zh": "我得以／我能夠" }
+    ],
+    "search": "passé composé"
+  },
+  "falloir-plaire-pleuvoir": {
+    "phrases": [
+      { "fr": "il faut", "zh": "必須" },
+      { "fr": "ça me plaît", "zh": "我喜歡" },
+      { "fr": "il pleut", "zh": "下雨了" },
+      { "fr": "s'il te plaît", "zh": "拜託（對你）" }
+    ],
+    "search": "il faut"
+  },
+  "adjectifs-demonstratifs": {
+    "phrases": [
+      { "fr": "ce soir", "zh": "今晚" },
+      { "fr": "cette année", "zh": "今年" },
+      { "fr": "cet été", "zh": "今年夏天" },
+      { "fr": "ces gens", "zh": "這些人" }
+    ],
+    "search": "cette année"
+  },
+  "pronoms-demonstratifs": {
+    "phrases": [
+      { "fr": "celui-là", "zh": "那一個" },
+      { "fr": "celle-ci", "zh": "這一個（陰性）" },
+      { "fr": "là-bas", "zh": "那邊" }
+    ],
+    "search": "shopping"
+  },
+  "pronoms-toniques": {
+    "phrases": [
+      { "fr": "moi aussi", "zh": "我也是" },
+      { "fr": "et toi", "zh": "那你呢？" },
+      { "fr": "chez moi", "zh": "在我家" },
+      { "fr": "avec eux", "zh": "跟他們一起" }
+    ],
+    "search": "moi aussi"
+  },
+  "pronoms-coi": {
+    "phrases": [
+      { "fr": "je lui ai dit", "zh": "我跟他說了" },
+      { "fr": "ça me manque", "zh": "我很想念" },
+      { "fr": "je vous remercie", "zh": "謝謝您" },
+      { "fr": "il leur a donné", "zh": "他給了他們" }
+    ],
+    "search": "ça me manque"
+  },
+  "les-directions": {
+    "phrases": [
+      { "fr": "tournez à gauche", "zh": "往左轉" },
+      { "fr": "tout droit", "zh": "直走" },
+      { "fr": "prenez la première rue", "zh": "走第一條路" },
+      { "fr": "c'est loin d'ici", "zh": "離這裡遠嗎？" }
+    ],
+    "search": "demander son chemin"
+  },
+  "les-possessifs": {
+    "phrases": [
+      { "fr": "mon père", "zh": "我爸爸" },
+      { "fr": "ma mère", "zh": "我媽媽" },
+      { "fr": "c'est le mien", "zh": "這是我的" },
+      { "fr": "votre nom", "zh": "您的名字" }
+    ],
+    "search": "famille"
+  },
+  "demander-son-chemin": {
+    "phrases": [
+      { "fr": "excusez-moi", "zh": "不好意思" },
+      { "fr": "jusqu'au feu", "zh": "直到紅綠燈" },
+      { "fr": "où se trouve", "zh": "…在哪裡？" },
+      { "fr": "au coin de la rue", "zh": "在街角" }
+    ],
+    "search": "demander son chemin"
+  },
+  "nombres-ordinaux": {
+    "phrases": [
+      { "fr": "la première fois", "zh": "第一次" },
+      { "fr": "au deuxième étage", "zh": "在三樓（法式二樓）" },
+      { "fr": "une dizaine de", "zh": "十來個" },
+      { "fr": "la moitié", "zh": "一半" }
+    ],
+    "search": "première fois"
+  }
+}
