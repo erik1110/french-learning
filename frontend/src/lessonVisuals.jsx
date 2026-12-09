@@ -398,6 +398,106 @@ function TroisMoi() {
   )
 }
 
+// ⑨ map exercise: the walk to the town hall, step by step
+function ItineraireMairie() {
+  const step = (n, x, y) => (
+    <g key={n}>
+      <circle cx={x} cy={y} r="11" className="f-surface s-brand" strokeWidth="2.5" />
+      <T x={x} y={y + 4.5} a="middle" s={12} c="t-brand" w="800">{n}</T>
+    </g>
+  )
+  return (
+    <svg viewBox="0 0 420 400">
+      <Defs />
+      <rect x="10" y="10" width="400" height="380" rx="12" className="f-surface2 s-muted" strokeWidth="1" />
+      {/* river with a quay on its left bank */}
+      <rect x="40" y="10" width="30" height="380" className="f-brand-soft" />
+      <text x="55" y="250" className="t-brand" fontSize="11" fontWeight="700" textAnchor="middle" transform="rotate(-90 55 250)">
+        la rivière
+      </text>
+      <rect x="14" y="10" width="24" height="380" className="f-road" />
+      {/* streets */}
+      <rect x="14" y="48" width="396" height="24" className="f-road" />
+      <rect x="248" y="10" width="24" height="252" className="f-road" />
+      <rect x="248" y="238" width="162" height="24" className="f-road" />
+      <rect x="295" y="250" width="20" height="140" className="f-road" />
+      <rect x="350" y="250" width="20" height="92" className="f-road" />
+      <rect x="350" y="318" width="60" height="24" className="f-road" />
+      {/* bridge */}
+      <rect x="34" y="44" width="42" height="32" rx="3" className="f-road s-ink" strokeWidth="1.5" />
+      <T x={55} y={92} a="middle" s={10.5} c="t-muted">le pont</T>
+      <T x={300} y={40} s={10.5} c="t-muted">le carrefour</T>
+      <text x="238" y="160" className="t-muted" fontSize="10.5" textAnchor="middle" transform="rotate(-90 238 160)">
+        l'avenue du Parc
+      </text>
+      <T x={322} y={384} s={9.5} c="t-muted">1ʳᵉ rue</T>
+      <T x={374} y={300} s={9.5} c="t-muted">2ᵉ rue</T>
+      {/* town hall on the right-hand pavement */}
+      <rect x="362" y="348" width="44" height="36" rx="3" className="f-warn-soft s-warn" strokeWidth="1.5" />
+      <path d="M362 348L384 336L406 348Z" className="f-warn" />
+      <T x={384} y={372} a="middle" s={10.5} c="t-warn" w="800">Mairie</T>
+      {/* route */}
+      <path
+        d="M26 378V60H260V250H360V330"
+        fill="none"
+        className="s-brand"
+        strokeWidth="3"
+        strokeDasharray="7 5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path d="M360 330H394" fill="none" className="s-brand" strokeWidth="3" strokeDasharray="7 5" markerEnd={arrow('brand')} />
+      <circle cx="26" cy="380" r="6" className="f-brand" />
+      <T x={78} y={384} s={10.5} c="t-brand" w="700">départ 出發</T>
+      {step(1, 26, 220)}
+      {step(2, 55, 60)}
+      {step(3, 260, 60)}
+      {step(4, 260, 160)}
+      {step(5, 260, 250)}
+      {step(6, 360, 250)}
+      {step(7, 360, 330)}
+      {/* the left/right reminder */}
+      <rect x="88" y="270" width="150" height="64" rx="8" className="f-surface s-warn" strokeWidth="1.5" />
+      <T x={163} y={290} a="middle" s={11} c="t-warn" w="800">🧭 左右用走路的人看</T>
+      <T x={163} y={308} a="middle" s={10.5}>⑤ 面向下方走到底：</T>
+      <T x={163} y={324} a="middle" s={10.5}>左手 ＝ 地圖的右邊</T>
+    </svg>
+  )
+}
+
+// ⑩ jusqu'à (the whole way, up to a point) vs à (just that point)
+function Jusqua() {
+  const chip = (x, y, fr, zh) => (
+    <g key={fr}>
+      <rect x={x} y={y} width="186" height="34" rx="17" className="f-brand-soft s-brand" strokeWidth="1.5" />
+      <T x={x + 93} y={y + 15} a="middle" s={12} c="t-brand" w="800">{fr}</T>
+      <T x={x + 93} y={y + 29} a="middle" s={9.5} c="t-muted">{zh}</T>
+    </g>
+  )
+  return (
+    <svg viewBox="0 0 420 296">
+      <Defs />
+      <rect x="10" y="78" width="320" height="28" className="f-road" />
+      <rect x="320" y="30" width="32" height="124" className="f-road" />
+      <rect x="352" y="78" width="58" height="28" className="f-road" />
+      <Person x={34} y={100} g="masc" s={0.9} />
+      <line x1="52" y1="62" x2="312" y2="62" className="s-brand" strokeWidth="3" markerEnd={arrow('brand')} />
+      <line x1="52" y1="54" x2="52" y2="70" className="s-brand" strokeWidth="3" />
+      <T x={182} y={30} a="middle" s={13} c="t-brand" w="800">Allez jusqu'au carrefour.</T>
+      <T x={182} y={48} a="middle" s={10.5} c="t-brand">jusqu'à：整段路，一直走到終點</T>
+      <circle cx="336" cy="92" r="8" className="f-danger" />
+      <T x={336} y={176} a="middle" s={13} c="t-danger" w="800">Tournez au carrefour.</T>
+      <T x={336} y={192} a="middle" s={10.5} c="t-danger">à：只是那一個點</T>
+      <T x={120} y={134} a="middle" s={10.5} c="t-muted">jusque + à → jusqu'à</T>
+      <T x={120} y={150} a="middle" s={10.5} c="t-muted">à 遇到冠詞照樣合併 ↓</T>
+      {chip(20, 210, "jusqu'au carrefour", 'à + le = au')}
+      {chip(214, 210, "jusqu'à la gare", 'à + la 不變')}
+      {chip(20, 252, "jusqu'à l'hôtel", "母音前 à l'")}
+      {chip(214, 252, "jusqu'aux feux", 'à + les = aux')}
+    </svg>
+  )
+}
+
 /* -------------------------------- registry -------------------------------- */
 
 export const LESSON_VISUALS = {
@@ -409,6 +509,8 @@ export const LESSON_VISUALS = {
   directions: { title: '圖解：三個方向與指路地圖', render: Directions },
   'pronoun-position': { title: '圖解：à + 人 → lui，放到動詞前面', render: PronounPosition },
   'trois-moi': { title: '圖解：je / me / moi 怎麼選', render: TroisMoi },
+  'itineraire-mairie': { title: '地圖：跟著編號走到市政府', render: ItineraireMairie },
+  jusqua: { title: "圖解：jusqu'au 一路走到底 vs au 一個點", render: Jusqua },
   ...LESSON_ILLUSTRATIONS,
 }
 

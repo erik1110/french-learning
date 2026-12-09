@@ -16788,8 +16788,8 @@
   {
     "id": "les-directions",
     "date": "2026-11-16",
-    "title": "LES DIRECTIONS — 問路、指路與 PRENDRE / TOURNER 變位",
-    "summary": "指路三個基本方向（à gauche、à droite、tout droit），路上的地點單字（carrefour、rond-point、feu…），以及最常用的兩個動詞：不規則的 prendre 和規則的 tourner。最後補充祝人考試加油的 Bon courage ! 和 Merde !",
+    "title": "LES DIRECTIONS — 問路、指路與 ALLER / PRENDRE / TOURNER 變位",
+    "summary": "指路三個基本方向（à gauche、à droite、tout droit），路上的地點單字（carrefour、rond-point、feu…），以及最常用的兩個動詞：不規則的 prendre 和規則的 tourner。最後補充祝人考試加油的 Bon courage ! 和 Merde !，並複習 aller、tourner、prendre 三動詞對照與「往左轉／往右轉」造句。",
     "sections": [
       {
         "heading": "① 三個基本方向",
@@ -17111,6 +17111,66 @@
             "zh": "靠！我忘了帶鑰匙！（平常是髒話）"
           }
         ]
+      },
+      {
+        "heading": "⑨ 複習：ALLER・TOURNER・PRENDRE 變位對照",
+        "note": "★ 板書圈起來的數字是動詞組別：aller ③、tourner ①、prendre ③。aller 字尾雖然是 -er，卻是第三組不規則，六個人稱要整個背。下面每行依序是 aller、tourner、prendre。",
+        "items": [
+          {
+            "fr": "je vais, je tourne, je prends",
+            "zh": "字尾：tourn-e、prend-s"
+          },
+          {
+            "fr": "tu vas, tu tournes, tu prends",
+            "zh": "字尾：tourn-es、prend-s"
+          },
+          {
+            "fr": "il va, il tourne, il prend",
+            "zh": "elle / on 同形；tourn-e；prend 不加字尾（沒有 t）"
+          },
+          {
+            "fr": "nous allons, nous tournons, nous prenons",
+            "zh": "三個都是 -ons；★ prenons 沒有 d"
+          },
+          {
+            "fr": "vous allez, vous tournez, vous prenez",
+            "zh": "三個都是 -ez；★ prenez 沒有 d"
+          },
+          {
+            "fr": "ils vont, ils tournent, ils prennent",
+            "zh": "elles 同形；★ vont 不規則，prennent 雙 n；-ent 不發音"
+          }
+        ]
+      },
+      {
+        "heading": "⑩ 複習造句：我往左轉／他往右轉",
+        "note": "同一句中文，三個動詞都能說：aller（往…走）、tourner（轉彎）、prendre（走、取…方向）。最明確的「轉彎」是 tourner。★ 板書最後一句寫成 à droit，正確拼法是 à droite（有 e，t 要唸 [dʁwat]）；droit 沒有 e 是 tout droit（直走）。",
+        "items": [
+          {
+            "fr": "Je vais à gauche.",
+            "zh": "我往左轉。（aller：我往左邊走）"
+          },
+          {
+            "fr": "Je tourne à gauche.",
+            "zh": "我往左轉。（tourner：轉彎）"
+          },
+          {
+            "fr": "Je prends à gauche.",
+            "zh": "我往左轉。（prendre：走左邊）"
+          },
+          {
+            "fr": "Il va à droite.",
+            "zh": "他往右轉。（aller）"
+          },
+          {
+            "fr": "Il tourne à droite.",
+            "zh": "他往右轉。（tourner）"
+          },
+          {
+            "fr": "Il prend à droite.",
+            "zh": "他往右轉。（prendre；★ droite 有 e）"
+          }
+        ]
       }
     ],
     "points": [
@@ -17122,7 +17182,9 @@
       "prendre = take：走某條路、搭車、點餐、拿；prendre une douche / une photo / rendez-vous。",
       "★ tourner 是規則 -er 動詞；對 tu 的命令式去掉 s：Tourne à gauche !",
       "指路用 vous 命令式：Prenez…、Tournez…、Continuez…、Traversez…",
-      "Bon courage ! 對誰都行；Merde ! 是反著說的祝好運，只對熟朋友。"
+      "Bon courage ! 對誰都行；Merde ! 是反著說的祝好運，只對熟朋友。",
+      "★ aller 是第三組不規則：vais / vas / va / allons / allez / vont，別當成規則 -er 動詞。",
+      "往左／右轉有三種說法：aller / tourner / prendre + à gauche / à droite；是 à droite，不是 à droit。"
     ],
     "drill": [
       {
@@ -17172,6 +17234,30 @@
       {
         "fr": "Bon courage !",
         "zh": "加油！"
+      },
+      {
+        "fr": "Je vais à gauche.",
+        "zh": "我往左轉。"
+      },
+      {
+        "fr": "Je tourne à gauche.",
+        "zh": "我往左轉。"
+      },
+      {
+        "fr": "Je prends à gauche.",
+        "zh": "我往左轉。"
+      },
+      {
+        "fr": "Il va à droite.",
+        "zh": "他往右轉。"
+      },
+      {
+        "fr": "Il tourne à droite.",
+        "zh": "他往右轉。"
+      },
+      {
+        "fr": "Il prend à droite.",
+        "zh": "他往右轉。"
       }
     ],
     "quiz": [
@@ -17274,6 +17360,1274 @@
         ],
         "answer": 0,
         "why": "★ Merde ! 來自劇場傳統，是反著說的祝好運；只對熟朋友說。"
+      },
+      {
+        "q": "aller 是第幾組動詞？",
+        "options": [
+          "第三組（不規則）",
+          "第一組（-er 規則）",
+          "第二組（-ir 規則）"
+        ],
+        "answer": 0,
+        "why": "★ aller 字尾雖是 -er，變位卻不規則：vais / vas / va / allons / allez / vont。"
+      },
+      {
+        "q": "Ils ___ à gauche.（aller）",
+        "options": [
+          "vont",
+          "allent",
+          "vons"
+        ],
+        "answer": 0,
+        "why": "aller 的 ils / elles 是 vont。"
+      },
+      {
+        "q": "「他往右轉」哪一句拼法正確？",
+        "options": [
+          "Il prend à droite.",
+          "Il prend à droit.",
+          "Il prends à droite."
+        ],
+        "answer": 0,
+        "why": "右邊是 à droite（有 e）；il prend 沒有 s。"
+      },
+      {
+        "q": "Je ___ à gauche.（tourner）",
+        "options": [
+          "tourne",
+          "tournes",
+          "tourner"
+        ],
+        "answer": 0,
+        "why": "tourn- + e：je tourne；tournes 是 tu。"
+      }
+    ]
+  },
+  {
+    "id": "les-possessifs",
+    "date": "2026-11-30",
+    "title": "LES POSSESSIFS — 所有格 mon / ma / mes 與所有格代名詞 le mien",
+    "summary": "所有格形容詞（mon、ma、mes…）放在名詞前面；所有格代名詞（le mien、la mienne…）直接代替「所有格 + 名詞」。兩者都要跟「被擁有的東西」配合陰陽性和單複數。",
+    "sections": [
+      {
+        "heading": "① 我的包包 → 我的（那個）",
+        "note": "★ 上句 mon / ma / mes 後面有名詞；下句 le mien / la mienne / les miens 已經代替名詞，後面不再接名詞。",
+        "items": [
+          {
+            "fr": "C'est mon sac. → C'est le mien.",
+            "zh": "這是我的包包。→ 這是我的。（陽性單數）"
+          },
+          {
+            "fr": "C'est ma montre. → C'est la mienne.",
+            "zh": "這是我的手錶。→ 這是我的。（陰性單數）"
+          },
+          {
+            "fr": "Ce sont mes livres. → Ce sont les miens.",
+            "zh": "這些是我的書。→ 這些是我的。（陽性複數）"
+          }
+        ],
+        "visual": "possessifs-mien"
+      },
+      {
+        "heading": "② 所有格形容詞：依「誰擁有」和「被擁有的名詞」變化",
+        "note": "L'adjectif possessif s'accorde avec le nom possédé et change avec le possesseur：性數跟著被擁有的名詞，人稱跟著擁有者。每行依序是陽性、陰性、複數。",
+        "items": [
+          {
+            "fr": "mon père, ma mère, mes parents",
+            "zh": "je 我的：爸爸、媽媽、父母"
+          },
+          {
+            "fr": "ton fils, ta fille, tes enfants",
+            "zh": "tu 你的：兒子、女兒、孩子們"
+          },
+          {
+            "fr": "son cousin, sa cousine, ses cousins, ses cousines",
+            "zh": "il / elle 他的、她的：表堂兄弟、表堂姊妹、複數（投影片寫 cousin(e)s）"
+          },
+          {
+            "fr": "notre père, notre mère, nos parents",
+            "zh": "nous 我們的（單數陰陽同形）"
+          },
+          {
+            "fr": "votre fils, votre fille, vos enfants",
+            "zh": "vous 您的、你們的（單數陰陽同形）"
+          },
+          {
+            "fr": "leur cousin, leur cousine, leurs cousins, leurs cousines",
+            "zh": "ils / elles 他們的、她們的（單數陰陽同形）"
+          }
+        ]
+      },
+      {
+        "heading": "③ ★ son / sa 不是「他的／她的」",
+        "note": "補充：法文看的是東西的陰陽性，不看擁有者是男是女，跟英文 his / her 不同。",
+        "items": [
+          {
+            "fr": "son père",
+            "zh": "他的爸爸／她的爸爸（père 陽性）"
+          },
+          {
+            "fr": "sa mère",
+            "zh": "他的媽媽／她的媽媽（mère 陰性）"
+          },
+          {
+            "fr": "ses parents",
+            "zh": "他的父母／她的父母（複數）"
+          }
+        ],
+        "visual": "possessifs-son-sa"
+      },
+      {
+        "heading": "④ ★ 母音或啞音 h 開頭的陰性單數 → mon / ton / son",
+        "note": "補充：ma、ta、sa 遇到母音或啞音 h 開頭的字，改用 mon、ton、son，唸起來要連音。",
+        "items": [
+          {
+            "fr": "mon amie",
+            "zh": "我的（女性）朋友（✗ ma amie）"
+          },
+          {
+            "fr": "ton école",
+            "zh": "你的學校（✗ ta école）"
+          },
+          {
+            "fr": "son histoire",
+            "zh": "他／她的故事（h 不發音）"
+          },
+          {
+            "fr": "ma meilleure amie",
+            "zh": "我最好的（女性）朋友（★ 緊接的 meilleure 是子音開頭，用回 ma）"
+          }
+        ]
+      },
+      {
+        "heading": "⑤ notre / nos、votre / vos、leur / leurs：看東西有幾個",
+        "note": "補充：分的是「東西」的單複數，不是「人」的單複數。",
+        "items": [
+          {
+            "fr": "leur fils",
+            "zh": "他們的兒子（一個兒子）"
+          },
+          {
+            "fr": "leurs enfants",
+            "zh": "他們的孩子們（不只一個）"
+          },
+          {
+            "fr": "Je leur parle.",
+            "zh": "我跟他們說話。（★ 這個 leur 是間接受詞，永遠不加 s）"
+          }
+        ]
+      },
+      {
+        "heading": "⑥ 所有格代名詞（一）：一個人擁有",
+        "note": "投影片標題提到所有格代名詞，完整表為補充。前面一定有定冠詞；每行依序是陽單、陰單、陽複、陰複。",
+        "items": [
+          {
+            "fr": "le mien, la mienne, les miens, les miennes",
+            "zh": "我的"
+          },
+          {
+            "fr": "le tien, la tienne, les tiens, les tiennes",
+            "zh": "你的"
+          },
+          {
+            "fr": "le sien, la sienne, les siens, les siennes",
+            "zh": "他的、她的"
+          }
+        ]
+      },
+      {
+        "heading": "⑦ 所有格代名詞（二）：很多人擁有",
+        "note": "複數陰陽同形。★ nôtre / vôtre 有 ^，唸閉口 [o]；形容詞 notre / votre 沒有 ^，唸開口 [ɔ]。",
+        "items": [
+          {
+            "fr": "le nôtre, la nôtre, les nôtres",
+            "zh": "我們的"
+          },
+          {
+            "fr": "le vôtre, la vôtre, les vôtres",
+            "zh": "您的、你們的"
+          },
+          {
+            "fr": "le leur, la leur, les leurs",
+            "zh": "他們的、她們的（沒有 ^）"
+          },
+          {
+            "fr": "C'est notre maison. → C'est la nôtre.",
+            "zh": "這是我們的房子。→ 這是我們的。"
+          },
+          {
+            "fr": "Ce sont leurs enfants. → Ce sont les leurs.",
+            "zh": "這些是他們的孩子。→ 是他們的。"
+          }
+        ]
+      }
+    ],
+    "points": [
+      "★★ 性數跟著「被擁有的名詞」，人稱跟著「擁有者」。",
+      "mon / ma / mes、ton / ta / tes、son / sa / ses；notre / nos、votre / vos、leur / leurs。",
+      "★ son père = 他的或她的爸爸，son 不代表擁有者是男生。",
+      "★ 母音或啞音 h 開頭的陰性單數用 mon / ton / son：mon amie。",
+      "形容詞後面接名詞（mon sac）；代名詞取代名詞，要加定冠詞（le mien）。",
+      "notre / votre（形容詞）沒有 ^；le nôtre / le vôtre（代名詞）有 ^。"
+    ],
+    "drill": [
+      {
+        "fr": "C'est mon sac.",
+        "zh": "這是我的包包。"
+      },
+      {
+        "fr": "C'est le mien.",
+        "zh": "這是我的。（陽性）"
+      },
+      {
+        "fr": "C'est ma montre.",
+        "zh": "這是我的手錶。"
+      },
+      {
+        "fr": "C'est la mienne.",
+        "zh": "這是我的。（陰性）"
+      },
+      {
+        "fr": "Ce sont mes livres.",
+        "zh": "這些是我的書。"
+      },
+      {
+        "fr": "Ce sont les miens.",
+        "zh": "這些是我的。（陽性複數）"
+      },
+      {
+        "fr": "mon père, ma mère, mes parents",
+        "zh": "我的爸爸、媽媽、父母"
+      },
+      {
+        "fr": "ton fils, ta fille, tes enfants",
+        "zh": "你的兒子、女兒、孩子們"
+      },
+      {
+        "fr": "notre père, notre mère, nos parents",
+        "zh": "我們的爸爸、媽媽、父母"
+      },
+      {
+        "fr": "votre fils, votre fille, vos enfants",
+        "zh": "您的兒子、女兒、孩子們"
+      },
+      {
+        "fr": "mon amie",
+        "zh": "我的（女性）朋友"
+      },
+      {
+        "fr": "C'est la nôtre.",
+        "zh": "這是我們的。（陰性）"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "C'est ___ montre.（我的）",
+        "options": [
+          "ma",
+          "mon",
+          "mes"
+        ],
+        "answer": 0,
+        "why": "montre 是陰性單數 → ma。"
+      },
+      {
+        "q": "C'est mon sac. → C'est ___ .",
+        "options": [
+          "le mien",
+          "la mienne",
+          "mien"
+        ],
+        "answer": 0,
+        "why": "sac 陽性單數 → le mien，定冠詞不能省。"
+      },
+      {
+        "q": "Ce sont mes livres. → Ce sont ___ .",
+        "options": [
+          "les miens",
+          "les miennes",
+          "le mien"
+        ],
+        "answer": 0,
+        "why": "livres 陽性複數 → les miens。"
+      },
+      {
+        "q": "Marie 的爸爸：C'est ___ père.",
+        "options": [
+          "son",
+          "sa",
+          "ses"
+        ],
+        "answer": 0,
+        "why": "★ 看 père（陽性），不看 Marie 是女生。"
+      },
+      {
+        "q": "___ amie（我的女性朋友）",
+        "options": [
+          "mon",
+          "ma",
+          "mes"
+        ],
+        "answer": 0,
+        "why": "amie 是母音開頭，ma 改用 mon。"
+      },
+      {
+        "q": "他們有兩個孩子：___ enfants",
+        "options": [
+          "leurs",
+          "leur",
+          "ses"
+        ],
+        "answer": 0,
+        "why": "擁有者是他們，孩子是複數 → leurs。"
+      },
+      {
+        "q": "___ parents（我們的父母）",
+        "options": [
+          "nos",
+          "notre",
+          "nous"
+        ],
+        "answer": 0,
+        "why": "複數名詞 → nos。"
+      },
+      {
+        "q": "C'est ta montre. → C'est ___ .",
+        "options": [
+          "la tienne",
+          "le tien",
+          "la mienne"
+        ],
+        "answer": 0,
+        "why": "montre 陰性單數，擁有者是 tu → la tienne。"
+      },
+      {
+        "q": "哪一個拼法正確？",
+        "options": [
+          "C'est la nôtre.",
+          "C'est la notre.",
+          "C'est nôtre maison."
+        ],
+        "answer": 0,
+        "why": "代名詞 la nôtre 有 ^；形容詞 notre maison 沒有。"
+      },
+      {
+        "q": "___ fille（您的女兒）",
+        "options": [
+          "votre",
+          "vos",
+          "vôtre"
+        ],
+        "answer": 0,
+        "why": "形容詞 votre，單數陰陽同形，沒有 ^。"
+      }
+    ]
+  },
+  {
+    "id": "demander-son-chemin",
+    "date": "2026-11-30",
+    "title": "DEMANDER SON CHEMIN — 問路實戰：看地圖、jusqu'à 與紅綠燈",
+    "summary": "🗺️ 走一趟真的路線：先用課堂造句問路、看圖說出八個走路動作，再跟著地圖一步步走到市政府。順便學會 jusqu'à（一直到）、紅黃綠燈的說法，以及最容易錯的一點：左右要從走路的人來看。",
+    "sections": [
+      {
+        "heading": "① 情境：Demander son chemin 問路",
+        "note": "son chemin＝自己的路。chemin 是陽性，所以用 son；所有格會跟著主詞換：je demande mon chemin、tu demandes ton chemin。",
+        "items": [
+          {
+            "fr": "demander son chemin",
+            "zh": "問路"
+          },
+          {
+            "fr": "Je demande mon chemin.",
+            "zh": "我問路。"
+          },
+          {
+            "fr": "Pardon, pour aller à la gare ?",
+            "zh": "不好意思，車站怎麼走？（對朋友）"
+          },
+          {
+            "fr": "Excusez-moi, pour aller à la gare, s'il vous plaît ?",
+            "zh": "不好意思，請問去車站怎麼走？（對陌生人）"
+          },
+          {
+            "fr": "Pardon, je cherche la mairie.",
+            "zh": "不好意思，我在找市政府。"
+          },
+          {
+            "fr": "C'est loin d'ici ?",
+            "zh": "離這裡遠嗎？"
+          },
+          {
+            "fr": "— Merci beaucoup ! — De rien !",
+            "zh": "非常謝謝！— 不客氣！"
+          }
+        ],
+        "visual": "chemin-scene"
+      },
+      {
+        "heading": "② 課堂造句：去車站，你直走，第一個路口右轉",
+        "note": "pour + 原形動詞＝要去…的話。tout droit 的 t 不唸，à droite 的 t 要唸。★ 序數前面要有冠詞，所以老師補上 la：à la première rue。主詞相同時第二個 tu 可以省略，但動詞仍是 tu 的變位：(tu) tournes。",
+        "items": [
+          {
+            "fr": "Pour aller à la gare, tu vas tout droit, et tournes à droite à la première rue.",
+            "zh": "去車站的話，你直走，在第一條路右轉。（板書原句）"
+          },
+          {
+            "fr": "Pour aller à la gare, tu vas tout droit, puis tu prends la première rue à droite.",
+            "zh": "同樣意思：直走，然後走右邊第一條路。"
+          },
+          {
+            "fr": "Pour aller à la gare, vous allez tout droit et vous tournez à droite à la première rue.",
+            "zh": "對陌生人改用 vous。"
+          },
+          {
+            "fr": "pour aller à la gare",
+            "zh": "要去車站的話（pour + 原形）"
+          },
+          {
+            "fr": "à la première rue",
+            "zh": "在第一條路（★ 要有 la）"
+          }
+        ]
+      },
+      {
+        "heading": "③ 看圖說動作：他在做什麼？",
+        "note": "課本練習 1 的八個句子。被老師圈起來的是兩個介係詞：entrer dans（走進…裡面）、traverser au feu（在紅綠燈那裡過馬路）。",
+        "items": [
+          {
+            "fr": "Il prend à gauche.",
+            "zh": "他左轉。"
+          },
+          {
+            "fr": "Il ne tourne pas, il continue tout droit.",
+            "zh": "他不轉彎，繼續直走。（ne … pas 夾住動詞）"
+          },
+          {
+            "fr": "Il monte les escaliers.",
+            "zh": "他上樓梯。（相反：descendre 下樓）"
+          },
+          {
+            "fr": "Il traverse le pont.",
+            "zh": "他過橋。"
+          },
+          {
+            "fr": "Il entre dans l'immeuble.",
+            "zh": "他走進大樓。（★ entrer dans）"
+          },
+          {
+            "fr": "Il traverse au feu rouge.",
+            "zh": "他在紅綠燈那裡過馬路。（車子停下，行人過）"
+          },
+          {
+            "fr": "Il tourne à droite.",
+            "zh": "他右轉。"
+          },
+          {
+            "fr": "Il longe la rivière.",
+            "zh": "他沿著河走。（longer = marcher le long de）"
+          }
+        ],
+        "visual": "chemin-actions"
+      },
+      {
+        "heading": "④ 看地圖指路：怎麼去市政府？",
+        "note": "課本練習 2：把七個句子照路線排好。地圖上的圓圈編號就是步驟，點圖上的法文可以聽發音。",
+        "items": [
+          {
+            "fr": "Vous longez la rivière.",
+            "zh": "① 您沿著河走。"
+          },
+          {
+            "fr": "Vous traversez le pont.",
+            "zh": "② 您過橋。"
+          },
+          {
+            "fr": "Vous allez tout droit jusqu'au carrefour.",
+            "zh": "③ 您直走到十字路口。"
+          },
+          {
+            "fr": "Vous descendez l'avenue.",
+            "zh": "④ 您沿著大道往下走。"
+          },
+          {
+            "fr": "Au bout, vous tournez à gauche.",
+            "zh": "⑤ 走到底，左轉。"
+          },
+          {
+            "fr": "Vous prenez la deuxième à droite.",
+            "zh": "⑥ 您走右邊第二條（路）。"
+          },
+          {
+            "fr": "À gauche, sur le trottoir de droite, vous avez la mairie.",
+            "zh": "⑦ 左轉，市政府就在右側的人行道上。"
+          }
+        ],
+        "visual": "itineraire-mairie"
+      },
+      {
+        "heading": "⑤ ★ 左右要從走路的人來看",
+        "note": "最容易錯的地方：地圖的左右 ≠ 走路的人的左右。第 ④ 步在地圖上往下走，人面向下方，所以他的左手是地圖的右邊。做這種題目時，把自己想成地圖上的小人。",
+        "items": [
+          {
+            "fr": "Au bout, vous tournez à gauche.",
+            "zh": "⑤ 面向下方 → 左手＝地圖的右邊"
+          },
+          {
+            "fr": "Vous prenez la deuxième à droite.",
+            "zh": "⑥ 現在面向地圖右邊 → 右手＝地圖下方；跳過第一條，走第二條"
+          },
+          {
+            "fr": "la deuxième (rue) à droite",
+            "zh": "rue 是陰性，省略後仍然用 la"
+          },
+          {
+            "fr": "sur le trottoir de droite",
+            "zh": "在右側的人行道（de droite 修飾名詞；à droite 是方向）"
+          },
+          {
+            "fr": "vous avez la mairie",
+            "zh": "您就會看到市政府（指路的常用說法）"
+          },
+          {
+            "fr": "Vous descendez l'avenue.",
+            "zh": "descendre 在這裡是「沿著路往下走」，不是下車"
+          }
+        ]
+      },
+      {
+        "heading": "⑥ JUSQU'À：一直到…為止",
+        "note": "jusque + à，e 遇到母音省略成 jusqu'à。à 會跟冠詞合併，規則跟 aller à 一樣（au、à la、à l'、aux）。重點是「終點」：一路走到那裡才停。對比 au carrefour 只是「在路口」那一個點。",
+        "items": [
+          {
+            "fr": "Allez tout droit jusqu'au carrefour.",
+            "zh": "直走到十字路口。（à + le = au）"
+          },
+          {
+            "fr": "Continuez jusqu'à la gare.",
+            "zh": "繼續走到車站。"
+          },
+          {
+            "fr": "Marchez jusqu'à l'hôtel.",
+            "zh": "走到飯店。"
+          },
+          {
+            "fr": "Allez jusqu'aux feux.",
+            "zh": "走到紅綠燈那裡。（à + les = aux）"
+          },
+          {
+            "fr": "Tournez à gauche au carrefour.",
+            "zh": "對比：在十字路口左轉（只是一個點）"
+          },
+          {
+            "fr": "Je travaille jusqu'à 18 heures.",
+            "zh": "我工作到 18 點。（時間）"
+          },
+          {
+            "fr": "Il dort jusqu'à midi.",
+            "zh": "他睡到中午。"
+          },
+          {
+            "fr": "Comptez jusqu'à dix.",
+            "zh": "數到十。（數量）"
+          },
+          {
+            "fr": "Tu restes jusqu'à quand ?",
+            "zh": "你待到什麼時候？"
+          }
+        ],
+        "visual": "jusqua"
+      },
+      {
+        "heading": "⑦ 紅綠燈：rouge、orange、vert",
+        "note": "法國口語把黃燈叫 orange（橘燈）；正式的交通法規用 jaune。orange 當顏色時不加 s：les feux orange。feu 的複數是 feux。",
+        "items": [
+          {
+            "fr": "le feu rouge",
+            "zh": "紅燈"
+          },
+          {
+            "fr": "le feu orange",
+            "zh": "黃燈（法國說「橘燈」）"
+          },
+          {
+            "fr": "le feu vert",
+            "zh": "綠燈"
+          },
+          {
+            "fr": "Au feu rouge, on s'arrête.",
+            "zh": "紅燈停。"
+          },
+          {
+            "fr": "Au feu orange, on ralentit.",
+            "zh": "黃燈減速。"
+          },
+          {
+            "fr": "Au feu vert, on passe.",
+            "zh": "綠燈行。"
+          },
+          {
+            "fr": "Le feu passe au vert.",
+            "zh": "燈變綠了。"
+          },
+          {
+            "fr": "Il a grillé un feu rouge.",
+            "zh": "他闖了紅燈。（griller 本來是「烤」）"
+          },
+          {
+            "fr": "donner le feu vert",
+            "zh": "開綠燈、批准（跟中文一樣）"
+          }
+        ],
+        "visual": "feux"
+      },
+      {
+        "heading": "⑧ 課堂補充單字",
+        "note": "老師寫在課本旁邊的字。★ 公園是 un jardin public（jardin 陽性，不是 publique）；公車站是 un arrêt de bus（兩個 r，來自 s'arrêter）；塞車是 un embouteillage（em 開頭）。",
+        "items": [
+          {
+            "fr": "un sens interdit",
+            "zh": "禁止進入（單行道的逆向）"
+          },
+          {
+            "fr": "un trottoir",
+            "zh": "人行道"
+          },
+          {
+            "fr": "un arrêt de bus",
+            "zh": "公車站"
+          },
+          {
+            "fr": "une autoroute",
+            "zh": "高速公路"
+          },
+          {
+            "fr": "un commissariat de police",
+            "zh": "警察局"
+          },
+          {
+            "fr": "un jardin public / un parc municipal",
+            "zh": "公園／市立公園"
+          },
+          {
+            "fr": "longer = marcher le long de",
+            "zh": "沿著…走"
+          },
+          {
+            "fr": "marcher autour de",
+            "zh": "在…周圍走"
+          },
+          {
+            "fr": "faire le tour du parc",
+            "zh": "繞公園一圈（de + le = du）"
+          },
+          {
+            "fr": "un embouteillage = un bouchon",
+            "zh": "塞車"
+          }
+        ],
+        "visual": "chemin-vocab"
+      }
+    ],
+    "points": [
+      "demander son chemin＝問路；son 跟著主詞換：je demande mon chemin。",
+      "pour + 原形＝要去…的話：Pour aller à la gare, …",
+      "★ 序數前面要有冠詞：à la première rue、la deuxième à droite（rue 可省略）。",
+      "entrer dans（走進）、traverser au feu（在紅綠燈處過馬路）、longer（沿著走）、monter / descendre（上／下）。",
+      "★★ 看地圖時，左右要從走路的人來看：往下走時，左手＝地圖的右邊。",
+      "jusqu'à＝一直到…為止：jusqu'au carrefour、jusqu'à la gare、jusqu'à l'hôtel、jusqu'aux feux；也能用在時間、數量。",
+      "紅綠燈：le feu rouge / orange / vert；on s'arrête、on ralentit、on passe。",
+      "拼字：un jardin public、un arrêt de bus、un embouteillage、au feu vert（feu 陽性）。"
+    ],
+    "drill": [
+      {
+        "fr": "Excusez-moi, pour aller à la gare, s'il vous plaît ?",
+        "zh": "不好意思，請問去車站怎麼走？"
+      },
+      {
+        "fr": "Pour aller à la gare, tu vas tout droit, puis tu prends la première rue à droite.",
+        "zh": "去車站：直走，然後走右邊第一條路。"
+      },
+      {
+        "fr": "Il entre dans l'immeuble.",
+        "zh": "他走進大樓。"
+      },
+      {
+        "fr": "Il longe la rivière.",
+        "zh": "他沿著河走。"
+      },
+      {
+        "fr": "Il monte les escaliers.",
+        "zh": "他上樓梯。"
+      },
+      {
+        "fr": "Vous traversez le pont.",
+        "zh": "您過橋。"
+      },
+      {
+        "fr": "Vous allez tout droit jusqu'au carrefour.",
+        "zh": "您直走到十字路口。"
+      },
+      {
+        "fr": "Au bout, vous tournez à gauche.",
+        "zh": "走到底，左轉。"
+      },
+      {
+        "fr": "Vous prenez la deuxième à droite.",
+        "zh": "走右邊第二條路。"
+      },
+      {
+        "fr": "À gauche, sur le trottoir de droite, vous avez la mairie.",
+        "zh": "左轉，市政府在右側人行道。"
+      },
+      {
+        "fr": "Au feu rouge, on s'arrête.",
+        "zh": "紅燈停。"
+      },
+      {
+        "fr": "Au feu vert, on passe.",
+        "zh": "綠燈行。"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "「問路」怎麼說？",
+        "options": [
+          "demander son chemin",
+          "demander sa chemin",
+          "demander son rue"
+        ],
+        "answer": 0,
+        "why": "chemin 是陽性 → son chemin。"
+      },
+      {
+        "q": "Pour aller à la gare, tu tournes à droite à ___ première rue.",
+        "options": [
+          "la",
+          "—（不用冠詞）",
+          "une"
+        ],
+        "answer": 0,
+        "why": "★ 序數前面要有定冠詞：à la première rue。"
+      },
+      {
+        "q": "Il entre ___ l'immeuble.（他走進大樓）",
+        "options": [
+          "dans",
+          "à",
+          "sur"
+        ],
+        "answer": 0,
+        "why": "entrer dans + 地點：走進…裡面。"
+      },
+      {
+        "q": "「他沿著河走」是？",
+        "options": [
+          "Il longe la rivière.",
+          "Il traverse la rivière.",
+          "Il monte la rivière."
+        ],
+        "answer": 0,
+        "why": "longer＝沿著；traverser 是穿過。"
+      },
+      {
+        "q": "Allez tout droit ___ carrefour.（直走到十字路口）",
+        "options": [
+          "jusqu'au",
+          "jusqu'à le",
+          "jusque au"
+        ],
+        "answer": 0,
+        "why": "à + le 要合併成 au：jusqu'au。"
+      },
+      {
+        "q": "Je travaille ___ 18 heures.（我工作到 18 點）",
+        "options": [
+          "jusqu'à",
+          "depuis",
+          "pendant"
+        ],
+        "answer": 0,
+        "why": "jusqu'à＝到…為止；depuis 是「從…以來」。"
+      },
+      {
+        "q": "在地圖上往下走，這時「左轉」是往地圖的哪一邊？",
+        "options": [
+          "地圖的右邊",
+          "地圖的左邊",
+          "地圖的上面"
+        ],
+        "answer": 0,
+        "why": "★ 面向下方時，左手在地圖的右邊。左右要從走路的人來看。"
+      },
+      {
+        "q": "法國人說黃燈通常說？",
+        "options": [
+          "le feu orange",
+          "le feu jaune",
+          "le feu rouge"
+        ],
+        "answer": 0,
+        "why": "口語說 orange（橘燈）；jaune 是法規用語。"
+      },
+      {
+        "q": "Au feu rouge, on ___ .",
+        "options": [
+          "s'arrête",
+          "passe",
+          "ralentit"
+        ],
+        "answer": 0,
+        "why": "紅燈停 → on s'arrête；綠燈 → on passe；黃燈 → on ralentit。"
+      },
+      {
+        "q": "「公園」哪一個拼法正確？",
+        "options": [
+          "un jardin public",
+          "un jardin publique",
+          "une jardin public"
+        ],
+        "answer": 0,
+        "why": "jardin 是陽性，形容詞用陽性 public。"
+      }
+    ]
+  },
+  {
+    "id": "nombres-ordinaux",
+    "date": "2026-11-30",
+    "title": "LES NOMBRES ORDINAUX — 序數：premier、deuxième… 與分數、-aine",
+    "summary": "🏢 第一、第二、第三……法文只要在數字後面加 -ième，就像英文的 -th。學會三個小例外（premier、cinquième、neuvième）、法國的樓層怎麼算，再加上「大約十個」的 -aine、分數和百分比。",
+    "sections": [
+      {
+        "heading": "① 規則：數字 + -ième（＝英文的 -th）",
+        "note": "老師畫的藍色箭頭：-ième 就是英文的 -th（fourth、fifth）。字尾有 e 先拿掉再加；★ cinq 要加 u，neuf 的 f 變成 v。",
+        "items": [
+          {
+            "fr": "deux → deuxième",
+            "zh": "第二"
+          },
+          {
+            "fr": "trois → troisième",
+            "zh": "第三"
+          },
+          {
+            "fr": "quatre → quatrième",
+            "zh": "第四（去 e）"
+          },
+          {
+            "fr": "cinq → cinquième",
+            "zh": "第五（★ 加 u）"
+          },
+          {
+            "fr": "neuf → neuvième",
+            "zh": "第九（★ f → v）"
+          },
+          {
+            "fr": "onze → onzième",
+            "zh": "第十一（去 e）"
+          },
+          {
+            "fr": "un → premier, première",
+            "zh": "第一（不規則，分陰陽性）"
+          }
+        ],
+        "visual": "ordinaux-regle"
+      },
+      {
+        "heading": "② 1ᵉʳ～10ᵉ",
+        "note": "縮寫：1ᵉʳ＝premier、1ʳᵉ＝première，其他都是數字加 ᵉ（2ᵉ、3ᵉ）。deuxième、sixième、dixième 的 x 唸 [z]；septième 的 p 不唸；second 的 c 唸 [g]。",
+        "items": [
+          {
+            "fr": "premier, première",
+            "zh": "第一（1ᵉʳ／1ʳᵉ）"
+          },
+          {
+            "fr": "deuxième, second",
+            "zh": "第二（只有兩個時傳統上用 second）"
+          },
+          {
+            "fr": "troisième",
+            "zh": "第三"
+          },
+          {
+            "fr": "quatrième",
+            "zh": "第四"
+          },
+          {
+            "fr": "cinquième",
+            "zh": "第五"
+          },
+          {
+            "fr": "sixième",
+            "zh": "第六"
+          },
+          {
+            "fr": "septième",
+            "zh": "第七"
+          },
+          {
+            "fr": "huitième",
+            "zh": "第八"
+          },
+          {
+            "fr": "neuvième",
+            "zh": "第九"
+          },
+          {
+            "fr": "dixième",
+            "zh": "第十"
+          }
+        ]
+      },
+      {
+        "heading": "③ 11ᵉ 以後：只有最後一個數字變",
+        "note": "整串數字照念，只把最後一個字改成 -ième。★ 21ᵉ 是 vingt et unième，不是 vingt et premier；80 的 quatre-vingts 變序數時去掉 s。",
+        "items": [
+          {
+            "fr": "onzième, douzième, treizième",
+            "zh": "第 11、12、13"
+          },
+          {
+            "fr": "quatorzième, quinzième, seizième",
+            "zh": "第 14、15、16"
+          },
+          {
+            "fr": "dix-septième, dix-huitième, dix-neuvième",
+            "zh": "第 17、18、19"
+          },
+          {
+            "fr": "vingtième",
+            "zh": "第 20"
+          },
+          {
+            "fr": "vingt et unième",
+            "zh": "第 21（★ 不是 premier）"
+          },
+          {
+            "fr": "trentième, trente et unième",
+            "zh": "第 30、31"
+          },
+          {
+            "fr": "soixante-dixième, soixante et onzième",
+            "zh": "第 70、71"
+          },
+          {
+            "fr": "quatre-vingtième",
+            "zh": "第 80（去 s）"
+          },
+          {
+            "fr": "quatre-vingt-onzième",
+            "zh": "第 91（沒有 et）"
+          },
+          {
+            "fr": "centième, millième, millionième",
+            "zh": "第 100、1000、1000000"
+          }
+        ]
+      },
+      {
+        "heading": "④ 住幾樓？法國的一樓叫 rez-de-chaussée",
+        "note": "法國從地面層 rez-de-chaussée 開始，往上才是 premier étage，所以法國的樓層數字都比台灣少 1。電梯上的 RDC 或 0 就是地面層。",
+        "items": [
+          {
+            "fr": "le rez-de-chaussée",
+            "zh": "地面層（台灣的 1 樓）"
+          },
+          {
+            "fr": "J'habite au premier étage.",
+            "zh": "我住在二樓。"
+          },
+          {
+            "fr": "J'habite au cinquième étage.",
+            "zh": "我住在六樓。"
+          },
+          {
+            "fr": "Le bureau est au troisième étage.",
+            "zh": "辦公室在四樓。"
+          },
+          {
+            "fr": "Tu habites à quel étage ?",
+            "zh": "你住幾樓？"
+          }
+        ],
+        "visual": "ordinaux-immeuble"
+      },
+      {
+        "heading": "⑤ 序數放進句子裡",
+        "note": "序數像形容詞一樣放在名詞前面，要有冠詞。只有 premier / second 分陰陽性，-ième 陰陽同形。",
+        "items": [
+          {
+            "fr": "Prenez la deuxième rue à droite.",
+            "zh": "走右邊第二條路。"
+          },
+          {
+            "fr": "C'est la première fois.",
+            "zh": "這是第一次。"
+          },
+          {
+            "fr": "le premier mai, le deux mai",
+            "zh": "5 月 1 日、5 月 2 日（★ 日期只有一號用序數）"
+          },
+          {
+            "fr": "le onzième arrondissement",
+            "zh": "巴黎第 11 區（★ le 不縮寫成 l'）"
+          },
+          {
+            "fr": "Il est arrivé premier.",
+            "zh": "他得了第一名。"
+          },
+          {
+            "fr": "le vingt et unième siècle",
+            "zh": "21 世紀"
+          },
+          {
+            "fr": "François Iᵉʳ, Louis XIV",
+            "zh": "法蘭索瓦一世（premier）、路易十四（quatorze：國王除了一世都用基數）"
+          }
+        ]
+      },
+      {
+        "heading": "⑥ -aine：大約的數量",
+        "note": "數字加 -aine 變成「大約多少」的名詞，全部是陰性（une）。後面接名詞要用 de / d'，跟量詞的規則一樣。une douzaine 是剛好 12（一打）。",
+        "items": [
+          {
+            "fr": "une dizaine",
+            "zh": "大約 10"
+          },
+          {
+            "fr": "une douzaine",
+            "zh": "一打（12）"
+          },
+          {
+            "fr": "une quinzaine",
+            "zh": "大約 15；也指「兩個星期」"
+          },
+          {
+            "fr": "une vingtaine",
+            "zh": "大約 20"
+          },
+          {
+            "fr": "une centaine",
+            "zh": "大約 100"
+          },
+          {
+            "fr": "une douzaine d'œufs",
+            "zh": "一打蛋"
+          },
+          {
+            "fr": "une dizaine de personnes",
+            "zh": "大約十個人"
+          },
+          {
+            "fr": "des centaines de touristes",
+            "zh": "好幾百個遊客"
+          }
+        ],
+        "visual": "aines"
+      },
+      {
+        "heading": "⑦ 分數與百分比",
+        "note": "1/2、1/3、1/4 是特別的字（un demi、un tiers、un quart），從 1/5 開始跟序數一樣。分子大於 1 時分母加 s：trois quarts。百分比＝數字 + pour cent，dix pour cent 的 x 不發音。",
+        "items": [
+          {
+            "fr": "un demi",
+            "zh": "二分之一"
+          },
+          {
+            "fr": "la moitié du gâteau",
+            "zh": "蛋糕的一半（日常說「一半」用 la moitié）"
+          },
+          {
+            "fr": "un tiers",
+            "zh": "三分之一"
+          },
+          {
+            "fr": "un quart",
+            "zh": "四分之一（報時的 et quart）"
+          },
+          {
+            "fr": "un cinquième",
+            "zh": "五分之一"
+          },
+          {
+            "fr": "deux tiers, trois quarts",
+            "zh": "三分之二、四分之三"
+          },
+          {
+            "fr": "une demi-heure, une heure et demie",
+            "zh": "半小時、一個半小時"
+          },
+          {
+            "fr": "dix pour cent",
+            "zh": "10 %"
+          },
+          {
+            "fr": "cinquante pour cent",
+            "zh": "50 %"
+          },
+          {
+            "fr": "cinquante pour cent des étudiants",
+            "zh": "50 % 的學生（de + les = des）"
+          }
+        ],
+        "visual": "fractions"
+      }
+    ],
+    "points": [
+      "★ 序數＝數字 + -ième，就像英文的 -th。",
+      "字尾有 e 先拿掉：quatrième、onzième、trentième；★ cinquième（加 u）、neuvième（f → v）。",
+      "第一：premier / première（唯一分陰陽的）；第二：deuxième 或 second。",
+      "21ᵉ＝vingt et unième，不是 vingt et premier；80ᵉ＝quatre-vingtième（去 s）。",
+      "★ 法國的 rez-de-chaussée＝台灣的 1 樓，premier étage＝2 樓。",
+      "日期只有一號用序數：le premier mai，但 le deux mai。",
+      "-aine＝大約：une dizaine de personnes、une douzaine d'œufs（剛好 12）。",
+      "分數：un demi、un tiers、un quart，從 un cinquième 開始跟序數一樣；百分比：dix pour cent。"
+    ],
+    "drill": [
+      {
+        "fr": "premier, deuxième, troisième",
+        "zh": "第一、第二、第三"
+      },
+      {
+        "fr": "quatrième, cinquième, sixième",
+        "zh": "第四、第五、第六"
+      },
+      {
+        "fr": "septième, huitième, neuvième, dixième",
+        "zh": "第七到第十"
+      },
+      {
+        "fr": "vingt et unième",
+        "zh": "第 21"
+      },
+      {
+        "fr": "Prenez la deuxième rue à droite.",
+        "zh": "走右邊第二條路。"
+      },
+      {
+        "fr": "C'est la première fois.",
+        "zh": "這是第一次。"
+      },
+      {
+        "fr": "J'habite au cinquième étage.",
+        "zh": "我住在六樓。"
+      },
+      {
+        "fr": "le rez-de-chaussée",
+        "zh": "地面層（台灣 1 樓）"
+      },
+      {
+        "fr": "une douzaine d'œufs",
+        "zh": "一打蛋"
+      },
+      {
+        "fr": "un tiers, un quart",
+        "zh": "三分之一、四分之一"
+      },
+      {
+        "fr": "cinquante pour cent",
+        "zh": "50 %"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "「第五」怎麼拼？",
+        "options": [
+          "cinquième",
+          "cinqième",
+          "cinquème"
+        ],
+        "answer": 0,
+        "why": "★ cinq 要加 u：cinquième。"
+      },
+      {
+        "q": "「第九」怎麼拼？",
+        "options": [
+          "neuvième",
+          "neufième",
+          "neuvieme"
+        ],
+        "answer": 0,
+        "why": "★ neuf 的 f 變 v：neuvième。"
+      },
+      {
+        "q": "「第四」怎麼拼？",
+        "options": [
+          "quatrième",
+          "quatreième",
+          "quatrieme"
+        ],
+        "answer": 0,
+        "why": "quatre 字尾的 e 先拿掉再加 -ième。"
+      },
+      {
+        "q": "「第 21」是？",
+        "options": [
+          "vingt et unième",
+          "vingt et premier",
+          "vingt-premier"
+        ],
+        "answer": 0,
+        "why": "21 以後只變最後一個數字：vingt et unième。"
+      },
+      {
+        "q": "C'est la ___ fois.（這是第一次）",
+        "options": [
+          "première",
+          "premier",
+          "unième"
+        ],
+        "answer": 0,
+        "why": "fois 是陰性 → première。"
+      },
+      {
+        "q": "J'habite au premier étage. 在台灣是幾樓？",
+        "options": [
+          "2 樓",
+          "1 樓",
+          "3 樓"
+        ],
+        "answer": 0,
+        "why": "★ 法國的地面層叫 rez-de-chaussée，premier étage 是再往上一層。"
+      },
+      {
+        "q": "5 月 1 日怎麼說？",
+        "options": [
+          "le premier mai",
+          "le un mai",
+          "le unième mai"
+        ],
+        "answer": 0,
+        "why": "日期只有一號用序數；其他用基數：le deux mai。"
+      },
+      {
+        "q": "une douzaine 是多少？",
+        "options": [
+          "12",
+          "大約 10",
+          "大約 20"
+        ],
+        "answer": 0,
+        "why": "douzaine＝一打（剛好 12）；dizaine 才是大約 10。"
+      },
+      {
+        "q": "1/4 怎麼說？",
+        "options": [
+          "un quart",
+          "un quatrième",
+          "un demi"
+        ],
+        "answer": 0,
+        "why": "1/2、1/3、1/4 是特別的字：un demi、un tiers、un quart。"
+      },
+      {
+        "q": "10 % 怎麼說？",
+        "options": [
+          "dix pour cent",
+          "dix pourcent",
+          "dixième pour cent"
+        ],
+        "answer": 0,
+        "why": "數字 + pour cent，dix 的 x 在這裡不發音。"
       }
     ]
   }

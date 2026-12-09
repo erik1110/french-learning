@@ -982,7 +982,340 @@ function OnEstIlEst() {
   )
 }
 
+/* ---------------------------- asking the way ------------------------------ */
+
+function CheminScene() {
+  return (
+    <div>
+      <div className="il-scene">
+        <Scenery sceneId="taxi" className="il-scene-bg" />
+        <div className="il-scene-cast">
+          <Character id="player" height={150} className="il-scene-char" />
+          <Character id="lea" height={150} className="il-scene-char" />
+        </div>
+        <div className="il-bubble left">
+          Pardon, pour aller à la gare ?<small>不好意思，車站怎麼走？</small>
+        </div>
+        <div className="il-bubble right">
+          Tu vas tout droit, et tu tournes à droite !<small>你直走，然後右轉！</small>
+        </div>
+      </div>
+      <p className="il-note">
+        💡 對陌生人要用 vous：<b>Vous allez</b> tout droit et <b>vous tournez</b> à droite.
+      </p>
+    </div>
+  )
+}
+
+const ACTIONS = [
+  ['⬅️', 'Il prend à gauche.', '他左轉'],
+  ['⬆️', 'Il continue tout droit.', '他繼續直走'],
+  ['🪜', 'Il monte les escaliers.', '他上樓梯'],
+  ['🌉', 'Il traverse le pont.', '他過橋'],
+  ['🚪', "Il entre dans l'immeuble.", '他走進大樓'],
+  ['🚦', 'Il traverse au feu rouge.', '他在紅綠燈處過馬路'],
+  ['➡️', 'Il tourne à droite.', '他右轉'],
+  ['🏞️', 'Il longe la rivière.', '他沿著河走'],
+]
+
+function CheminActions() {
+  return (
+    <div>
+      <div className="il-grid il-grid-4">
+        {ACTIONS.map(([icon, fr, zh]) => (
+          <div key={fr} className="il-card">
+            <span className="il-icon big">{icon}</span>
+            <p className="il-fr">{fr}</p>
+            <p className="il-zh">{zh}</p>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 老師圈起來的介係詞：entrer <b>dans</b>（走進裡面）、traverser <b>au</b> feu（à + le，在紅綠燈那裡）。
+      </p>
+    </div>
+  )
+}
+
+const FEUX = [
+  { c: 'red', name: 'le feu rouge', icon: '✋', fr: "Au feu rouge, on s'arrête.", zh: '紅燈：停下來' },
+  { c: 'orange', name: 'le feu orange', icon: '🐢', fr: 'Au feu orange, on ralentit.', zh: '黃燈（法國說「橘燈」）：減速' },
+  { c: 'green', name: 'le feu vert', icon: '🚶', fr: 'Au feu vert, on passe.', zh: '綠燈：可以走' },
+]
+
+function Feux() {
+  return (
+    <div>
+      <div className="il-feux">
+        {FEUX.map((f) => (
+          <div key={f.c} className="il-feu-row">
+            <span className="il-lamp-cell">
+              <span className={`il-lamp ${f.c}`} />
+            </span>
+            <span className="il-feu-text">
+              <span className="il-fr il-feu-name">{f.name}</span>
+              <span className="il-feu-say">
+                <span className="il-icon" aria-hidden="true">{f.icon}</span>
+                <span className="il-fr">{f.fr}</span>
+              </span>
+              <span className="il-zh">{f.zh}</span>
+            </span>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 feu 是陽性：au feu <b>vert</b>（不是 verte）。複數 des feu<b>x</b>；orange 當顏色不加 s：les feux orange。
+      </p>
+    </div>
+  )
+}
+
+const VocabChemin = vocabGrid(
+  [
+    ['⛔', 'un sens interdit', '禁止進入'],
+    ['🚶', 'un trottoir', '人行道'],
+    ['🚸', 'un passage piéton', '斑馬線'],
+    ['🚏', 'un arrêt de bus', '公車站'],
+    ['🛣️', 'une autoroute', '高速公路'],
+    ['🚓', 'un commissariat', '警察局'],
+    ['🌳', 'un jardin public', '公園'],
+    ['🔄', 'faire le tour du parc', '繞公園一圈'],
+    ['🚗', 'un embouteillage', '塞車'],
+  ],
+  '💡 拼字小心：jardin public（陽性，不是 publique）、arrêt（兩個 r）、embouteillage（em 開頭）。',
+)
+
+/* ------------------------------- ordinals --------------------------------- */
+
+// [base, stem, highlighted part, rest]
+const ORD_RULES = [
+  {
+    head: '＋ ième',
+    zh: '直接加在後面',
+    c: 'brand',
+    ex: [
+      ['deux', 'deux', 'ième', ''],
+      ['trois', 'trois', 'ième', ''],
+      ['six', 'six', 'ième', ''],
+      ['vingt', 'vingt', 'ième', ''],
+    ],
+  },
+  {
+    head: '去 e ＋ ième',
+    zh: '字尾的 e 先拿掉',
+    c: 'ok',
+    ex: [
+      ['quatre', 'quatr', 'ième', ''],
+      ['onze', 'onz', 'ième', ''],
+      ['trente', 'trent', 'ième', ''],
+      ['mille', 'mill', 'ième', ''],
+    ],
+  },
+  {
+    head: '★ 拼字例外',
+    zh: 'cinq 加 u；neuf 的 f 變 v',
+    c: 'warn',
+    ex: [
+      ['cinq', 'cinq', 'u', 'ième'],
+      ['neuf', 'neu', 'v', 'ième'],
+    ],
+  },
+  {
+    head: '★ 第一名不規則',
+    zh: '唯一分陰陽性的',
+    c: 'fem',
+    ex: [
+      ['un', '', 'premier', ' ♂'],
+      ['une', '', 'première', ' ♀'],
+    ],
+  },
+]
+
+function OrdinauxRegle() {
+  return (
+    <div>
+      <div className="il-grid il-grid-2">
+        {ORD_RULES.map((r) => (
+          <div key={r.head} className={`il-col il-c-${r.c}`}>
+            <p className="il-col-head">{r.head}</p>
+            <p className="il-zh">{r.zh}</p>
+            <ul className="il-list">
+              {r.ex.map(([base, stem, hl, rest]) => (
+                <li key={base}>
+                  <span className="il-ord-base">{base}</span>
+                  <span className="il-ord-arrow" aria-hidden="true">→</span>
+                  <span>
+                    {stem}
+                    <b className="il-end hl">{hl}</b>
+                    {rest}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 老師的藍色箭頭：-ième 就是英文的 <b>-th</b>。fourth＝quatrième、fifth＝cinquième、ninth＝neuvième（英文的 nine 變 ninth 也會掉字母）。
+      </p>
+    </div>
+  )
+}
+
+const ETAGES = [
+  ['au cinquième étage', '6 樓', 'emma'],
+  ['au quatrième étage', '5 樓', 'karim'],
+  ['au troisième étage', '4 樓', 'sophie'],
+  ['au deuxième étage', '3 樓', 'thomas'],
+  ['au premier étage', '2 樓', 'lea'],
+  ['au rez-de-chaussée', '1 樓', 'bernard'],
+]
+
+function Immeuble() {
+  return (
+    <div>
+      <div className="il-building">
+        <div className="il-roof" aria-hidden="true" />
+        {ETAGES.map(([fr, tw, who], i) => (
+          <div key={fr} className={i === ETAGES.length - 1 ? 'il-floor ground' : 'il-floor'}>
+            <span className="il-floor-win" aria-hidden="true">
+              <Avatar id={who} size={34} />
+            </span>
+            <span className="il-fr">J'habite {fr}.</span>
+            <span className="il-floor-tw">台灣 {tw}</span>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 法國從地面層 <b>rez-de-chaussée</b>（電梯上寫 RDC 或 0）開始算，往上一層才是 premier étage，所以法國的樓層數字都比台灣少 1。
+      </p>
+    </div>
+  )
+}
+
+const VocabAines = vocabGrid(
+  [
+    ['🥚', "une douzaine d'œufs", '一打蛋（剛好 12 個）'],
+    ['👥', 'une dizaine de personnes', '大約十個人'],
+    ['🎂', "une vingtaine d'années", '二十歲左右'],
+    ['📆', 'une quinzaine de jours', '大約兩個星期'],
+    ['💶', "une centaine d'euros", '大約一百歐元'],
+    ['📸', 'des centaines de touristes', '好幾百個遊客'],
+  ],
+  '💡 -aine 全部是陰性（une），後面接名詞用 de / d\'，跟量詞的規則一樣。',
+)
+
+const FRACTIONS = [
+  ['1/2', 'un demi', 50, '口語的「一半」：la moitié'],
+  ['1/3', 'un tiers', 33.34, '特別的字'],
+  ['1/4', 'un quart', 25, '報時的 et quart'],
+  ['1/5', 'un cinquième', 20, '從這裡起＝序數'],
+]
+
+function Fractions() {
+  return (
+    <div>
+      <div className="il-grid il-grid-4">
+        {FRACTIONS.map(([n, fr, p, zh]) => (
+          <div key={n} className="il-card">
+            <span className="il-pie" style={{ '--p': `${p}%` }} aria-hidden="true" />
+            <p className="il-frac">{n}</p>
+            <p className="il-fr">{fr}</p>
+            <p className="il-zh">{zh}</p>
+          </div>
+        ))}
+      </div>
+      <div className="il-grid il-grid-2 il-gap-top">
+        {[
+          ['10 %', 'dix pour cent', 10],
+          ['50 %', 'cinquante pour cent', 50],
+        ].map(([n, fr, p]) => (
+          <div key={n} className="il-card">
+            <p className="il-frac">{n}</p>
+            <span className="il-bar" style={{ '--p': `${p}%` }} aria-hidden="true" />
+            <p className="il-fr">{fr}</p>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 分子大於 1，分母加 s：trois quart<b>s</b>（3/4）、deux cinquième<b>s</b>（2/5）。
+      </p>
+    </div>
+  )
+}
+
+/* ------------------------------ possessives ------------------------------- */
+
+const MIEN = [
+  { icon: '👜', a: "C'est mon sac.", b: "C'est le mien.", zh: 'sac 陽性單數', cls: 'masc' },
+  { icon: '⌚', a: "C'est ma montre.", b: "C'est la mienne.", zh: 'montre 陰性單數', cls: 'fem' },
+  { icon: '📚', a: 'Ce sont mes livres.', b: 'Ce sont les miens.', zh: 'livres 複數', cls: 'plural' },
+]
+
+function PossessifsMien() {
+  return (
+    <div>
+      <div className="il-grid il-grid-3">
+        {MIEN.map((m) => (
+          <div key={m.a} className={`il-col il-c-${m.cls} il-center`}>
+            <span className="il-icon huge">{m.icon}</span>
+            <p className="il-fr">{m.a}</p>
+            <span className="il-ord-arrow" aria-hidden="true">⬇</span>
+            <p className="il-fr il-poss-b">{m.b}</p>
+            <p className="il-zh">{m.zh}</p>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">💡 mon / ma / mes 後面一定接名詞；le mien 本身就代替了「所有格＋名詞」，前面要有 le / la / les。</p>
+    </div>
+  )
+}
+
+function PossessifsSonSa() {
+  const things = [
+    ['👨', 'son père'],
+    ['👩', 'sa mère'],
+    ['👨‍👩‍👧', 'ses parents'],
+  ]
+  return (
+    <div>
+      <div className="il-grid il-grid-2">
+        {[
+          ['paul', 'Paul 的（男生）', 'masc'],
+          ['julie', 'Julie 的（女生）', 'fem'],
+        ].map(([id, label, cls]) => (
+          <div key={id} className={`il-col il-c-${cls} il-center`}>
+            <Avatar id={id} size={52} />
+            <p className="il-col-head il-small-head">{label}</p>
+            <ul className="il-list">
+              {things.map(([i, t]) => (
+                <li key={t}>
+                  <span className="il-icon">{i}</span>
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p className="il-note">
+        💡 兩邊一模一樣！son / sa / ses 看的是後面的東西（père 陽性、mère 陰性），不管主人是男是女。英文要分 his / her，法文不用。
+      </p>
+    </div>
+  )
+}
+
 export const LESSON_ILLUSTRATIONS = {
+  'chemin-scene': { title: '情境：在街上問路', render: CheminScene },
+  'chemin-actions': { title: '圖解：走路的八個動作', render: CheminActions },
+  feux: { title: '圖解：紅綠燈 rouge / orange / vert', render: Feux },
+  'chemin-vocab': { title: '圖解：路上的單字', render: VocabChemin },
+  'ordinaux-regle': { title: '圖解：數字怎麼變成序數', render: OrdinauxRegle },
+  'ordinaux-immeuble': { title: '圖解：法國公寓的樓層', render: Immeuble },
+  aines: { title: '圖解：-aine 大約的數量', render: VocabAines },
+  fractions: { title: '圖解：分數與百分比', render: Fractions },
+  'possessifs-mien': { title: '圖解：mon sac → le mien', render: PossessifsMien },
+  'possessifs-son-sa': { title: '圖解：son / sa 看東西，不看主人', render: PossessifsSonSa },
   'etre-people': { title: '圖解：être 的九個人稱', render: EtrePeople },
   semaine: { title: '圖解：一週七天與前天、今天、後天', render: Semaine },
   'mois-saisons': { title: '圖解：十二個月與四季', render: MoisSaisons },

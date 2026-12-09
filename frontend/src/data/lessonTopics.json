@@ -36,7 +36,9 @@
     "lessons": [
       { "id": "les-quantites", "focus": "部分冠詞 du / de la，有量時冠詞變 de" },
       { "id": "restaurant-commander", "focus": "實戰：在餐廳入座、點餐、買單" },
-      { "id": "adjectifs-demonstratifs", "focus": "ce / cet / cette / ces 與 ce matin、cette année" }
+      { "id": "adjectifs-demonstratifs", "focus": "ce / cet / cette / ces 與 ce matin、cette année" },
+      { "id": "les-possessifs", "focus": "mon / ma / mes、son / sa 看東西不看人，le mien / la mienne" },
+      { "id": "nombres-ordinaux", "focus": "premier、deuxième…、法國樓層、-aine、分數與百分比" }
     ]
   },
   {
@@ -62,7 +64,8 @@
       { "id": "aller-lieu", "focus": "aller 變位，à / au / à la / à l' / chez" },
       { "id": "aller-pays-transport", "focus": "en / au / aux + 國家，en vs à + 交通工具，近未來" },
       { "id": "aller-devoirs", "focus": "作業詳解：自己判斷介係詞" },
-      { "id": "les-directions", "focus": "問路指路、prendre / tourner 變位、Bon courage / Merde" }
+      { "id": "les-directions", "focus": "問路指路、aller / prendre / tourner 變位、Bon courage / Merde" },
+      { "id": "demander-son-chemin", "focus": "看地圖指路、jusqu'à、紅綠燈、左右看走路的人" }
     ]
   },
   {
