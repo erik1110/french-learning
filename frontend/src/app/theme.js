@@ -1,4 +1,4 @@
-// Colour scheme: 'auto' follows the OS, 'light' / 'dark' pin it.
+// Colour scheme: 'light' (default), 'dark', or 'auto' to follow the OS.
 // The resolved value is written to <html data-theme> so the CSS can switch
 // tokens, and persisted in localStorage so the choice survives reloads.
 
@@ -18,9 +18,9 @@ function prefersDark() {
 export function getTheme() {
   try {
     const v = localStorage.getItem(K_THEME)
-    return v === 'light' || v === 'dark' || v === 'auto' ? v : 'auto'
+    return v === 'light' || v === 'dark' || v === 'auto' ? v : 'light'
   } catch {
-    return 'auto'
+    return 'light'
   }
 }
 
