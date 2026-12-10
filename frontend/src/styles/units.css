@@ -42,7 +42,7 @@
 .ud-m .ud-avatar { background: var(--masc-soft); }
 .ud-bubble {
   position: relative;
-  max-width: min(560px, 80%);
+  max-width: min(680px, 80%);
   padding: var(--sp-2) var(--sp-3);
   border-radius: var(--r-lg);
   border: 1px solid var(--border);

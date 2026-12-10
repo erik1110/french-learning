@@ -170,7 +170,7 @@ export default function App() {
           </div>
         </header>
 
-        <main id="main" className="view" key={route.tab}>
+        <main id="main" className={`view view-${route.tab}`} key={route.tab}>
           {route.tab === 'home' && <HomeView cards={cards} />}
           {route.tab === 'course' && <CourseView route={route} />}
           {route.tab === 'lessons' && <LessonsView route={route} />}

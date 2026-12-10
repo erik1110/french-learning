@@ -199,6 +199,8 @@
   margin: 0 auto;
   padding: var(--sp-5) clamp(var(--sp-4), 3vw, var(--sp-6)) var(--sp-7);
 }
+/* Unit lessons: unit list + dialogue side by side need more room. */
+.view.view-lessons { max-width: 1440px; }
 
 /* --- settings popover --- */
 .settings-anchor {
