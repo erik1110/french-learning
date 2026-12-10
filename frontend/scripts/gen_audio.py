@@ -72,21 +72,28 @@ async def record(key: str, text: str, voice: str, rate: str, sem: asyncio.Semaph
 async def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--voice", default="fr-FR-YvetteNeural")
+    ap.add_argument("--male-voice", default="fr-FR-YvesNeural", help="for entries marked voice: m")
     ap.add_argument("--rate", default="-5%", help="edge-tts rate, e.g. -10%%")
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="only record N clips (for a trial run)")
     ap.add_argument("--prune", action="store_true")
     args = ap.parse_args()
 
-    texts: dict[str, str] = json.loads(TEXTS.read_text())
-    todo = [(k, t) for k, t in texts.items() if not clip_path(k).exists()]
+    # Values are a phrase (default voice) or {"text": ..., "voice": "m"}.
+    texts: dict = json.loads(TEXTS.read_text())
+    voices = {"f": args.voice, "m": args.male_voice}
+    todo = [
+        (k, t, args.voice) if isinstance(t, str) else (k, t["text"], voices[t.get("voice", "f")])
+        for k, t in texts.items()
+        if not clip_path(k).exists()
+    ]
     print(f"{len(texts)} phrases, {len(texts) - len(todo)} already recorded, {len(todo)} to record")
     if args.limit:
         todo = todo[: args.limit]
 
     sem = asyncio.Semaphore(args.jobs)
     done = failed = 0
-    tasks = [asyncio.create_task(record(k, t, args.voice, args.rate, sem)) for k, t in todo]
+    tasks = [asyncio.create_task(record(k, t, v, args.rate, sem)) for k, t, v in todo]
     for fut in asyncio.as_completed(tasks):
         if await fut:
             done += 1

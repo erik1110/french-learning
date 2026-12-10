@@ -75,7 +75,8 @@ npm run preview  # preview the build locally
 ## Regenerating audio
 
 Every phrase the site can speak is recorded once with a neural French voice
-(edge-tts, `fr-FR-YvetteNeural`). After adding or editing content:
+(edge-tts, `fr-FR-YvetteNeural`; male dialogue lines use `fr-FR-YvesNeural`).
+After adding or editing content:
 
 ```bash
 cd frontend
@@ -86,7 +87,9 @@ scripts/.venv/bin/python scripts/gen_audio.py --prune   # record only new ones
 
 Phrases without a clip still play through the browser voice, so this can be
 run whenever convenient. Per-lesson 🌍「本課在真實世界」phrases live in
-`src/data/realWorld.json`, keyed by lesson id.
+`src/data/realWorld.json`, keyed by lesson id. Each lesson is also a unit
+(課程複習): its opening Léa / Hugo dialogue, vocabulary and links to related
+units live in `src/data/lessonUnits.json`, also keyed by lesson id.
 
 ## Deploy to GitHub Pages
 

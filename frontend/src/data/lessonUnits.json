@@ -1,0 +1,4124 @@
+{
+ "etre": {
+  "scene": "開學第一天，Léa 和 Hugo 在語言學校的教室裡認識。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Bonjour ! Je suis Hugo. Et toi ?",
+    "zh": "你好！我是 Hugo。妳呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, je suis Léa. Tu es étudiant ?",
+    "zh": "我是 Léa。你是學生嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, je suis étudiant. Et toi, tu es professeure ?",
+    "zh": "對，我是學生。那妳是老師嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, je suis étudiante aussi. Nous sommes dans la même classe !",
+    "zh": "不是，我也是學生。我們同一班！"
+   },
+   {
+    "s": "m",
+    "fr": "Super ! Tu es française ?",
+    "zh": "太好了！妳是法國人嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, je suis de Lyon. Et toi, tu es taïwanais ?",
+    "zh": "對，我是里昂人。你是台灣人嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, je suis taïwanais. Je suis un peu fatigué aujourd'hui !",
+    "zh": "對，我是台灣人。我今天有點累！"
+   },
+   {
+    "s": "f",
+    "fr": "Moi aussi ! On est fatigués, mais on est contents.",
+    "zh": "我也是！我們很累，但很開心。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "être",
+    "zh": "是（英文的 be）"
+   },
+   {
+    "fr": "étudiant / étudiante",
+    "zh": "學生（男／女）"
+   },
+   {
+    "fr": "professeur / professeure",
+    "zh": "老師"
+   },
+   {
+    "fr": "français / française",
+    "zh": "法國人；法國的"
+   },
+   {
+    "fr": "taïwanais / taïwanaise",
+    "zh": "台灣人；台灣的"
+   },
+   {
+    "fr": "fatigué / fatiguée",
+    "zh": "累的"
+   },
+   {
+    "fr": "content / contente",
+    "zh": "開心的"
+   },
+   {
+    "fr": "la classe",
+    "zh": "班級；教室"
+   },
+   {
+    "fr": "aussi",
+    "zh": "也"
+   },
+   {
+    "fr": "aujourd'hui",
+    "zh": "今天"
+   }
+  ],
+  "related": [
+   {
+    "id": "cest-il-est",
+    "why": "être 的 il est / elle est，跟 c'est 差在哪"
+   },
+   {
+    "id": "self-intro-questions",
+    "why": "把 être 用在完整的自我介紹問答"
+   },
+   {
+    "id": "pays-nationalite",
+    "why": "國籍形容詞的陰陽性，接在 être 後面"
+   }
+  ]
+ },
+ "pays-nationalite": {
+  "scene": "Léa 問 Hugo 住在哪裡，兩人聊起住在各國的朋友。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Hugo, tu habites à Taïwan ?",
+    "zh": "Hugo，你住在台灣嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, maintenant j'habite en France, à Paris.",
+    "zh": "不，我現在住在法國，在巴黎。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu connais l'Espagne ?",
+    "zh": "你熟悉西班牙嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, je connais bien l'Espagne. Mon ami Diego est espagnol, il habite à Madrid.",
+    "zh": "熟，我很熟西班牙。我朋友 Diego 是西班牙人，住在馬德里。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, j'ai une amie japonaise. Elle habite au Japon, à Tokyo.",
+    "zh": "我有一個日本朋友，她住在日本東京。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ta sœur ?",
+    "zh": "那妳姊姊呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Elle habite aux États-Unis, à New York. Elle est presque américaine maintenant !",
+    "zh": "她住在美國紐約。她現在幾乎是美國人了！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "habiter",
+    "zh": "居住"
+   },
+   {
+    "fr": "connaître",
+    "zh": "認識；熟悉（人、地方）"
+   },
+   {
+    "fr": "en France",
+    "zh": "在法國（陰性國家用 en）"
+   },
+   {
+    "fr": "au Japon",
+    "zh": "在日本（陽性國家用 au）"
+   },
+   {
+    "fr": "aux États-Unis",
+    "zh": "在美國（複數國家用 aux）"
+   },
+   {
+    "fr": "à Paris",
+    "zh": "在巴黎（城市用 à）"
+   },
+   {
+    "fr": "espagnol / espagnole",
+    "zh": "西班牙人；西班牙的"
+   },
+   {
+    "fr": "japonais / japonaise",
+    "zh": "日本人；日本的"
+   },
+   {
+    "fr": "américain / américaine",
+    "zh": "美國人；美國的"
+   },
+   {
+    "fr": "maintenant",
+    "zh": "現在"
+   }
+  ],
+  "related": [
+   {
+    "id": "aller-pays-transport",
+    "why": "「去」國家也是 en / au / aux，規則一樣"
+   },
+   {
+    "id": "connaitre-qui-est-ce",
+    "why": "connaître 的完整變位和國籍陰陽性"
+   },
+   {
+    "id": "self-intro-questions",
+    "why": "把住哪裡、國籍放進自我介紹"
+   }
+  ]
+ },
+ "professions": {
+  "scene": "Léa 和 Hugo 聊家人都在做什麼工作。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Léa, qu'est-ce que tu fais dans la vie ?",
+    "zh": "Léa，妳是做什麼工作的？"
+   },
+   {
+    "s": "f",
+    "fr": "Je suis infirmière. Je travaille dans un hôpital.",
+    "zh": "我是護理師，在醫院工作。"
+   },
+   {
+    "s": "m",
+    "fr": "Ma mère est infirmière aussi ! Mon père, lui, est boulanger.",
+    "zh": "我媽也是護理師！我爸是麵包師傅。"
+   },
+   {
+    "s": "f",
+    "fr": "Et ta sœur ?",
+    "zh": "那你姊姊呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Elle est actrice. Et mon frère est serveur dans un café.",
+    "zh": "她是演員。我哥在咖啡館當服務生。"
+   },
+   {
+    "s": "f",
+    "fr": "Chez moi, mon frère est ingénieur et ma cousine est journaliste.",
+    "zh": "我家的話，我哥是工程師，我表姊是記者。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ta mère ?",
+    "zh": "那妳媽媽呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Ma mère est professeur de piano.",
+    "zh": "我媽是鋼琴老師。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "infirmier / infirmière",
+    "zh": "護理師（-er → -ère）"
+   },
+   {
+    "fr": "boulanger / boulangère",
+    "zh": "麵包師傅"
+   },
+   {
+    "fr": "acteur / actrice",
+    "zh": "演員（-teur → -trice）"
+   },
+   {
+    "fr": "serveur / serveuse",
+    "zh": "服務生（-eur → -euse）"
+   },
+   {
+    "fr": "ingénieur",
+    "zh": "工程師（沒有陰性形式）"
+   },
+   {
+    "fr": "journaliste",
+    "zh": "記者（男女同形）"
+   },
+   {
+    "fr": "professeur",
+    "zh": "老師（沒有陰性形式）"
+   },
+   {
+    "fr": "un hôpital",
+    "zh": "醫院"
+   },
+   {
+    "fr": "travailler",
+    "zh": "工作"
+   }
+  ],
+  "related": [
+   {
+    "id": "connaitre-qui-est-ce",
+    "why": "介紹名人時也會用到職業的陰陽性"
+   },
+   {
+    "id": "self-intro-questions",
+    "why": "Qu'est-ce que tu fais dans la vie ? 的完整問答"
+   },
+   {
+    "id": "etre",
+    "why": "說職業用 être，而且不加冠詞"
+   }
+  ]
+ },
+ "connaitre-qui-est-ce": {
+  "scene": "Léa 拿出雜誌，考 Hugo 認不認識上面的名人。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Regarde cette photo. Tu connais cet homme ?",
+    "zh": "你看這張照片。你認識這個人嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, qui est-ce ?",
+    "zh": "不認識，這是誰？"
+   },
+   {
+    "s": "f",
+    "fr": "C'est Ang Lee. Il est taïwanais. C'est un réalisateur très connu.",
+    "zh": "是李安。他是台灣人，是很有名的導演。"
+   },
+   {
+    "s": "m",
+    "fr": "Ah oui, je connais ses films ! Et elle, c'est qui ?",
+    "zh": "喔對，我知道他的電影！那她是誰？"
+   },
+   {
+    "s": "f",
+    "fr": "C'est Sophie Marceau. C'est une actrice française.",
+    "zh": "是蘇菲瑪索，法國女演員。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu connais beaucoup d'acteurs !",
+    "zh": "妳認識好多演員！"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, je connais bien le cinéma. En France, nous connaissons tous Sophie Marceau.",
+    "zh": "對，我很懂電影。在法國，我們都認識蘇菲瑪索。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "connaître",
+    "zh": "認識；知道（人、作品）"
+   },
+   {
+    "fr": "Qui est-ce ?",
+    "zh": "這是誰？"
+   },
+   {
+    "fr": "C'est qui ?",
+    "zh": "是誰？（口語）"
+   },
+   {
+    "fr": "un réalisateur / une réalisatrice",
+    "zh": "導演"
+   },
+   {
+    "fr": "un acteur / une actrice",
+    "zh": "演員"
+   },
+   {
+    "fr": "un chanteur / une chanteuse",
+    "zh": "歌手"
+   },
+   {
+    "fr": "un écrivain",
+    "zh": "作家"
+   },
+   {
+    "fr": "connu / connue",
+    "zh": "有名的"
+   },
+   {
+    "fr": "un film",
+    "zh": "電影"
+   }
+  ],
+  "related": [
+   {
+    "id": "cest-il-est",
+    "why": "C'est un réalisateur. / Il est taïwanais. 兩種句子的分工"
+   },
+   {
+    "id": "professions",
+    "why": "職業名詞的六種陰陽性變化"
+   },
+   {
+    "id": "pays-nationalite",
+    "why": "國籍形容詞的陰陽性"
+   }
+  ]
+ },
+ "cest-il-est": {
+  "scene": "Hugo 到 Léa 家，看到牆上的畫和照片。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Qu'est-ce que c'est ?",
+    "zh": "這是什麼？"
+   },
+   {
+    "s": "f",
+    "fr": "C'est un dessin de ma nièce. Il est beau, non ?",
+    "zh": "是我姪女畫的畫。很漂亮吧？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, il est très joli ! Et qui est-ce, sur la photo ?",
+    "zh": "對，很好看！照片上的是誰？"
+   },
+   {
+    "s": "f",
+    "fr": "C'est mon cousin Paul. Il est grand et blond.",
+    "zh": "是我表哥 Paul。他很高，金頭髮。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ce sont tes parents ?",
+    "zh": "那這兩位是妳爸媽嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, ce sont mes parents. Ils sont très gentils.",
+    "zh": "對，是我爸媽。他們人很好。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ça, c'est un livre ?",
+    "zh": "那這是一本書嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, c'est mon livre de français. Il est bleu et très utile !",
+    "zh": "對，是我的法文課本。藍色的，很好用！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "c'est + 名詞",
+    "zh": "這是…（辨識：c'est un livre）"
+   },
+   {
+    "fr": "ce sont + 複數名詞",
+    "zh": "這些是…"
+   },
+   {
+    "fr": "il est / elle est + 形容詞",
+    "zh": "他／它是…（描述：il est bleu）"
+   },
+   {
+    "fr": "Qu'est-ce que c'est ?",
+    "zh": "這是什麼？"
+   },
+   {
+    "fr": "un dessin",
+    "zh": "一幅畫"
+   },
+   {
+    "fr": "un cousin / une cousine",
+    "zh": "表（堂）兄弟／姊妹"
+   },
+   {
+    "fr": "grand / grande",
+    "zh": "高的；大的"
+   },
+   {
+    "fr": "blond / blonde",
+    "zh": "金髮的"
+   },
+   {
+    "fr": "beau / belle",
+    "zh": "美的；好看的"
+   },
+   {
+    "fr": "gentil / gentille",
+    "zh": "親切的；人很好"
+   }
+  ],
+  "related": [
+   {
+    "id": "etre",
+    "why": "il est / elle est 的 être 變位"
+   },
+   {
+    "id": "connaitre-qui-est-ce",
+    "why": "Qui est-ce ? 介紹名人的問答"
+   },
+   {
+    "id": "les-possessifs",
+    "why": "C'est mon cousin 裡的 mon / ma / mes"
+   },
+   {
+    "id": "pronoms-toniques",
+    "why": "c'est 後面接人稱要用 moi / toi / lui"
+   }
+  ]
+ },
+ "self-intro-questions": {
+  "scene": "Léa 和 Hugo 在咖啡館，用問句互相認識得更多。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Est-ce que tu habites à Paris ?",
+    "zh": "你住在巴黎嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'habite à Paris. Et toi, où est-ce que tu habites ?",
+    "zh": "對，我住巴黎。那妳住哪裡？"
+   },
+   {
+    "s": "f",
+    "fr": "J'habite à Lyon, mais je travaille à Paris.",
+    "zh": "我住里昂，但在巴黎工作。"
+   },
+   {
+    "s": "m",
+    "fr": "Qu'est-ce que tu fais dans la vie ?",
+    "zh": "妳是做什麼工作的？"
+   },
+   {
+    "s": "f",
+    "fr": "Je suis professeur de français en ligne. Et toi ?",
+    "zh": "我是線上法文老師。你呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Je suis ingénieur logiciel. Je travaille dans un bureau.",
+    "zh": "我是軟體工程師，在辦公室上班。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as quel âge ?",
+    "zh": "你幾歲？"
+   },
+   {
+    "s": "m",
+    "fr": "J'ai trente ans. Et toi ?",
+    "zh": "我三十歲。妳呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, j'ai vingt-huit ans.",
+    "zh": "我二十八歲。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "Est-ce que… ?",
+    "zh": "…嗎？（是非問句）"
+   },
+   {
+    "fr": "Qu'est-ce que… ?",
+    "zh": "…什麼？"
+   },
+   {
+    "fr": "Où est-ce que… ?",
+    "zh": "…哪裡？"
+   },
+   {
+    "fr": "Tu as quel âge ?",
+    "zh": "你幾歲？（年齡用 avoir）"
+   },
+   {
+    "fr": "un ingénieur logiciel",
+    "zh": "軟體工程師"
+   },
+   {
+    "fr": "en ligne",
+    "zh": "線上"
+   },
+   {
+    "fr": "un bureau",
+    "zh": "辦公室"
+   },
+   {
+    "fr": "une école",
+    "zh": "學校"
+   },
+   {
+    "fr": "travailler",
+    "zh": "工作"
+   }
+  ],
+  "related": [
+   {
+    "id": "etre",
+    "why": "自我介紹的地基：être 六個人稱"
+   },
+   {
+    "id": "professions",
+    "why": "回答職業時的陰陽性"
+   },
+   {
+    "id": "pays-nationalite",
+    "why": "回答住哪裡時的 en / au / à"
+   },
+   {
+    "id": "avoir-possession",
+    "why": "年齡用 avoir：j'ai trente ans"
+   }
+  ]
+ },
+ "avoir-possession": {
+  "scene": "Léa 看起來不太對勁，Hugo 關心她。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Léa, tu n'as pas l'air bien. Ça va ?",
+    "zh": "Léa，妳看起來不太好。還好嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, j'ai froid et j'ai faim.",
+    "zh": "不太好，我好冷又好餓。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu as faim ? J'ai un sandwich, tu veux ?",
+    "zh": "妳餓了？我有三明治，要嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oh oui, merci ! Et toi, tu as soif ? J'ai de l'eau.",
+    "zh": "好啊，謝謝！那你渴嗎？我有水。"
+   },
+   {
+    "s": "m",
+    "fr": "Non, ça va. Mais j'ai un peu peur…",
+    "zh": "不用。但我有點害怕…"
+   },
+   {
+    "s": "f",
+    "fr": "Peur de quoi ?",
+    "zh": "怕什麼？"
+   },
+   {
+    "s": "m",
+    "fr": "Regarde, il y a une araignée ! J'ai peur des araignées !",
+    "zh": "你看，有蜘蛛！我怕蜘蛛！"
+   },
+   {
+    "s": "f",
+    "fr": "Ha ha ! Maintenant, j'ai la pêche !",
+    "zh": "哈哈！我現在精神都來了！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "avoir faim",
+    "zh": "餓"
+   },
+   {
+    "fr": "avoir soif",
+    "zh": "渴"
+   },
+   {
+    "fr": "avoir froid",
+    "zh": "冷"
+   },
+   {
+    "fr": "avoir chaud",
+    "zh": "熱"
+   },
+   {
+    "fr": "avoir peur de…",
+    "zh": "害怕…"
+   },
+   {
+    "fr": "avoir l'air…",
+    "zh": "看起來…"
+   },
+   {
+    "fr": "avoir le cafard",
+    "zh": "心情低落"
+   },
+   {
+    "fr": "avoir la pêche",
+    "zh": "精神很好"
+   },
+   {
+    "fr": "une araignée",
+    "zh": "蜘蛛"
+   },
+   {
+    "fr": "il y a",
+    "zh": "有…"
+   }
+  ],
+  "related": [
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "avoir besoin de 說「需要」"
+   },
+   {
+    "id": "self-intro-questions",
+    "why": "年齡也用 avoir：Tu as quel âge ?"
+   },
+   {
+    "id": "aimer-themes-ca-preferer",
+    "why": "動物單字：les araignées、les serpents"
+   }
+  ]
+ },
+ "aimer-gouts": {
+  "scene": "Léa 和 Hugo 在公園散步，聊彼此喜歡什麼。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Hugo, est-ce que tu aimes le shopping ?",
+    "zh": "Hugo，你喜歡逛街嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, je n'aime pas trop le shopping. Et toi ?",
+    "zh": "不太喜歡。妳呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, j'adore ça ! Et j'aime bien la plage.",
+    "zh": "我超愛！我也滿喜歡海邊的。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi aussi, j'aime la plage. Mais je déteste le sport.",
+    "zh": "我也喜歡海邊。但我討厭運動。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu aimes dormir, alors !",
+    "zh": "那你喜歡睡覺囉！"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'adore dormir. Je déteste travailler le week-end !",
+    "zh": "對，我超愛睡覺。我討厭週末工作！"
+   },
+   {
+    "s": "f",
+    "fr": "Et le cinéma ?",
+    "zh": "那電影呢？"
+   },
+   {
+    "s": "m",
+    "fr": "J'aime beaucoup le cinéma.",
+    "zh": "我很喜歡電影。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "adorer",
+    "zh": "超愛"
+   },
+   {
+    "fr": "aimer beaucoup",
+    "zh": "很喜歡"
+   },
+   {
+    "fr": "aimer bien",
+    "zh": "滿喜歡"
+   },
+   {
+    "fr": "ne pas aimer trop",
+    "zh": "不太喜歡"
+   },
+   {
+    "fr": "détester",
+    "zh": "討厭"
+   },
+   {
+    "fr": "le shopping",
+    "zh": "逛街"
+   },
+   {
+    "fr": "la plage",
+    "zh": "海邊"
+   },
+   {
+    "fr": "le cinéma",
+    "zh": "電影；電影院"
+   },
+   {
+    "fr": "dormir",
+    "zh": "睡覺"
+   },
+   {
+    "fr": "le sport",
+    "zh": "運動"
+   }
+  ],
+  "related": [
+   {
+    "id": "aimer-jaime-jenaimepas",
+    "why": "同一個主題：aimer + 定冠詞，加上飲料和食物"
+   },
+   {
+    "id": "aimer-themes-ca-preferer",
+    "why": "進階：用 ça 回答、用 préférer 說更喜歡"
+   },
+   {
+    "id": "faire-jouer",
+    "why": "喜歡的運動要怎麼說「我在做」"
+   }
+  ]
+ },
+ "aimer-jaime-jenaimepas": {
+  "scene": "Léa 和 Hugo 在咖啡館點東西，聊吃的喝的。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu aimes le café, Léa ?",
+    "zh": "Léa，妳喜歡咖啡嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, je n'aime pas le café. J'aime le thé.",
+    "zh": "不，我不喜歡咖啡。我喜歡茶。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, j'adore le café ! Et la pizza, tu aimes ?",
+    "zh": "我超愛咖啡！那披薩呢，妳喜歡嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'aime la pizza, mais je n'aime pas la viande.",
+    "zh": "喜歡，但我不喜歡肉。"
+   },
+   {
+    "s": "m",
+    "fr": "Ah, tu es végétarienne ?",
+    "zh": "喔，妳吃素嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui ! J'aime les légumes, les fruits et les gâteaux.",
+    "zh": "對！我喜歡蔬菜、水果和蛋糕。"
+   },
+   {
+    "s": "m",
+    "fr": "Les gâteaux… moi aussi ! Qu'est-ce que tu aimes comme boisson ?",
+    "zh": "蛋糕…我也是！妳喜歡喝什麼飲料？"
+   },
+   {
+    "s": "f",
+    "fr": "J'aime l'eau et les jus de fruits.",
+    "zh": "我喜歡水和果汁。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "le café",
+    "zh": "咖啡"
+   },
+   {
+    "fr": "le thé",
+    "zh": "茶"
+   },
+   {
+    "fr": "l'eau",
+    "zh": "水（陰性）"
+   },
+   {
+    "fr": "les jus de fruits",
+    "zh": "果汁"
+   },
+   {
+    "fr": "la pizza",
+    "zh": "披薩"
+   },
+   {
+    "fr": "la viande",
+    "zh": "肉"
+   },
+   {
+    "fr": "le poisson",
+    "zh": "魚"
+   },
+   {
+    "fr": "les fruits",
+    "zh": "水果"
+   },
+   {
+    "fr": "les légumes",
+    "zh": "蔬菜"
+   },
+   {
+    "fr": "les gâteaux",
+    "zh": "蛋糕"
+   }
+  ],
+  "related": [
+   {
+    "id": "aimer-gouts",
+    "why": "喜好程度：adorer → détester"
+   },
+   {
+    "id": "aimer-themes-ca-preferer",
+    "why": "更多主題單字和 préférer"
+   },
+   {
+    "id": "les-quantites",
+    "why": "對比：aimer 用 le café，吃喝用 du café"
+   }
+  ]
+ },
+ "aimer-themes-ca-preferer": {
+  "scene": "Léa 和 Hugo 比較彼此的音樂、動物和運動喜好。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu aimes le jazz ?",
+    "zh": "你喜歡爵士樂嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'aime bien ça, mais je préfère le rock.",
+    "zh": "滿喜歡的，但我更喜歡搖滾。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, je préfère la musique classique. Et les animaux, tu aimes ?",
+    "zh": "我比較喜歡古典樂。那動物呢，你喜歡嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "J'adore les chiens. Les chats, je n'aime pas trop ça.",
+    "zh": "我超愛狗。貓的話，我不太喜歡。"
+   },
+   {
+    "s": "f",
+    "fr": "Ah non ! Moi, je préfère les chats.",
+    "zh": "不會吧！我比較喜歡貓。"
+   },
+   {
+    "s": "m",
+    "fr": "Et le sport ? Tu aimes la natation ?",
+    "zh": "那運動呢？妳喜歡游泳嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'adore ça ! Mais je déteste le football.",
+    "zh": "超愛！但我討厭足球。"
+   },
+   {
+    "s": "m",
+    "fr": "Le football ? Moi, j'aime ça !",
+    "zh": "足球？我喜歡啊！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "préférer",
+    "zh": "更喜歡；比較喜歡"
+   },
+   {
+    "fr": "ça",
+    "zh": "這個（代替前面說過的東西）"
+   },
+   {
+    "fr": "le jazz",
+    "zh": "爵士樂"
+   },
+   {
+    "fr": "le rock",
+    "zh": "搖滾樂"
+   },
+   {
+    "fr": "la musique classique",
+    "zh": "古典樂"
+   },
+   {
+    "fr": "les chiens",
+    "zh": "狗"
+   },
+   {
+    "fr": "les chats",
+    "zh": "貓"
+   },
+   {
+    "fr": "la natation",
+    "zh": "游泳"
+   },
+   {
+    "fr": "le football",
+    "zh": "足球"
+   },
+   {
+    "fr": "la randonnée",
+    "zh": "健行"
+   }
+  ],
+  "related": [
+   {
+    "id": "aimer-gouts",
+    "why": "基本的 aimer 和喜好程度"
+   },
+   {
+    "id": "aimer-jaime-jenaimepas",
+    "why": "飲料、食物主題的 aimer"
+   },
+   {
+    "id": "faire-jouer",
+    "why": "運動和音樂：faire du yoga、jouer du piano"
+   },
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "另一種說喜歡：ça me plaît"
+   }
+  ]
+ },
+ "faire-jouer": {
+  "scene": "Hugo 問 Léa 週末都在做什麼。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Qu'est-ce que tu fais le week-end ?",
+    "zh": "妳週末都做什麼？"
+   },
+   {
+    "s": "f",
+    "fr": "Le samedi, je fais du yoga et je joue du piano.",
+    "zh": "每週六我做瑜伽、彈鋼琴。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu joues du piano ? Moi, je joue de la guitare !",
+    "zh": "妳會彈鋼琴？我彈吉他！"
+   },
+   {
+    "s": "f",
+    "fr": "Super ! Et le dimanche ?",
+    "zh": "太好了！那週日呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Le dimanche, je joue au tennis avec mon frère.",
+    "zh": "每週日我跟我哥打網球。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, le dimanche, je fais la cuisine et je fais les courses.",
+    "zh": "我週日都在煮飯和買菜。"
+   },
+   {
+    "s": "m",
+    "fr": "On joue aux cartes ce soir ?",
+    "zh": "今晚要不要玩牌？"
+   },
+   {
+    "s": "f",
+    "fr": "D'accord !",
+    "zh": "好啊！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "faire du yoga",
+    "zh": "做瑜伽（faire + de）"
+   },
+   {
+    "fr": "faire de la natation",
+    "zh": "游泳"
+   },
+   {
+    "fr": "jouer au tennis",
+    "zh": "打網球（jouer + à：球類、遊戲）"
+   },
+   {
+    "fr": "jouer aux cartes",
+    "zh": "玩牌"
+   },
+   {
+    "fr": "jouer du piano",
+    "zh": "彈鋼琴（jouer + de：樂器）"
+   },
+   {
+    "fr": "jouer de la guitare",
+    "zh": "彈吉他"
+   },
+   {
+    "fr": "faire la cuisine",
+    "zh": "煮飯"
+   },
+   {
+    "fr": "faire les courses",
+    "zh": "買菜；採買"
+   },
+   {
+    "fr": "le samedi",
+    "zh": "每週六"
+   },
+   {
+    "fr": "le week-end",
+    "zh": "週末"
+   }
+  ],
+  "related": [
+   {
+    "id": "aimer-themes-ca-preferer",
+    "why": "運動和音樂的主題單字"
+   },
+   {
+    "id": "le-temps-date",
+    "why": "samedi 和 le samedi 的差別"
+   },
+   {
+    "id": "aller-lieu",
+    "why": "à + le = au、de + le = du，縮寫規則一樣"
+   }
+  ]
+ },
+ "verbes-pronominaux": {
+  "scene": "Léa 和 Hugo 比較彼此的作息。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu te lèves à quelle heure le matin ?",
+    "zh": "你早上幾點起床？"
+   },
+   {
+    "s": "m",
+    "fr": "Je me réveille à six heures et demie, mais je me lève à sept heures.",
+    "zh": "我六點半醒，但七點才起床。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, je me lève tôt. Je prends une douche et je me brosse les dents.",
+    "zh": "我很早起。我洗澡、刷牙。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu te maquilles ?",
+    "zh": "妳會化妝嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, je ne me maquille jamais ! Et toi, tu te couches tard ?",
+    "zh": "不，我從不化妝！那你很晚睡嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, je me couche vers minuit.",
+    "zh": "對，我大概半夜十二點睡。"
+   },
+   {
+    "s": "f",
+    "fr": "On se voit demain au café ?",
+    "zh": "我們明天在咖啡館見？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, on se retrouve à dix heures !",
+    "zh": "好，十點碰面！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "se réveiller",
+    "zh": "醒來"
+   },
+   {
+    "fr": "se lever",
+    "zh": "起床"
+   },
+   {
+    "fr": "se laver",
+    "zh": "洗澡；洗（自己）"
+   },
+   {
+    "fr": "se brosser les dents",
+    "zh": "刷牙"
+   },
+   {
+    "fr": "se maquiller",
+    "zh": "化妝"
+   },
+   {
+    "fr": "se coucher",
+    "zh": "上床睡覺"
+   },
+   {
+    "fr": "s'endormir",
+    "zh": "睡著"
+   },
+   {
+    "fr": "prendre une douche",
+    "zh": "淋浴"
+   },
+   {
+    "fr": "se voir",
+    "zh": "見面（互相）"
+   },
+   {
+    "fr": "se retrouver",
+    "zh": "碰面；會合"
+   }
+  ],
+  "related": [
+   {
+    "id": "le-temps-journee",
+    "why": "作息句子裡的時段和時間"
+   },
+   {
+    "id": "le-temps-heure",
+    "why": "à sept heures、vers minuit 的時間說法"
+   },
+   {
+    "id": "passe-compose-etre",
+    "why": "反身動詞的過去式一律用 être"
+   },
+   {
+    "id": "passe-compose-etre-accord",
+    "why": "Elle s'est levée 的性數配合"
+   }
+  ]
+ },
+ "falloir-plaire-pleuvoir": {
+  "scene": "外面突然下雨，Léa 邀 Hugo 到家裡看電影。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Il pleut ! Il faut prendre un parapluie.",
+    "zh": "下雨了！得帶把傘。"
+   },
+   {
+    "s": "f",
+    "fr": "Je n'ai pas de parapluie. Tu viens chez moi ? On regarde un film.",
+    "zh": "我沒有傘。你要來我家嗎？我們看電影。"
+   },
+   {
+    "s": "m",
+    "fr": "Avec plaisir ! Il me faut juste un café.",
+    "zh": "很樂意！我只需要一杯咖啡。"
+   },
+   {
+    "s": "f",
+    "fr": "Alors, le film te plaît ?",
+    "zh": "怎樣，這部電影你喜歡嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, il me plaît beaucoup ! Les acteurs sont super.",
+    "zh": "喜歡，我很喜歡！演員很棒。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as compris la fin ?",
+    "zh": "你看懂結局了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, je n'ai pas compris !",
+    "zh": "沒有，我沒看懂！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "il pleut",
+    "zh": "下雨（pleuvoir，只能用 il）"
+   },
+   {
+    "fr": "il faut…",
+    "zh": "必須…；需要…"
+   },
+   {
+    "fr": "il me faut…",
+    "zh": "我需要…"
+   },
+   {
+    "fr": "un parapluie",
+    "zh": "雨傘"
+   },
+   {
+    "fr": "plaire à",
+    "zh": "讓…喜歡"
+   },
+   {
+    "fr": "ça me plaît",
+    "zh": "我喜歡（這個讓我喜歡）"
+   },
+   {
+    "fr": "avec plaisir",
+    "zh": "很樂意"
+   },
+   {
+    "fr": "chez moi",
+    "zh": "在我家"
+   },
+   {
+    "fr": "venir",
+    "zh": "來"
+   },
+   {
+    "fr": "comprendre",
+    "zh": "懂；理解"
+   }
+  ],
+  "related": [
+   {
+    "id": "la-meteo-saisons",
+    "why": "il pleut 之外的天氣說法"
+   },
+   {
+    "id": "avoir-possession",
+    "why": "另一種說需要：avoir besoin de"
+   },
+   {
+    "id": "pronoms-coi",
+    "why": "me plaît 的 me 就是間接受詞代名詞"
+   },
+   {
+    "id": "aller-lieu",
+    "why": "chez + 人的用法"
+   }
+  ]
+ },
+ "les-quantites": {
+  "scene": "Léa 到市場買菜，跟攤販買東西。",
+  "cast": {
+   "m": "攤販"
+  },
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Bonjour madame ! Qu'est-ce que vous voulez ?",
+    "zh": "早安，女士！您要買什麼？"
+   },
+   {
+    "s": "f",
+    "fr": "Bonjour ! Je voudrais un kilo de tomates, s'il vous plaît.",
+    "zh": "早安！我要一公斤番茄，麻煩了。"
+   },
+   {
+    "s": "m",
+    "fr": "Voilà. Et avec ça ?",
+    "zh": "好了。還要什麼嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Une douzaine d'œufs et un peu de fromage.",
+    "zh": "一打蛋，還有一點起司。"
+   },
+   {
+    "s": "m",
+    "fr": "Désolé, il n'y a plus d'œufs. Il n'y en a plus.",
+    "zh": "抱歉，蛋賣完了，一個都不剩。"
+   },
+   {
+    "s": "f",
+    "fr": "Dommage ! Alors, une bouteille d'huile et un paquet de café.",
+    "zh": "可惜！那一瓶油和一包咖啡。"
+   },
+   {
+    "s": "m",
+    "fr": "Vous voulez du sucre aussi ?",
+    "zh": "您也要糖嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non merci, je ne mange pas de sucre. C'est combien ?",
+    "zh": "不用，謝謝，我不吃糖。多少錢？"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "du sucre / de la farine",
+    "zh": "一些糖／麵粉（不定量）"
+   },
+   {
+    "fr": "un kilo de",
+    "zh": "一公斤的…"
+   },
+   {
+    "fr": "une douzaine de",
+    "zh": "一打…"
+   },
+   {
+    "fr": "un peu de",
+    "zh": "一點點…"
+   },
+   {
+    "fr": "beaucoup de",
+    "zh": "很多…"
+   },
+   {
+    "fr": "pas de",
+    "zh": "沒有…（量是零）"
+   },
+   {
+    "fr": "une bouteille de",
+    "zh": "一瓶…"
+   },
+   {
+    "fr": "un paquet de",
+    "zh": "一包…"
+   },
+   {
+    "fr": "il n'y en a plus",
+    "zh": "沒有了；賣完了"
+   },
+   {
+    "fr": "un œuf",
+    "zh": "蛋"
+   }
+  ],
+  "related": [
+   {
+    "id": "restaurant-commander",
+    "why": "在餐廳點餐時的 une carafe d'eau、du pain"
+   },
+   {
+    "id": "aimer-jaime-jenaimepas",
+    "why": "對比：喜歡用 le café，吃喝用 du café"
+   },
+   {
+    "id": "nombres-ordinaux",
+    "why": "une douzaine、une dizaine 的 -aine"
+   }
+  ]
+ },
+ "restaurant-commander": {
+  "scene": "Léa 到餐廳吃晚餐，跟服務生點餐。",
+  "cast": {
+   "m": "服務生"
+  },
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Bonsoir ! Vous avez réservé ?",
+    "zh": "晚安！您有訂位嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'ai une réservation au nom de Martin.",
+    "zh": "有，用 Martin 的名字訂的。"
+   },
+   {
+    "s": "m",
+    "fr": "Très bien. Voici la carte.",
+    "zh": "好的，這是菜單。"
+   },
+   {
+    "s": "f",
+    "fr": "Qu'est-ce que vous me conseillez ?",
+    "zh": "您推薦什麼？"
+   },
+   {
+    "s": "m",
+    "fr": "Le poisson est très bon. C'est servi avec des légumes.",
+    "zh": "魚很好吃，搭配蔬菜。"
+   },
+   {
+    "s": "f",
+    "fr": "Alors, je vais prendre le poisson. Et une carafe d'eau, s'il vous plaît.",
+    "zh": "那我點魚。再一壺水，麻煩了。"
+   },
+   {
+    "s": "m",
+    "fr": "Et comme dessert ?",
+    "zh": "甜點要什麼呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Un fondant au chocolat. Et l'addition, s'il vous plaît !",
+    "zh": "一份熔岩巧克力蛋糕。然後麻煩結帳！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "réserver",
+    "zh": "訂位"
+   },
+   {
+    "fr": "la carte",
+    "zh": "菜單"
+   },
+   {
+    "fr": "conseiller",
+    "zh": "推薦"
+   },
+   {
+    "fr": "je vais prendre…",
+    "zh": "我要點…"
+   },
+   {
+    "fr": "le plat",
+    "zh": "主菜"
+   },
+   {
+    "fr": "le dessert",
+    "zh": "甜點"
+   },
+   {
+    "fr": "une carafe d'eau",
+    "zh": "一壺水（免費的自來水）"
+   },
+   {
+    "fr": "l'addition",
+    "zh": "帳單（陰性）"
+   },
+   {
+    "fr": "le serveur / la serveuse",
+    "zh": "服務生"
+   },
+   {
+    "fr": "une assiette",
+    "zh": "盤子"
+   }
+  ],
+  "related": [
+   {
+    "id": "les-quantites",
+    "why": "du pain、une carafe d'eau 的量詞規則"
+   },
+   {
+    "id": "aimer-jaime-jenaimepas",
+    "why": "食物和飲料的單字"
+   },
+   {
+    "id": "pronoms-demonstratifs",
+    "why": "點餐時指東西：celui-ci、celui-là"
+   }
+  ]
+ },
+ "adjectifs-demonstratifs": {
+  "scene": "Léa 帶 Hugo 在巴黎散步、看風景。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Regarde, cette église ! Elle est belle.",
+    "zh": "你看，這座教堂！好漂亮。"
+   },
+   {
+    "s": "m",
+    "fr": "Oui ! Et ce pont, c'est le pont Neuf ?",
+    "zh": "對！那這座橋是新橋嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui. Et cet hôtel, là-bas, il est très cher.",
+    "zh": "對。那邊那間飯店很貴。"
+   },
+   {
+    "s": "m",
+    "fr": "Ces statues sont magnifiques !",
+    "zh": "這些雕像好壯觀！"
+   },
+   {
+    "s": "f",
+    "fr": "Ce matin, on visite le musée, et cet après-midi, on va au parc ?",
+    "zh": "今天早上參觀博物館，今天下午去公園？"
+   },
+   {
+    "s": "m",
+    "fr": "D'accord. Et ce soir, on mange dans ce restaurant ?",
+    "zh": "好。那今晚在這間餐廳吃？"
+   },
+   {
+    "s": "f",
+    "fr": "Ce restaurant-ci ou ce restaurant-là ?",
+    "zh": "這一間還是那一間？"
+   },
+   {
+    "s": "m",
+    "fr": "Ce restaurant-là, à côté du pont.",
+    "zh": "那一間，橋旁邊的。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "ce + 陽性名詞",
+    "zh": "這個／那個（ce pont）"
+   },
+   {
+    "fr": "cet + 母音開頭陽性名詞",
+    "zh": "這個（cet hôtel）"
+   },
+   {
+    "fr": "cette + 陰性名詞",
+    "zh": "這個（cette église）"
+   },
+   {
+    "fr": "ces + 複數名詞",
+    "zh": "這些（ces statues）"
+   },
+   {
+    "fr": "-ci / -là",
+    "zh": "這個／那個（要區分遠近時加）"
+   },
+   {
+    "fr": "une église",
+    "zh": "教堂"
+   },
+   {
+    "fr": "un pont",
+    "zh": "橋"
+   },
+   {
+    "fr": "ce matin",
+    "zh": "今天早上"
+   },
+   {
+    "fr": "cet après-midi",
+    "zh": "今天下午"
+   },
+   {
+    "fr": "ce soir",
+    "zh": "今晚"
+   }
+  ],
+  "related": [
+   {
+    "id": "pronoms-demonstratifs",
+    "why": "ce livre → celui-ci：不重複名詞的說法"
+   },
+   {
+    "id": "les-possessifs",
+    "why": "同樣放在名詞前：mon / ma / mes"
+   },
+   {
+    "id": "le-temps-journee",
+    "why": "ce matin、cet après-midi 這些時段"
+   }
+  ]
+ },
+ "les-possessifs": {
+  "scene": "Hugo 在教室撿到一堆東西，問 Léa 是誰的。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "C'est ton sac, Léa ?",
+    "zh": "Léa，這是妳的包包嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, ce n'est pas mon sac. Le mien est noir.",
+    "zh": "不是我的包包。我的是黑色的。"
+   },
+   {
+    "s": "m",
+    "fr": "Et cette montre ? C'est la tienne ?",
+    "zh": "那這支手錶呢？是妳的嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, c'est ma montre ! Merci !",
+    "zh": "對，是我的錶！謝謝！"
+   },
+   {
+    "s": "m",
+    "fr": "Et ces livres, ce sont les miens ou les tiens ?",
+    "zh": "那這些書是我的還是妳的？"
+   },
+   {
+    "s": "f",
+    "fr": "Ce sont les tiens. Mes livres sont dans mon sac.",
+    "zh": "是你的。我的書在我包包裡。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ce parapluie ? Il est à ton frère ?",
+    "zh": "那這把傘呢？是妳哥哥的嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, c'est son parapluie. Et voilà ses clés !",
+    "zh": "對，是他的傘。還有他的鑰匙！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "mon / ma / mes",
+    "zh": "我的"
+   },
+   {
+    "fr": "ton / ta / tes",
+    "zh": "你的"
+   },
+   {
+    "fr": "son / sa / ses",
+    "zh": "他的／她的（看名詞，不看主人）"
+   },
+   {
+    "fr": "notre / nos",
+    "zh": "我們的"
+   },
+   {
+    "fr": "votre / vos",
+    "zh": "您的；你們的"
+   },
+   {
+    "fr": "leur / leurs",
+    "zh": "他們的"
+   },
+   {
+    "fr": "le mien / la mienne",
+    "zh": "我的（那個）"
+   },
+   {
+    "fr": "le tien / la tienne",
+    "zh": "你的（那個）"
+   },
+   {
+    "fr": "une montre",
+    "zh": "手錶"
+   },
+   {
+    "fr": "les clés",
+    "zh": "鑰匙"
+   }
+  ],
+  "related": [
+   {
+    "id": "cest-il-est",
+    "why": "C'est mon livre. Il est bleu."
+   },
+   {
+    "id": "adjectifs-demonstratifs",
+    "why": "同樣放在名詞前：ce / cette / ces"
+   },
+   {
+    "id": "pronoms-demonstratifs",
+    "why": "celui de Paul ≈ le sien"
+   },
+   {
+    "id": "pronoms-coi",
+    "why": "leur 有兩種：leurs enfants vs je leur parle"
+   }
+  ]
+ },
+ "nombres-ordinaux": {
+  "scene": "Hugo 第一次要去 Léa 家，問她住幾樓。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu habites à quel étage ?",
+    "zh": "妳住幾樓？"
+   },
+   {
+    "s": "f",
+    "fr": "J'habite au cinquième étage. Et il n'y a pas d'ascenseur !",
+    "zh": "我住五樓（法式算法）。而且沒有電梯！"
+   },
+   {
+    "s": "m",
+    "fr": "Oh là là ! Moi, j'habite au rez-de-chaussée.",
+    "zh": "天啊！我住地面層。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as de la chance ! C'est la première fois que tu viens chez moi ?",
+    "zh": "你好幸運！這是你第一次來我家嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, c'est la première fois.",
+    "zh": "對，第一次。"
+   },
+   {
+    "s": "f",
+    "fr": "Alors, prends la deuxième rue à droite, c'est au numéro 12.",
+    "zh": "那你走右邊第二條路，12 號。"
+   },
+   {
+    "s": "m",
+    "fr": "D'accord. J'apporte une douzaine de croissants ?",
+    "zh": "好。我帶一打可頌過去？"
+   },
+   {
+    "s": "f",
+    "fr": "Une douzaine ? La moitié, c'est assez !",
+    "zh": "一打？一半就夠了！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "premier / première",
+    "zh": "第一"
+   },
+   {
+    "fr": "deuxième",
+    "zh": "第二"
+   },
+   {
+    "fr": "cinquième",
+    "zh": "第五（cinq 要加 u）"
+   },
+   {
+    "fr": "un étage",
+    "zh": "樓層"
+   },
+   {
+    "fr": "le rez-de-chaussée",
+    "zh": "地面層（台灣的一樓）"
+   },
+   {
+    "fr": "au premier étage",
+    "zh": "在法式一樓（台灣的二樓）"
+   },
+   {
+    "fr": "la première fois",
+    "zh": "第一次"
+   },
+   {
+    "fr": "une douzaine",
+    "zh": "一打"
+   },
+   {
+    "fr": "une dizaine",
+    "zh": "十來個"
+   },
+   {
+    "fr": "la moitié",
+    "zh": "一半"
+   }
+  ],
+  "related": [
+   {
+    "id": "les-directions",
+    "why": "Prenez la deuxième rue à droite 指路時的序數"
+   },
+   {
+    "id": "le-temps-date",
+    "why": "日期的「1 號」要說 le premier"
+   },
+   {
+    "id": "les-quantites",
+    "why": "une douzaine d'œufs 的量詞"
+   }
+  ]
+ },
+ "la-date": {
+  "scene": "Léa 突然想起一件重要的事，問 Hugo 今天幾號。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Quel jour on est aujourd'hui ?",
+    "zh": "今天星期幾？"
+   },
+   {
+    "s": "m",
+    "fr": "On est jeudi.",
+    "zh": "星期四。"
+   },
+   {
+    "s": "f",
+    "fr": "Et on est le combien ?",
+    "zh": "那今天幾號？"
+   },
+   {
+    "s": "m",
+    "fr": "On est le 29. Le 29 mars.",
+    "zh": "29 號，3 月 29 日。"
+   },
+   {
+    "s": "f",
+    "fr": "Oh non ! Demain, c'est l'anniversaire de ma mère !",
+    "zh": "糟了！明天是我媽生日！"
+   },
+   {
+    "s": "m",
+    "fr": "Demain, vendredi 30 mars ?",
+    "zh": "明天，3 月 30 日星期五？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui ! Et après-demain, je pars en vacances.",
+    "zh": "對！後天我還要去度假。"
+   },
+   {
+    "s": "m",
+    "fr": "Et tu rentres quand ?",
+    "zh": "那妳什麼時候回來？"
+   },
+   {
+    "s": "f",
+    "fr": "Le 5 avril.",
+    "zh": "4 月 5 日。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "Quel jour on est ?",
+    "zh": "今天星期幾？"
+   },
+   {
+    "fr": "On est le combien ?",
+    "zh": "今天幾號？"
+   },
+   {
+    "fr": "aujourd'hui",
+    "zh": "今天"
+   },
+   {
+    "fr": "demain",
+    "zh": "明天"
+   },
+   {
+    "fr": "hier",
+    "zh": "昨天"
+   },
+   {
+    "fr": "après-demain",
+    "zh": "後天"
+   },
+   {
+    "fr": "jeudi / vendredi",
+    "zh": "星期四／星期五"
+   },
+   {
+    "fr": "mars / avril",
+    "zh": "三月／四月"
+   },
+   {
+    "fr": "un anniversaire",
+    "zh": "生日"
+   },
+   {
+    "fr": "les vacances",
+    "zh": "假期"
+   }
+  ],
+  "related": [
+   {
+    "id": "le-temps-date",
+    "why": "同一個主題的進階版：le + 日 + 月、lundi vs le lundi"
+   },
+   {
+    "id": "le-temps-complet",
+    "why": "把日期和時間串成一整句"
+   },
+   {
+    "id": "nombres-ordinaux",
+    "why": "「1 號」要說 le premier"
+   }
+  ]
+ },
+ "le-temps-date": {
+  "scene": "Hugo 想約 Léa，兩人對一下彼此的行程。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Qu'est-ce que tu fais samedi ?",
+    "zh": "妳這週六要做什麼？"
+   },
+   {
+    "s": "f",
+    "fr": "Samedi, je vais à Lyon. Mais le dimanche, je suis toujours à Paris.",
+    "zh": "這週六我去里昂。不過週日我都在巴黎。"
+   },
+   {
+    "s": "m",
+    "fr": "Tous les dimanches ?",
+    "zh": "每個週日都在？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, le dimanche, je joue au tennis avec ma sœur.",
+    "zh": "對，每週日我都跟我姊打網球。"
+   },
+   {
+    "s": "m",
+    "fr": "Et en août, tu pars en vacances ?",
+    "zh": "那八月妳要去度假嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, du 1er au 15 août. Et toi ?",
+    "zh": "要，8 月 1 號到 15 號。你呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je pars le 14 juillet.",
+    "zh": "我 7 月 14 日出發。"
+   },
+   {
+    "s": "f",
+    "fr": "Le jour de la fête nationale !",
+    "zh": "國慶日那天！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "samedi",
+    "zh": "（這個）星期六"
+   },
+   {
+    "fr": "le samedi",
+    "zh": "每個星期六"
+   },
+   {
+    "fr": "tous les dimanches",
+    "zh": "每個星期天"
+   },
+   {
+    "fr": "le week-end",
+    "zh": "週末"
+   },
+   {
+    "fr": "en août",
+    "zh": "在八月"
+   },
+   {
+    "fr": "le 1er août",
+    "zh": "8 月 1 日（1 號說 premier）"
+   },
+   {
+    "fr": "le 14 juillet",
+    "zh": "7 月 14 日（法國國慶）"
+   },
+   {
+    "fr": "la fête nationale",
+    "zh": "國慶日"
+   },
+   {
+    "fr": "partir",
+    "zh": "出發；離開"
+   }
+  ],
+  "related": [
+   {
+    "id": "la-date",
+    "why": "問今天幾號、星期幾的基本句"
+   },
+   {
+    "id": "faire-jouer",
+    "why": "le dimanche, je joue au tennis 的活動說法"
+   },
+   {
+    "id": "le-temps-complet",
+    "why": "把星期、日期、時間組成一句"
+   }
+  ]
+ },
+ "le-temps-heure": {
+  "scene": "Léa 和 Hugo 要去看電影，確認時間。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Hugo, il est quelle heure ?",
+    "zh": "Hugo，現在幾點？"
+   },
+   {
+    "s": "m",
+    "fr": "Il est huit heures et quart.",
+    "zh": "八點十五分。"
+   },
+   {
+    "s": "f",
+    "fr": "Déjà ? Le film commence à quelle heure ?",
+    "zh": "已經這麼晚？電影幾點開始？"
+   },
+   {
+    "s": "m",
+    "fr": "À neuf heures moins le quart.",
+    "zh": "八點四十五分。"
+   },
+   {
+    "s": "f",
+    "fr": "Et il finit à quelle heure ?",
+    "zh": "那幾點結束？"
+   },
+   {
+    "s": "m",
+    "fr": "À onze heures et demie.",
+    "zh": "十一點半。"
+   },
+   {
+    "s": "f",
+    "fr": "Onze heures et demie… Le dernier métro, c'est à minuit et demi ?",
+    "zh": "十一點半…最後一班地鐵是十二點半嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui. Pas de problème, on a le temps.",
+    "zh": "對。沒問題，我們來得及。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "Il est quelle heure ?",
+    "zh": "現在幾點？"
+   },
+   {
+    "fr": "Il est huit heures.",
+    "zh": "現在八點。"
+   },
+   {
+    "fr": "et quart",
+    "zh": "…點十五分"
+   },
+   {
+    "fr": "et demie",
+    "zh": "…點半"
+   },
+   {
+    "fr": "moins le quart",
+    "zh": "差十五分…點"
+   },
+   {
+    "fr": "midi / minuit",
+    "zh": "中午十二點／午夜十二點"
+   },
+   {
+    "fr": "à quelle heure ?",
+    "zh": "幾點（做某事）？"
+   },
+   {
+    "fr": "commencer",
+    "zh": "開始"
+   },
+   {
+    "fr": "finir",
+    "zh": "結束"
+   }
+  ],
+  "related": [
+   {
+    "id": "le-temps-journee",
+    "why": "時間「點」和時間「長度」的差別"
+   },
+   {
+    "id": "le-temps-complet",
+    "why": "把時間接在日期後面"
+   },
+   {
+    "id": "verbes-pronominaux",
+    "why": "Je me lève à sept heures 的作息句"
+   }
+  ]
+ },
+ "le-temps-journee": {
+  "scene": "Hugo 問 Léa 平常一天怎麼過。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu travailles toute la journée ?",
+    "zh": "妳整天都在工作嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui. Le matin, je commence à huit heures.",
+    "zh": "對。早上八點開始。"
+   },
+   {
+    "s": "m",
+    "fr": "Et le soir, tu finis à quelle heure ?",
+    "zh": "那晚上幾點結束？"
+   },
+   {
+    "s": "f",
+    "fr": "À six heures. Et après, j'ai une demi-heure de métro.",
+    "zh": "六點。之後還要搭半小時地鐵。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, aujourd'hui, j'ai passé la matinée à lire.",
+    "zh": "我今天整個上午都在看書。"
+   },
+   {
+    "s": "f",
+    "fr": "Toute la matinée ? Tu as de la chance !",
+    "zh": "整個上午？你好幸運！"
+   },
+   {
+    "s": "m",
+    "fr": "Et cet après-midi, je fais une sieste d'un quart d'heure.",
+    "zh": "今天下午我要午睡十五分鐘。"
+   },
+   {
+    "s": "f",
+    "fr": "Un quart d'heure seulement ?",
+    "zh": "才十五分鐘？"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "le matin / la matinée",
+    "zh": "早上／整個上午"
+   },
+   {
+    "fr": "l'après-midi",
+    "zh": "下午"
+   },
+   {
+    "fr": "le soir / la soirée",
+    "zh": "晚上／整個晚上"
+   },
+   {
+    "fr": "la nuit",
+    "zh": "夜裡"
+   },
+   {
+    "fr": "la journée",
+    "zh": "一整天（強調過程）"
+   },
+   {
+    "fr": "toute la journée",
+    "zh": "一整天"
+   },
+   {
+    "fr": "un quart d'heure",
+    "zh": "十五分鐘（長度）"
+   },
+   {
+    "fr": "une demi-heure",
+    "zh": "半小時（長度）"
+   },
+   {
+    "fr": "passer… à + 原形",
+    "zh": "花時間做…"
+   }
+  ],
+  "related": [
+   {
+    "id": "le-temps-heure",
+    "why": "à huit heures et quart 是時間「點」"
+   },
+   {
+    "id": "verbes-pronominaux",
+    "why": "一天作息的反身動詞"
+   },
+   {
+    "id": "pour-en-duree",
+    "why": "時間長度的介係詞：pendant、en、pour"
+   },
+   {
+    "id": "adjectifs-demonstratifs",
+    "why": "ce matin、cet après-midi"
+   }
+  ]
+ },
+ "le-temps-complet": {
+  "scene": "九月的一個晚上，Léa 和 Hugo 聊今天的日期和季節。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "On est quel jour aujourd'hui ?",
+    "zh": "今天是幾月幾號星期幾？"
+   },
+   {
+    "s": "m",
+    "fr": "On est le mardi 1er septembre, et il est dix-neuf heures vingt.",
+    "zh": "今天是 9 月 1 日星期二，現在 19 點 20 分。"
+   },
+   {
+    "s": "f",
+    "fr": "C'est la rentrée ! Demain, on sera mercredi 2 septembre.",
+    "zh": "開學了！明天就是 9 月 2 日星期三。"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, et hier, on était lundi 31 août.",
+    "zh": "對，昨天是 8 月 31 日星期一。"
+   },
+   {
+    "s": "f",
+    "fr": "L'été est fini… Moi, je préfère l'automne.",
+    "zh": "夏天結束了…我比較喜歡秋天。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je préfère l'hiver. En hiver, je fais du ski.",
+    "zh": "我比較喜歡冬天。冬天我去滑雪。"
+   },
+   {
+    "s": "f",
+    "fr": "Et au printemps ?",
+    "zh": "那春天呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Au printemps, je travaille !",
+    "zh": "春天我在工作！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "le mardi 1er septembre",
+    "zh": "9 月 1 日星期二"
+   },
+   {
+    "fr": "On est… / Il est…",
+    "zh": "今天是…（日期）／現在…點（時間）"
+   },
+   {
+    "fr": "la rentrée",
+    "zh": "開學；九月回到工作"
+   },
+   {
+    "fr": "au printemps",
+    "zh": "在春天"
+   },
+   {
+    "fr": "en été",
+    "zh": "在夏天"
+   },
+   {
+    "fr": "en automne",
+    "zh": "在秋天"
+   },
+   {
+    "fr": "en hiver",
+    "zh": "在冬天"
+   },
+   {
+    "fr": "à huit heures / le 17 août / en août / en 2026",
+    "zh": "時間的介係詞：à / le / en"
+   }
+  ],
+  "related": [
+   {
+    "id": "la-date",
+    "why": "日期的基本問法"
+   },
+   {
+    "id": "le-temps-heure",
+    "why": "時間的基本說法"
+   },
+   {
+    "id": "la-meteo-saisons",
+    "why": "四季的天氣怎麼形容"
+   }
+  ]
+ },
+ "la-meteo-saisons": {
+  "scene": "Hugo 打電話給在里昂的 Léa，聊兩地的天氣。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Quel temps fait-il à Lyon ?",
+    "zh": "里昂天氣怎麼樣？"
+   },
+   {
+    "s": "f",
+    "fr": "Il fait froid et il pleut. Le ciel est gris.",
+    "zh": "很冷又下雨，天空灰灰的。"
+   },
+   {
+    "s": "m",
+    "fr": "À Paris, il fait beau ! Il y a du soleil.",
+    "zh": "巴黎天氣很好！有太陽。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as de la chance. Ici, il y a du vent aussi.",
+    "zh": "你好幸運。這裡還有風。"
+   },
+   {
+    "s": "m",
+    "fr": "Il neige en hiver à Lyon ?",
+    "zh": "里昂冬天會下雪嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, un peu. Et à Taïwan ?",
+    "zh": "會，一點點。那台灣呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Il neige rarement à Taïwan. En été, il fait très chaud et lourd.",
+    "zh": "台灣很少下雪。夏天又熱又悶。"
+   },
+   {
+    "s": "f",
+    "fr": "Et il y a des orages ?",
+    "zh": "會有雷雨嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, souvent l'après-midi !",
+    "zh": "會，常常在下午！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "Quel temps fait-il ?",
+    "zh": "天氣怎麼樣？"
+   },
+   {
+    "fr": "il fait beau",
+    "zh": "天氣好"
+   },
+   {
+    "fr": "il fait froid / chaud",
+    "zh": "天氣冷／熱"
+   },
+   {
+    "fr": "il fait lourd",
+    "zh": "天氣悶熱"
+   },
+   {
+    "fr": "il pleut",
+    "zh": "下雨"
+   },
+   {
+    "fr": "il neige",
+    "zh": "下雪"
+   },
+   {
+    "fr": "il y a du vent",
+    "zh": "有風"
+   },
+   {
+    "fr": "il y a du soleil",
+    "zh": "出太陽"
+   },
+   {
+    "fr": "un orage",
+    "zh": "雷雨"
+   },
+   {
+    "fr": "nuageux / nuageuse",
+    "zh": "多雲的"
+   }
+  ],
+  "related": [
+   {
+    "id": "le-temps-complet",
+    "why": "四季：au printemps、en été…"
+   },
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "pleuvoir 的各種時態"
+   }
+  ]
+ },
+ "aller-lieu": {
+  "scene": "早上在路上巧遇，Léa 和 Hugo 互問要去哪裡。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu vas où, Hugo ?",
+    "zh": "Hugo，你要去哪裡？"
+   },
+   {
+    "s": "m",
+    "fr": "Je vais à la boulangerie, et après, je vais au bureau.",
+    "zh": "我去麵包店，然後去辦公室。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, je vais chez le médecin.",
+    "zh": "我要去看醫生。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu es malade ?",
+    "zh": "妳生病了？"
+   },
+   {
+    "s": "f",
+    "fr": "Un peu. Et ce soir, je vais chez mes parents.",
+    "zh": "有一點。今晚我要去我爸媽家。"
+   },
+   {
+    "s": "m",
+    "fr": "On va au cinéma samedi ?",
+    "zh": "我們週六去看電影？"
+   },
+   {
+    "s": "f",
+    "fr": "Bonne idée ! On va chez toi avant ?",
+    "zh": "好主意！在那之前先去你家？"
+   },
+   {
+    "s": "m",
+    "fr": "D'accord. Allez, on y va !",
+    "zh": "好。走吧，出發！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "aller",
+    "zh": "去"
+   },
+   {
+    "fr": "au restaurant / au bureau",
+    "zh": "去餐廳／辦公室（à + le = au）"
+   },
+   {
+    "fr": "à la boulangerie",
+    "zh": "去麵包店（陰性用 à la）"
+   },
+   {
+    "fr": "à l'école",
+    "zh": "去學校（母音開頭用 à l'）"
+   },
+   {
+    "fr": "aux toilettes",
+    "zh": "去廁所（à + les = aux）"
+   },
+   {
+    "fr": "chez le médecin",
+    "zh": "去看醫生（人用 chez）"
+   },
+   {
+    "fr": "chez mes parents",
+    "zh": "去我爸媽家"
+   },
+   {
+    "fr": "chez moi / chez toi",
+    "zh": "我家／你家"
+   },
+   {
+    "fr": "On y va !",
+    "zh": "走吧！"
+   },
+   {
+    "fr": "Allons-y !",
+    "zh": "我們走吧！"
+   }
+  ],
+  "related": [
+   {
+    "id": "aller-pays-transport",
+    "why": "去國家（en / au / aux）和交通方式"
+   },
+   {
+    "id": "aller-devoirs",
+    "why": "作業詳解：à / chez / dans 怎麼選"
+   },
+   {
+    "id": "pronoms-toniques",
+    "why": "chez moi、chez lui 後面接重讀代名詞"
+   },
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "aller 和 venir 的差別"
+   }
+  ]
+ },
+ "aller-pays-transport": {
+  "scene": "Léa 和 Hugo 聊假期要去哪個國家、怎麼去。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu vas où en vacances ?",
+    "zh": "妳放假要去哪裡？"
+   },
+   {
+    "s": "f",
+    "fr": "Je vais en Italie, et après, au Portugal.",
+    "zh": "我去義大利，然後去葡萄牙。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu vas en Italie en avion ?",
+    "zh": "妳搭飛機去義大利嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, en train. J'aime regarder le paysage. Et toi ?",
+    "zh": "不，搭火車。我喜歡看風景。你呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je vais aux États-Unis. Je vais voir mon frère.",
+    "zh": "我去美國，要去看我哥。"
+   },
+   {
+    "s": "f",
+    "fr": "Super ! Tu vas partir quand ?",
+    "zh": "太好了！你什麼時候出發？"
+   },
+   {
+    "s": "m",
+    "fr": "Je vais partir lundi. Je vais à l'aéroport à vélo !",
+    "zh": "我週一出發。我要騎腳踏車去機場！"
+   },
+   {
+    "s": "f",
+    "fr": "À vélo ? Avec ta valise ? Prends un taxi !",
+    "zh": "騎腳踏車？帶著行李箱？搭計程車啦！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "en France / en Italie",
+    "zh": "去法國／義大利（陰性國家）"
+   },
+   {
+    "fr": "au Japon / au Portugal",
+    "zh": "去日本／葡萄牙（陽性國家）"
+   },
+   {
+    "fr": "aux États-Unis",
+    "zh": "去美國（複數國家）"
+   },
+   {
+    "fr": "en train / en avion",
+    "zh": "搭火車／飛機（坐進去的用 en）"
+   },
+   {
+    "fr": "en voiture",
+    "zh": "開車"
+   },
+   {
+    "fr": "à pied",
+    "zh": "走路（靠自己的用 à）"
+   },
+   {
+    "fr": "à vélo",
+    "zh": "騎腳踏車（跨上去的用 à）"
+   },
+   {
+    "fr": "aller + 原形動詞",
+    "zh": "將要…（近未來）"
+   },
+   {
+    "fr": "une valise",
+    "zh": "行李箱"
+   },
+   {
+    "fr": "l'aéroport",
+    "zh": "機場（陽性）"
+   }
+  ],
+  "related": [
+   {
+    "id": "pays-nationalite",
+    "why": "「住在」國家也是 en / au / aux"
+   },
+   {
+    "id": "aller-devoirs",
+    "why": "十種交通工具的陰陽性和介係詞"
+   },
+   {
+    "id": "les-directions",
+    "why": "prendre le métro、prendre un taxi"
+   },
+   {
+    "id": "temps-indicatif-resume",
+    "why": "近未來 futur proche 在時間軸上的位置"
+   }
+  ]
+ },
+ "aller-devoirs": {
+  "scene": "Hugo 寫 aller 的作業卡住了，請 Léa 幫忙。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Léa, tu peux m'aider avec mes devoirs ?",
+    "zh": "Léa，妳可以幫我寫作業嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Bien sûr. Où est-ce que tu vas le matin ?",
+    "zh": "當然。你早上去哪裡？"
+   },
+   {
+    "s": "m",
+    "fr": "Je vais au bureau le matin.",
+    "zh": "我早上去辦公室。"
+   },
+   {
+    "s": "f",
+    "fr": "Très bien. Et pour acheter du pain ?",
+    "zh": "很好。那買麵包呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Je vais chez le boulanger… ou à la boulangerie ?",
+    "zh": "我去麵包師傅那裡…還是去麵包店？"
+   },
+   {
+    "s": "f",
+    "fr": "Les deux sont corrects ! Chez avec une personne, à avec un magasin.",
+    "zh": "兩個都對！chez 接人，à 接店。"
+   },
+   {
+    "s": "m",
+    "fr": "Et pour aller au travail, je prends le métro ou le bus ?",
+    "zh": "那去上班，我搭地鐵還是公車？"
+   },
+   {
+    "s": "f",
+    "fr": "Comme tu veux ! Moi, je vais au bureau à pied.",
+    "zh": "隨你！我是走路去上班。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "le métro",
+    "zh": "地鐵"
+   },
+   {
+    "fr": "le bus",
+    "zh": "公車"
+   },
+   {
+    "fr": "le train",
+    "zh": "火車"
+   },
+   {
+    "fr": "le taxi",
+    "zh": "計程車"
+   },
+   {
+    "fr": "la voiture",
+    "zh": "汽車"
+   },
+   {
+    "fr": "la moto",
+    "zh": "機車"
+   },
+   {
+    "fr": "le vélo",
+    "zh": "腳踏車"
+   },
+   {
+    "fr": "un ticket",
+    "zh": "票（地鐵、公車）"
+   },
+   {
+    "fr": "un billet",
+    "zh": "票（火車、飛機）"
+   },
+   {
+    "fr": "prendre le métro",
+    "zh": "搭地鐵"
+   }
+  ],
+  "related": [
+   {
+    "id": "aller-lieu",
+    "why": "à / au / chez 的完整規則"
+   },
+   {
+    "id": "aller-pays-transport",
+    "why": "交通方式 en 還是 à"
+   }
+  ]
+ },
+ "les-directions": {
+  "scene": "Léa 在路上找不到火車站，問一位路人。",
+  "cast": {
+   "m": "路人"
+  },
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Excusez-moi, je cherche la gare, s'il vous plaît.",
+    "zh": "不好意思，我在找火車站。"
+   },
+   {
+    "s": "m",
+    "fr": "La gare ? Continuez tout droit jusqu'au carrefour.",
+    "zh": "火車站？直走到十字路口。"
+   },
+   {
+    "s": "f",
+    "fr": "Et après ?",
+    "zh": "然後呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Au carrefour, tournez à gauche. Traversez le pont.",
+    "zh": "在路口左轉，然後過橋。"
+   },
+   {
+    "s": "f",
+    "fr": "Je prends la première rue à droite ?",
+    "zh": "我走右邊第一條路嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, prenez la deuxième rue à droite. La gare est en face.",
+    "zh": "不，走右邊第二條。車站就在對面。"
+   },
+   {
+    "s": "f",
+    "fr": "C'est loin d'ici ?",
+    "zh": "離這裡遠嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, c'est à dix minutes à pied. Bon courage !",
+    "zh": "不遠，走路十分鐘。加油！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "à gauche",
+    "zh": "左邊；往左"
+   },
+   {
+    "fr": "à droite",
+    "zh": "右邊；往右"
+   },
+   {
+    "fr": "tout droit",
+    "zh": "直走"
+   },
+   {
+    "fr": "tourner",
+    "zh": "轉彎"
+   },
+   {
+    "fr": "prendre la deuxième rue",
+    "zh": "走第二條路"
+   },
+   {
+    "fr": "continuer",
+    "zh": "繼續（走）"
+   },
+   {
+    "fr": "traverser",
+    "zh": "穿過；過（橋、馬路）"
+   },
+   {
+    "fr": "un carrefour",
+    "zh": "十字路口"
+   },
+   {
+    "fr": "un pont",
+    "zh": "橋"
+   },
+   {
+    "fr": "en face",
+    "zh": "在對面"
+   }
+  ],
+  "related": [
+   {
+    "id": "demander-son-chemin",
+    "why": "同一個主題的實戰版：看地圖、jusqu'à、紅綠燈"
+   },
+   {
+    "id": "nombres-ordinaux",
+    "why": "la première、la deuxième 的序數"
+   },
+   {
+    "id": "aller-lieu",
+    "why": "aller 的變位對照"
+   }
+  ]
+ },
+ "demander-son-chemin": {
+  "scene": "Hugo 要去市政府辦事，向一位女士問路。",
+  "cast": {
+   "f": "路人"
+  },
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Pardon, madame, pour aller à la mairie ?",
+    "zh": "不好意思，女士，請問市政府怎麼走？"
+   },
+   {
+    "s": "f",
+    "fr": "Vous longez la rivière, puis vous traversez le pont.",
+    "zh": "您沿著河走，然後過橋。"
+   },
+   {
+    "s": "m",
+    "fr": "Et après le pont ?",
+    "zh": "過橋之後呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Vous allez tout droit jusqu'aux feux.",
+    "zh": "直走到紅綠燈。"
+   },
+   {
+    "s": "m",
+    "fr": "Jusqu'aux feux… Et au feu rouge, je m'arrête !",
+    "zh": "到紅綠燈…紅燈的時候我要停！"
+   },
+   {
+    "s": "f",
+    "fr": "Exactement ! Au feu vert, vous tournez à gauche.",
+    "zh": "沒錯！綠燈時左轉。"
+   },
+   {
+    "s": "m",
+    "fr": "À gauche… Et la mairie est où ?",
+    "zh": "左轉…那市政府在哪？"
+   },
+   {
+    "s": "f",
+    "fr": "Au bout de la rue, sur le trottoir de droite.",
+    "zh": "在這條路的盡頭，右手邊的人行道上。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "demander son chemin",
+    "zh": "問路"
+   },
+   {
+    "fr": "Pour aller à… ?",
+    "zh": "去…怎麼走？"
+   },
+   {
+    "fr": "longer",
+    "zh": "沿著走"
+   },
+   {
+    "fr": "jusqu'à",
+    "zh": "一直到…"
+   },
+   {
+    "fr": "le feu rouge / vert",
+    "zh": "紅燈／綠燈"
+   },
+   {
+    "fr": "s'arrêter",
+    "zh": "停下來"
+   },
+   {
+    "fr": "au bout de",
+    "zh": "在…的盡頭"
+   },
+   {
+    "fr": "le trottoir",
+    "zh": "人行道"
+   },
+   {
+    "fr": "la mairie",
+    "zh": "市政府"
+   },
+   {
+    "fr": "la rivière",
+    "zh": "河"
+   }
+  ],
+  "related": [
+   {
+    "id": "les-directions",
+    "why": "指路的基本方向和 prendre / tourner 變位"
+   },
+   {
+    "id": "nombres-ordinaux",
+    "why": "la deuxième à droite 的序數"
+   }
+  ]
+ },
+ "passe-compose-avoir": {
+  "scene": "週一早上，Léa 和 Hugo 聊昨天做了什麼。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Qu'est-ce que tu as fait hier ?",
+    "zh": "你昨天做了什麼？"
+   },
+   {
+    "s": "m",
+    "fr": "Hier, j'ai travaillé toute la journée. Et toi ?",
+    "zh": "我昨天工作了一整天。妳呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Moi, j'ai regardé un film et j'ai mangé une pizza.",
+    "zh": "我看了一部電影，吃了披薩。"
+   },
+   {
+    "s": "m",
+    "fr": "Quel film tu as vu ?",
+    "zh": "妳看了哪部電影？"
+   },
+   {
+    "s": "f",
+    "fr": "J'ai vu Amélie. Tu connais ?",
+    "zh": "我看了《艾蜜莉的異想世界》。你知道嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui ! J'ai adoré ce film.",
+    "zh": "知道！我超愛這部電影。"
+   },
+   {
+    "s": "f",
+    "fr": "Et tu as fini ton projet ?",
+    "zh": "那你的專案做完了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, pas encore. J'ai eu beaucoup de travail.",
+    "zh": "還沒。我最近工作太多了。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "hier",
+    "zh": "昨天"
+   },
+   {
+    "fr": "j'ai travaillé",
+    "zh": "我工作了（-er → -é）"
+   },
+   {
+    "fr": "j'ai mangé",
+    "zh": "我吃了"
+   },
+   {
+    "fr": "j'ai regardé",
+    "zh": "我看了（電視、電影）"
+   },
+   {
+    "fr": "j'ai vu",
+    "zh": "我看到了（voir → vu）"
+   },
+   {
+    "fr": "j'ai lu",
+    "zh": "我讀了（lire → lu）"
+   },
+   {
+    "fr": "j'ai fini",
+    "zh": "我完成了（finir → fini）"
+   },
+   {
+    "fr": "j'ai fait",
+    "zh": "我做了（faire → fait）"
+   },
+   {
+    "fr": "j'ai eu",
+    "zh": "我有過（avoir → eu）"
+   },
+   {
+    "fr": "pas encore",
+    "zh": "還沒"
+   }
+  ],
+  "related": [
+   {
+    "id": "participes-passes-groupes",
+    "why": "過去分詞依字尾分類背起來"
+   },
+   {
+    "id": "passe-compose-etre",
+    "why": "另一半：用 être 的 15 個移動動詞"
+   },
+   {
+    "id": "temps-indicatif-resume",
+    "why": "passé composé 在時間軸上的位置"
+   }
+  ]
+ },
+ "participes-passes-groupes": {
+  "scene": "上課前，Léa 和 Hugo 互問今天早上做了什麼。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu as pris le train ce matin ?",
+    "zh": "妳今天早上搭火車了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'ai pris le train de huit heures. J'ai lu un livre.",
+    "zh": "對，搭八點那班。我讀了一本書。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu as choisi quel livre ?",
+    "zh": "妳選了哪本書？"
+   },
+   {
+    "s": "f",
+    "fr": "J'ai choisi un roman. Et toi, tu as bu ton café ?",
+    "zh": "我選了一本小說。那你喝咖啡了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'ai bu deux cafés ! Et j'ai écrit un message à ma mère.",
+    "zh": "喝了，兩杯！我還寫了封訊息給我媽。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as compris l'exercice de français ?",
+    "zh": "法文練習你看懂了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Non, je n'ai pas compris. Tu as fait l'exercice ?",
+    "zh": "不懂。妳做了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'ai fini hier soir.",
+    "zh": "做了，我昨晚就寫完了。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "prendre → pris",
+    "zh": "搭；拿"
+   },
+   {
+    "fr": "lire → lu",
+    "zh": "讀"
+   },
+   {
+    "fr": "choisir → choisi",
+    "zh": "選"
+   },
+   {
+    "fr": "boire → bu",
+    "zh": "喝"
+   },
+   {
+    "fr": "écrire → écrit",
+    "zh": "寫"
+   },
+   {
+    "fr": "comprendre → compris",
+    "zh": "懂"
+   },
+   {
+    "fr": "faire → fait",
+    "zh": "做"
+   },
+   {
+    "fr": "finir → fini",
+    "zh": "完成"
+   },
+   {
+    "fr": "voir → vu",
+    "zh": "看到"
+   },
+   {
+    "fr": "ouvrir → ouvert",
+    "zh": "打開"
+   }
+  ],
+  "related": [
+   {
+    "id": "passe-compose-avoir",
+    "why": "avoir + 過去分詞的基本公式"
+   },
+   {
+    "id": "passe-compose-etre-accord",
+    "why": "用 être 時過去分詞還要配合主詞"
+   }
+  ]
+ },
+ "passe-compose-etre": {
+  "scene": "週一，Léa 和 Hugo 聊週末去了哪裡。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu es allé où, ce week-end ?",
+    "zh": "你這個週末去了哪裡？"
+   },
+   {
+    "s": "m",
+    "fr": "Je suis allé à Bordeaux. Je suis parti samedi matin.",
+    "zh": "我去了波爾多。週六早上出發的。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu es arrivé à quelle heure ?",
+    "zh": "你幾點到的？"
+   },
+   {
+    "s": "m",
+    "fr": "Je suis arrivé à midi. Et toi, tu es sortie ?",
+    "zh": "中午到的。那妳有出門嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, je suis sortie avec ma sœur. Nous sommes allées au cinéma.",
+    "zh": "有，我跟我姊出門。我們去看電影。"
+   },
+   {
+    "s": "m",
+    "fr": "Et tu es rentrée tard ?",
+    "zh": "那妳很晚回家嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, je suis rentrée à minuit !",
+    "zh": "對，半夜十二點才回家！"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je suis revenu dimanche soir.",
+    "zh": "我是週日晚上回來的。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "aller → allé",
+    "zh": "去"
+   },
+   {
+    "fr": "venir → venu",
+    "zh": "來"
+   },
+   {
+    "fr": "partir → parti",
+    "zh": "出發；離開"
+   },
+   {
+    "fr": "arriver → arrivé",
+    "zh": "抵達"
+   },
+   {
+    "fr": "sortir → sorti",
+    "zh": "出去"
+   },
+   {
+    "fr": "entrer → entré",
+    "zh": "進去"
+   },
+   {
+    "fr": "rentrer → rentré",
+    "zh": "回家"
+   },
+   {
+    "fr": "revenir → revenu",
+    "zh": "回來"
+   },
+   {
+    "fr": "naître → né",
+    "zh": "出生"
+   },
+   {
+    "fr": "tomber → tombé",
+    "zh": "跌倒"
+   }
+  ],
+  "related": [
+   {
+    "id": "passe-compose-etre-accord",
+    "why": "複習：allée、allés、allées 的性數配合"
+   },
+   {
+    "id": "passe-compose-exercices",
+    "why": "用練習題分辨 avoir 還是 être"
+   },
+   {
+    "id": "verbes-pronominaux",
+    "why": "反身動詞的過去式也用 être"
+   }
+  ]
+ },
+ "passe-compose-exercices": {
+  "scene": "Hugo 在寫 passé composé 的練習，請 Léa 幫他對答案。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Léa, aide-moi ! C'est « j'ai allé » ou « je suis allé » ?",
+    "zh": "Léa，幫我！是 j'ai allé 還是 je suis allé？"
+   },
+   {
+    "s": "f",
+    "fr": "« Je suis allé » ! Aller, c'est un verbe de mouvement.",
+    "zh": "是 je suis allé！aller 是移動動詞。"
+   },
+   {
+    "s": "m",
+    "fr": "Et « Beyoncé est née » ou « Beyoncé a né » ?",
+    "zh": "那是 Beyoncé est née 還是 a né？"
+   },
+   {
+    "s": "f",
+    "fr": "« Est née », avec un e, parce que Beyoncé est une femme.",
+    "zh": "是 est née，要加 e，因為她是女生。"
+   },
+   {
+    "s": "m",
+    "fr": "Et « Mon frère a vu le film » ?",
+    "zh": "那 Mon frère a vu le film 呢？"
+   },
+   {
+    "s": "f",
+    "fr": "C'est correct. Voir, c'est avec avoir.",
+    "zh": "這句對。voir 用 avoir。"
+   },
+   {
+    "s": "m",
+    "fr": "« Ce matin, elles sont arrivées en retard. » C'est bon ?",
+    "zh": "「今天早上她們遲到了。」這樣對嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Parfait ! Arrivées, avec « es » : féminin pluriel.",
+    "zh": "完美！arrivées 加 es：陰性複數。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "avoir ou être ?",
+    "zh": "用 avoir 還是 être？"
+   },
+   {
+    "fr": "un verbe de mouvement",
+    "zh": "移動動詞"
+   },
+   {
+    "fr": "devenir → devenu",
+    "zh": "變成"
+   },
+   {
+    "fr": "naître → né",
+    "zh": "出生"
+   },
+   {
+    "fr": "en retard",
+    "zh": "遲到"
+   },
+   {
+    "fr": "hier soir",
+    "zh": "昨晚"
+   },
+   {
+    "fr": "dimanche dernier",
+    "zh": "上週日"
+   },
+   {
+    "fr": "il y a trois jours",
+    "zh": "三天前"
+   },
+   {
+    "fr": "correct / correcte",
+    "zh": "正確的"
+   }
+  ],
+  "related": [
+   {
+    "id": "passe-compose-avoir",
+    "why": "avoir 這一組的基本觀念"
+   },
+   {
+    "id": "passe-compose-etre",
+    "why": "être 這一組的 15 個動詞"
+   },
+   {
+    "id": "passe-compose-etre-accord",
+    "why": "性數配合的完整規則"
+   }
+  ]
+ },
+ "passe-compose-etre-accord": {
+  "scene": "Léa 問 Hugo 家人最近好不好。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Ta sœur est partie en vacances ?",
+    "zh": "你姊姊去度假了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, elle est partie mardi. Elle est allée en Grèce.",
+    "zh": "對，她週二出發，去了希臘。"
+   },
+   {
+    "s": "f",
+    "fr": "Et tes parents ?",
+    "zh": "那你爸媽呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Ils sont restés à la maison. Mon père est tombé dans l'escalier.",
+    "zh": "他們待在家。我爸在樓梯摔倒了。"
+   },
+   {
+    "s": "f",
+    "fr": "Oh non ! Il est descendu trop vite ?",
+    "zh": "天啊！他下樓太快了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui… Mais après, il a monté les valises de ma sœur !",
+    "zh": "對…但之後他還把我姊的行李搬上樓！"
+   },
+   {
+    "s": "f",
+    "fr": "Ha ha ! « Il a monté les valises » : avec avoir, parce qu'il y a un objet.",
+    "zh": "哈哈！il a monté les valises 用 avoir，因為後面有受詞。"
+   },
+   {
+    "s": "m",
+    "fr": "Exactement, madame la professeure !",
+    "zh": "完全正確，老師大人！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "elle est partie",
+    "zh": "她出發了（陰性加 e）"
+   },
+   {
+    "fr": "ils sont restés",
+    "zh": "他們待著（複數加 s）"
+   },
+   {
+    "fr": "rester → resté",
+    "zh": "待；留下"
+   },
+   {
+    "fr": "tomber → tombé",
+    "zh": "跌倒"
+   },
+   {
+    "fr": "descendre → descendu",
+    "zh": "下去"
+   },
+   {
+    "fr": "monter → monté",
+    "zh": "上去"
+   },
+   {
+    "fr": "il a monté les valises",
+    "zh": "他把行李搬上去（有受詞用 avoir）"
+   },
+   {
+    "fr": "l'escalier",
+    "zh": "樓梯（陽性）"
+   },
+   {
+    "fr": "les vacances",
+    "zh": "假期"
+   }
+  ],
+  "related": [
+   {
+    "id": "passe-compose-etre",
+    "why": "15 個用 être 的移動動詞"
+   },
+   {
+    "id": "verbes-pronominaux",
+    "why": "elle s'est levée 也要配合"
+   },
+   {
+    "id": "participes-passes-groupes",
+    "why": "過去分詞的字尾分類"
+   }
+  ]
+ },
+ "temps-indicatif-resume": {
+  "scene": "Hugo 問 Léa 搬家的事，一段話用上好幾個時態。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Tu habites à Paris depuis longtemps ?",
+    "zh": "妳住巴黎很久了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non. Avant, j'habitais à Rome.",
+    "zh": "沒有。我以前住羅馬。"
+   },
+   {
+    "s": "m",
+    "fr": "Et quand est-ce que tu as déménagé ?",
+    "zh": "那妳什麼時候搬家的？"
+   },
+   {
+    "s": "f",
+    "fr": "J'ai déménagé il y a six mois.",
+    "zh": "六個月前搬的。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu aimes Paris ?",
+    "zh": "妳喜歡巴黎嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, j'habite ici et je suis contente. Mais je vais déménager dans un an.",
+    "zh": "喜歡，我住這裡很開心。但一年後我又要搬家了。"
+   },
+   {
+    "s": "m",
+    "fr": "Encore ? Tu vas aller où ?",
+    "zh": "又要搬？妳要去哪裡？"
+   },
+   {
+    "s": "f",
+    "fr": "À Berlin ! Un jour, j'habiterai à Berlin.",
+    "zh": "柏林！總有一天我會住在柏林。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "j'habitais",
+    "zh": "我以前住（imparfait：過去的狀態）"
+   },
+   {
+    "fr": "j'ai déménagé",
+    "zh": "我搬家了（passé composé：過去的事件）"
+   },
+   {
+    "fr": "j'habite",
+    "zh": "我住（présent：現在）"
+   },
+   {
+    "fr": "je vais déménager",
+    "zh": "我將要搬家（futur proche）"
+   },
+   {
+    "fr": "j'habiterai",
+    "zh": "我將會住（futur simple）"
+   },
+   {
+    "fr": "déménager",
+    "zh": "搬家"
+   },
+   {
+    "fr": "avant",
+    "zh": "以前"
+   },
+   {
+    "fr": "il y a six mois",
+    "zh": "六個月前"
+   },
+   {
+    "fr": "dans un an",
+    "zh": "一年後"
+   }
+  ],
+  "related": [
+   {
+    "id": "passe-compose-avoir",
+    "why": "passé composé 的基本公式"
+   },
+   {
+    "id": "duree-prepositions",
+    "why": "時態要配對的時間介係詞"
+   },
+   {
+    "id": "aller-pays-transport",
+    "why": "近未來：aller + 原形"
+   }
+  ]
+ },
+ "duree-prepositions": {
+  "scene": "下課時間，Léa 問 Hugo 學法文和來法國多久了。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu apprends le français depuis combien de temps ?",
+    "zh": "你學法文多久了？"
+   },
+   {
+    "s": "m",
+    "fr": "J'apprends le français depuis six mois.",
+    "zh": "我學法文六個月了。"
+   },
+   {
+    "s": "f",
+    "fr": "Et tu es arrivé en France il y a combien de temps ?",
+    "zh": "那你多久以前來法國的？"
+   },
+   {
+    "s": "m",
+    "fr": "Je suis arrivé il y a trois mois.",
+    "zh": "三個月前到的。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu restes en France pour combien de temps ?",
+    "zh": "你打算在法國待多久？"
+   },
+   {
+    "s": "m",
+    "fr": "Pour un an. Après, je rentre à Taïwan.",
+    "zh": "一年。之後回台灣。"
+   },
+   {
+    "s": "f",
+    "fr": "Attention, le cours recommence dans dix minutes !",
+    "zh": "注意，課再十分鐘就要開始了！"
+   },
+   {
+    "s": "m",
+    "fr": "Oh ! Ce matin, j'ai attendu le bus pendant vingt minutes…",
+    "zh": "啊！我今天早上等公車等了二十分鐘…"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "depuis",
+    "zh": "從…到現在（還在繼續）"
+   },
+   {
+    "fr": "il y a",
+    "zh": "…之前"
+   },
+   {
+    "fr": "pendant",
+    "zh": "持續了（多久）"
+   },
+   {
+    "fr": "pour",
+    "zh": "預計（多久）"
+   },
+   {
+    "fr": "dans",
+    "zh": "…之後"
+   },
+   {
+    "fr": "depuis combien de temps ?",
+    "zh": "多久了？"
+   },
+   {
+    "fr": "apprendre",
+    "zh": "學"
+   },
+   {
+    "fr": "attendre",
+    "zh": "等"
+   },
+   {
+    "fr": "rester",
+    "zh": "待；留"
+   }
+  ],
+  "related": [
+   {
+    "id": "ca-fait-que",
+    "why": "depuis 的另一種說法：ça fait… que"
+   },
+   {
+    "id": "pour-en-duree",
+    "why": "六個時間介係詞總整理，多了 en"
+   },
+   {
+    "id": "temps-indicatif-resume",
+    "why": "每個介係詞要配哪個時態"
+   }
+  ]
+ },
+ "ca-fait-que": {
+  "scene": "Léa 和 Hugo 好一陣子沒見，在街上巧遇。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Ça fait longtemps qu'on ne s'est pas vus !",
+    "zh": "好久不見！"
+   },
+   {
+    "s": "f",
+    "fr": "Oui ! Ça fait six mois, non ?",
+    "zh": "對！有六個月了吧？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui. Tu travailles toujours à la banque ?",
+    "zh": "對。妳還在銀行工作嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, ça fait trois ans que je travaille là-bas.",
+    "zh": "對，我在那裡工作三年了。"
+   },
+   {
+    "s": "m",
+    "fr": "Et ton internet, il marche maintenant ?",
+    "zh": "那妳家的網路，現在好了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non ! Ça fait plusieurs jours que l'internet est en panne.",
+    "zh": "沒有！網路已經壞了好幾天了。"
+   },
+   {
+    "s": "m",
+    "fr": "Depuis combien de temps ?",
+    "zh": "從什麼時候開始？"
+   },
+   {
+    "s": "f",
+    "fr": "Depuis lundi ! Ça fait cinq jours.",
+    "zh": "從週一！已經五天了。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "ça fait + 時間 + que…",
+    "zh": "已經…多久了"
+   },
+   {
+    "fr": "Ça fait longtemps !",
+    "zh": "好久不見！"
+   },
+   {
+    "fr": "depuis",
+    "zh": "從…起"
+   },
+   {
+    "fr": "Depuis combien de temps ?",
+    "zh": "多久了？"
+   },
+   {
+    "fr": "en panne",
+    "zh": "故障；壞掉"
+   },
+   {
+    "fr": "plusieurs",
+    "zh": "好幾個"
+   },
+   {
+    "fr": "toujours",
+    "zh": "還是；一直"
+   },
+   {
+    "fr": "marcher",
+    "zh": "（機器）運作"
+   },
+   {
+    "fr": "la banque",
+    "zh": "銀行"
+   }
+  ],
+  "related": [
+   {
+    "id": "duree-prepositions",
+    "why": "depuis、pendant、il y a 的比較"
+   },
+   {
+    "id": "pour-en-duree",
+    "why": "七種時間說法的對照表"
+   },
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "課堂造句：depuis 還是 pendant？"
+   }
+  ]
+ },
+ "pour-en-duree": {
+  "scene": "Hugo 剛租了新公寓，跟 Léa 炫耀他整理得多快。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu as loué un appartement ?",
+    "zh": "你租了公寓嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'ai loué un appartement pour six mois.",
+    "zh": "對，租了六個月。"
+   },
+   {
+    "s": "f",
+    "fr": "Tu as fait le ménage ?",
+    "zh": "打掃過了嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, j'ai fait le ménage en dix minutes !",
+    "zh": "打掃了，十分鐘就搞定！"
+   },
+   {
+    "s": "f",
+    "fr": "Dix minutes ? Et la cuisine ?",
+    "zh": "十分鐘？那廚房呢？"
+   },
+   {
+    "s": "m",
+    "fr": "J'ai repeint la cuisine en trois jours.",
+    "zh": "我花了三天把廚房重新粉刷。"
+   },
+   {
+    "s": "f",
+    "fr": "Bravo ! Moi, je vais finir mes devoirs dans une heure, et après, je viens voir !",
+    "zh": "厲害！我一小時後寫完作業，然後過去看！"
+   },
+   {
+    "s": "m",
+    "fr": "Comme d'habitude, tu fais tes devoirs en une heure ?",
+    "zh": "妳照例一小時寫完作業？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, en une heure exactement !",
+    "zh": "對，剛好一小時！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "pour + 時間",
+    "zh": "預計多久（計畫）"
+   },
+   {
+    "fr": "en + 時間",
+    "zh": "花多久完成"
+   },
+   {
+    "fr": "dans + 時間",
+    "zh": "多久之後"
+   },
+   {
+    "fr": "louer",
+    "zh": "租"
+   },
+   {
+    "fr": "un appartement",
+    "zh": "公寓"
+   },
+   {
+    "fr": "faire le ménage",
+    "zh": "打掃"
+   },
+   {
+    "fr": "repeindre",
+    "zh": "重新粉刷（re- = 再一次）"
+   },
+   {
+    "fr": "faire ses devoirs",
+    "zh": "寫作業"
+   },
+   {
+    "fr": "comme d'habitude",
+    "zh": "照例；跟平常一樣"
+   }
+  ],
+  "related": [
+   {
+    "id": "duree-prepositions",
+    "why": "pendant、pour、dans 的第一次介紹"
+   },
+   {
+    "id": "ca-fait-que",
+    "why": "ça fait… que = depuis"
+   },
+   {
+    "id": "le-temps-journee",
+    "why": "un quart d'heure、une demi-heure 的時間長度"
+   }
+  ]
+ },
+ "pronoms-demonstratifs": {
+  "scene": "Léa 和 Hugo 在服飾店挑東西。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "J'aime ces deux robes. Celle-ci est rouge, celle-là est bleue.",
+    "zh": "我喜歡這兩件洋裝。這件是紅的，那件是藍的。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je préfère celle-là.",
+    "zh": "我比較喜歡那件。"
+   },
+   {
+    "s": "f",
+    "fr": "Et ces chaussures ? Celles-ci ou celles-là ?",
+    "zh": "那這些鞋子呢？這雙還是那雙？"
+   },
+   {
+    "s": "m",
+    "fr": "Celles-ci ! Et ce vélo devant le magasin, c'est celui de Paul ?",
+    "zh": "這雙！店門口那台腳踏車是 Paul 的嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, c'est celui de ma sœur. Le vélo de Paul est là-bas.",
+    "zh": "不是，是我姊的。Paul 的腳踏車在那邊。"
+   },
+   {
+    "s": "m",
+    "fr": "Il y a un café près d'ici ?",
+    "zh": "這附近有咖啡館嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, il y a un café là-bas, à côté du parc.",
+    "zh": "有，那邊公園旁邊有一間。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "celui",
+    "zh": "那個（陽性單數）"
+   },
+   {
+    "fr": "celle",
+    "zh": "那個（陰性單數）"
+   },
+   {
+    "fr": "ceux",
+    "zh": "那些（陽性複數）"
+   },
+   {
+    "fr": "celles",
+    "zh": "那些（陰性複數）"
+   },
+   {
+    "fr": "celui-ci / celui-là",
+    "zh": "這個／那個"
+   },
+   {
+    "fr": "celui de Paul",
+    "zh": "Paul 的那個"
+   },
+   {
+    "fr": "ici",
+    "zh": "這裡"
+   },
+   {
+    "fr": "là-bas",
+    "zh": "那邊"
+   },
+   {
+    "fr": "il y a",
+    "zh": "有"
+   },
+   {
+    "fr": "une robe",
+    "zh": "洋裝"
+   }
+  ],
+  "related": [
+   {
+    "id": "adjectifs-demonstratifs",
+    "why": "ce / cet / cette / ces：先學放在名詞前的版本"
+   },
+   {
+    "id": "les-possessifs",
+    "why": "celui de Paul ≈ le sien"
+   },
+   {
+    "id": "restaurant-commander",
+    "why": "點餐、買東西時指著說"
+   }
+  ]
+ },
+ "pronoms-toniques": {
+  "scene": "Hugo 約 Léa 一家人明天去海邊。",
+  "dialogue": [
+   {
+    "s": "m",
+    "fr": "Moi, je vais à la plage demain. Et toi ?",
+    "zh": "我明天要去海邊。妳呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Moi aussi ! Tu viens avec moi ?",
+    "zh": "我也是！你要跟我一起去嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui ! Et ta sœur ?",
+    "zh": "好！那妳姊呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Elle, elle travaille. Elle ne vient pas.",
+    "zh": "她要工作，不會來。"
+   },
+   {
+    "s": "m",
+    "fr": "Et tes parents ?",
+    "zh": "那妳爸媽呢？"
+   },
+   {
+    "s": "f",
+    "fr": "Eux, ils restent chez eux. Ils n'aiment pas la plage.",
+    "zh": "他們待在家。他們不喜歡海邊。"
+   },
+   {
+    "s": "m",
+    "fr": "Moi, je n'aime pas le soleil.",
+    "zh": "我不喜歡太陽。"
+   },
+   {
+    "s": "f",
+    "fr": "Moi non plus ! On prend un parasol !",
+    "zh": "我也不喜歡！我們帶陽傘！"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "moi",
+    "zh": "我（獨立使用）"
+   },
+   {
+    "fr": "toi",
+    "zh": "你"
+   },
+   {
+    "fr": "lui",
+    "zh": "他"
+   },
+   {
+    "fr": "elle",
+    "zh": "她"
+   },
+   {
+    "fr": "nous",
+    "zh": "我們"
+   },
+   {
+    "fr": "vous",
+    "zh": "你們；您"
+   },
+   {
+    "fr": "eux",
+    "zh": "他們"
+   },
+   {
+    "fr": "elles",
+    "zh": "她們"
+   },
+   {
+    "fr": "moi aussi",
+    "zh": "我也是"
+   },
+   {
+    "fr": "moi non plus",
+    "zh": "我也不"
+   }
+  ],
+  "related": [
+   {
+    "id": "pronoms-coi",
+    "why": "另一種「我」：黏在動詞前的 me、lui、leur"
+   },
+   {
+    "id": "aller-lieu",
+    "why": "chez moi、chez eux"
+   },
+   {
+    "id": "cest-il-est",
+    "why": "c'est moi、c'est lui"
+   }
+  ]
+ },
+ "pronoms-coi": {
+  "scene": "Léa 和 Hugo 聊多久聯絡家人一次。",
+  "dialogue": [
+   {
+    "s": "f",
+    "fr": "Tu téléphones souvent à tes parents ?",
+    "zh": "你常打電話給你爸媽嗎？"
+   },
+   {
+    "s": "m",
+    "fr": "Oui, je leur téléphone tous les dimanches.",
+    "zh": "常，我每週日都打給他們。"
+   },
+   {
+    "s": "f",
+    "fr": "Et à ta sœur ?",
+    "zh": "那你姊呢？"
+   },
+   {
+    "s": "m",
+    "fr": "Je lui écris des messages. Elle me répond toujours tard !",
+    "zh": "我傳訊息給她。她總是很晚才回我！"
+   },
+   {
+    "s": "f",
+    "fr": "Ma mère, elle me parle tous les jours. Ça me plaît.",
+    "zh": "我媽每天都跟我講話。我很喜歡。"
+   },
+   {
+    "s": "m",
+    "fr": "Tu lui as donné ton cadeau ?",
+    "zh": "妳把禮物給她了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Oui, je lui ai donné un livre.",
+    "zh": "給了，我送她一本書。"
+   },
+   {
+    "s": "m",
+    "fr": "Et tes amis ? Tu leur as parlé du voyage ?",
+    "zh": "那妳朋友呢？妳跟他們說旅行的事了嗎？"
+   },
+   {
+    "s": "f",
+    "fr": "Non, je ne leur ai pas encore parlé.",
+    "zh": "還沒，我還沒跟他們說。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "me",
+    "zh": "（給）我；（對）我"
+   },
+   {
+    "fr": "te",
+    "zh": "（給）你"
+   },
+   {
+    "fr": "lui",
+    "zh": "（給）他／她（不分男女）"
+   },
+   {
+    "fr": "nous",
+    "zh": "（給）我們"
+   },
+   {
+    "fr": "vous",
+    "zh": "（給）你們／您"
+   },
+   {
+    "fr": "leur",
+    "zh": "（給）他們／她們"
+   },
+   {
+    "fr": "téléphoner à",
+    "zh": "打電話給"
+   },
+   {
+    "fr": "parler à",
+    "zh": "跟…說話"
+   },
+   {
+    "fr": "donner à",
+    "zh": "給"
+   },
+   {
+    "fr": "répondre à",
+    "zh": "回覆"
+   }
+  ],
+  "related": [
+   {
+    "id": "pronoms-toniques",
+    "why": "moi / toi / lui：沒貼著動詞時用的「我」"
+   },
+   {
+    "id": "falloir-plaire-pleuvoir",
+    "why": "ça me plaît 裡的 me"
+   },
+   {
+    "id": "les-possessifs",
+    "why": "leur 和 leurs：所有格 vs 代名詞"
+   }
+  ]
+ }
+}

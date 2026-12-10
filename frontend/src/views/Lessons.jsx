@@ -11,6 +11,7 @@ import {
   StudyItems,
 } from '../components'
 import LessonVisual from '../illustrations/lessonVisuals'
+import { RelatedUnits, UnitDialogue, UnitVocab, unitLabel, unitOf } from './LessonUnit'
 
 const WEEKDAY_LABELS = ['一', '二', '三', '四', '五', '六', '日']
 
@@ -109,7 +110,7 @@ function TopicList({ current, reviewed, onPick }) {
   return (
     <nav ref={navRef} className="split-list topic-list" aria-label="依主題">
       <p className="topic-overall">
-        建議由上往下讀，每個主題內也照順序。已複習 {done} / {total} 課
+        建議由上往下讀，每個主題內也照順序。已複習 {done} / {total} 個單元
       </p>
       {LESSON_TOPICS.map((t, ti) => {
         const n = t.lessons.filter((l) => reviewed.has(l.id)).length
@@ -117,7 +118,7 @@ function TopicList({ current, reviewed, onPick }) {
           <div key={t.id} className="topic-group">
             <div className="topic-head">
               <span className="topic-title">
-                {ti + 1}. {t.icon} {t.title}
+                第 {ti + 1} 章 · {t.icon} {t.title}
               </span>
               <span className={n === t.lessons.length ? 'topic-count full' : 'topic-count'}>
                 {n}/{t.lessons.length}
@@ -159,13 +160,13 @@ function TopicNav({ lesson, reviewed, onToggle, onPick }) {
     <div className="topic-nav">
       {where && (
         <p className="topic-nav-where">
-          {where.topic.icon} {where.topic.title} · 第 {where.index + 1} / {where.topic.lessons.length} 課
+          {where.topic.icon} {where.topic.title} · 單元 {where.index + 1} / {where.topic.lessons.length}
           <span className="muted"> — {where.topic.lessons[where.index].focus}</span>
         </p>
       )}
       <div className="topic-nav-actions">
         <button type="button" className="btn btn-sm" disabled={!prev} onClick={() => prev && onPick(prev.id)}>
-          ‹ 上一課
+          ‹ 上一單元
         </button>
         <button
           type="button"
@@ -177,15 +178,15 @@ function TopicNav({ lesson, reviewed, onToggle, onPick }) {
         </button>
         {next ? (
           <button type="button" className="btn btn-sm" onClick={() => onPick(next.id)}>
-            下一課 ›
+            下一單元 ›
           </button>
         ) : nextTopic ? (
           <button type="button" className="btn btn-sm" onClick={() => onPick(nextTopic.lessons[0].id)}>
-            下一個主題：{nextTopic.icon} {nextTopic.title} ›
+            下一章：{nextTopic.icon} {nextTopic.title} ›
           </button>
         ) : (
           <button type="button" className="btn btn-sm" disabled>
-            下一課 ›
+            下一單元 ›
           </button>
         )}
       </div>
@@ -372,7 +373,7 @@ export default function LessonsView({ route }) {
   const [reviewed, setReviewed] = useState(() => getReviewedLessons())
   // Which part of the lesson is showing; kept when moving between lessons so
   // you can quiz yourself lesson after lesson.
-  const [tab, setTab] = useState('notes')
+  const [tab, setTab] = useState('dialogue')
   const goTab = (key) => {
     setTab(key)
     // the buttons that call this sit at the bottom of a long handout
@@ -383,6 +384,7 @@ export default function LessonsView({ route }) {
   const toggleReviewed = (id) => setReviewed(new Set(toggleLessonReviewed(id)))
   const pick = (id) => {
     navigate(`/lessons/${encodeURIComponent(id)}`)
+    setTab('dialogue') // every unit starts from its dialogue
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
   const [q, setQ] = useState('')
@@ -407,8 +409,18 @@ export default function LessonsView({ route }) {
   const sameDay = lesson ? byDate[lesson.date] ?? [] : []
   const allLines = lesson ? lesson.sections.flatMap((s) => s.items.map((it) => it.fr)) : []
   // fall back to the handout when this lesson has no drill / quiz
-  const shownTab =
-    (tab === 'drill' && !lesson?.drill?.length) || (tab === 'quiz' && !lesson?.quiz?.length) ? 'notes' : tab
+  const unit = lesson ? unitOf(lesson.id) : null
+  const steps = lesson
+    ? [
+        ...(unit ? [{ key: 'dialogue', label: '① 💬 對話', count: unit.dialogue.length }] : []),
+        ...(unit ? [{ key: 'vocab', label: '② 📝 生字', count: unit.vocab.length }] : []),
+        { key: 'notes', label: `${unit ? '③' : ''} 📖 文法`.trim(), count: lesson.sections.length },
+        ...(lesson.drill?.length ? [{ key: 'drill', label: `${unit ? '④' : ''} 🔊 發音`.trim(), count: lesson.drill.length }] : []),
+        ...(lesson.quiz?.length ? [{ key: 'quiz', label: `${unit ? '⑤' : ''} ✏️ 小試`.trim(), count: lesson.quiz.length }] : []),
+      ]
+    : []
+  const shownTab = steps.some((s) => s.key === tab) ? tab : steps[0]?.key
+  const nextStep = steps[steps.findIndex((s) => s.key === shownTab) + 1]
 
   if (!lesson) {
     return <EmptyState icon="📅" title="還沒有上課紀錄" />
@@ -419,7 +431,7 @@ export default function LessonsView({ route }) {
       <PageHeader
         icon="📅"
         title="課程複習"
-        description="老師上課教過的內容。「主題」把各堂課依文法主題和建議順序排好；也可以用日曆查某一天，或切到列表快速瀏覽。"
+        description="每一堂課整理成一個單元：先聽男女對話，再學生字、文法，最後練發音和小試。單元依章節排好，也可以用日曆查某一天。"
       />
 
       <div className="filter-bar">
@@ -509,6 +521,7 @@ export default function LessonsView({ route }) {
           <section className="panel">
             <div className="panel-head">
               <div>
+                <p className="unit-kicker">{unitLabel(lesson.id, LESSON_TOPICS)}</p>
                 <h2 className="panel-title">{lesson.title}</h2>
                 <p className="panel-sub">
                   {lesson.date} · {lesson.summary}
@@ -521,16 +534,15 @@ export default function LessonsView({ route }) {
 
             <div className="lesson-tabs">
               <Segmented
-                ariaLabel="這一課的內容"
-                options={[
-                  { key: 'notes', label: '📖 講義', count: lesson.sections.length },
-                  ...(lesson.drill?.length ? [{ key: 'drill', label: '🔊 發音練習', count: lesson.drill.length }] : []),
-                  ...(lesson.quiz?.length ? [{ key: 'quiz', label: '✏️ 牛刀小試', count: lesson.quiz.length }] : []),
-                ]}
+                ariaLabel="單元步驟"
+                options={steps}
                 value={shownTab}
                 onChange={setTab}
               />
             </div>
+
+            {shownTab === 'dialogue' && unit && <UnitDialogue unit={unit} />}
+            {shownTab === 'vocab' && unit && <UnitVocab unit={unit} />}
 
             {shownTab === 'notes' && (
             <>
@@ -554,25 +566,22 @@ export default function LessonsView({ route }) {
               </div>
             )}
 
-            <RealWorldBlock lessonId={lesson.id} />
+            <RelatedUnits unit={unit} onPick={pick} />
 
-            <div className="lesson-next-step">
-              {lesson.drill?.length > 0 && (
-                <button type="button" className="btn btn-sm" onClick={() => goTab('drill')}>
-                  🔊 去發音練習
-                </button>
-              )}
-              {lesson.quiz?.length > 0 && (
-                <button type="button" className="btn btn-sm btn-primary" onClick={() => goTab('quiz')}>
-                  ✏️ 讀完了，做牛刀小試
-                </button>
-              )}
-            </div>
+            <RealWorldBlock lessonId={lesson.id} />
             </>
             )}
 
             {shownTab === 'drill' && <LessonDrill lesson={lesson} />}
             {shownTab === 'quiz' && <LessonQuiz key={lesson.id} lesson={lesson} />}
+
+            {nextStep && (
+              <div className="lesson-next-step">
+                <button type="button" className="btn btn-sm btn-primary" onClick={() => goTab(nextStep.key)}>
+                  下一步：{nextStep.label} ›
+                </button>
+              </div>
+            )}
 
             <TopicNav lesson={lesson} reviewed={reviewed} onToggle={toggleReviewed} onPick={pick} />
           </section>

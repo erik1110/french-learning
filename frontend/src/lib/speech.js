@@ -139,12 +139,14 @@ export function cleanForSpeech(text) {
     .trim()
 }
 
-function buildUtterance(text, onDone) {
+function buildUtterance(text, onDone, speaker = 'f') {
   const voice = resolveVoice()
   const utterance = new SpeechSynthesisUtterance(text)
   utterance.lang = voice?.lang || 'fr-FR'
   if (voice) utterance.voice = voice
   utterance.rate = getRate()
+  // Most systems have one French voice; a lower pitch keeps male lines distinct.
+  if (speaker === 'm') utterance.pitch = 0.7
   utterance.onend = onDone
   utterance.onerror = onDone
   return utterance
@@ -164,14 +166,20 @@ function clipRate() {
   return Math.min(2, Math.max(0.5, getRate() / DEFAULT_RATE))
 }
 
-function speakWithSystem(text, onDone) {
+function speakWithSystem(text, onDone, speaker) {
   if (!isSpeechSupported()) return onDone()
-  window.speechSynthesis.speak(buildUtterance(text, onDone))
+  window.speechSynthesis.speak(buildUtterance(text, onDone, speaker))
+}
+
+/** A line is a string (default voice) or { text, voice: 'f' | 'm' }. */
+function unpack(line) {
+  return typeof line === 'string' ? { raw: line, speaker: 'f' } : { raw: line?.text, speaker: line?.voice || 'f' }
 }
 
 /** Say one line, then call onDone exactly once (unless a newer request took over). */
-function playLine(raw, token, onDone) {
-  const text = cleanForSpeech(raw)
+function playLine(line, token, onDone) {
+  const { raw, speaker } = unpack(line)
+  const text = cleanForSpeech(raw ?? '')
   let finished = false
   const done = () => {
     if (finished || token !== run) return
@@ -180,9 +188,9 @@ function playLine(raw, token, onDone) {
   }
   if (!text) return done()
 
-  const key = audioKey(text)
+  const key = audioKey(text, speaker)
   if (getSource() !== 'natural' || !canPlayAudio() || missing.has(key)) {
-    return speakWithSystem(text, done)
+    return speakWithSystem(text, done, speaker)
   }
 
   if (!audio) audio = new Audio()
@@ -192,7 +200,7 @@ function playLine(raw, token, onDone) {
     if (fellBack || token !== run) return
     fellBack = true
     missing.add(key)
-    speakWithSystem(text, done)
+    speakWithSystem(text, done, speaker)
   }
   el.onended = done
   el.onerror = fallback
@@ -222,23 +230,29 @@ function finishOne() {
   notify()
 }
 
-/** Speak a single French string, cancelling anything already playing. */
-export function speakFrench(text) {
+/**
+ * Speak a single French string, cancelling anything already playing.
+ * voice: 'f' (default) or 'm' for the male dialogue voice.
+ */
+export function speakFrench(text, voice = 'f') {
   if (!text || (!isSpeechSupported() && !canPlayAudio())) return
   halt()
   const token = run
   queued = 1
   sequence = false
   notify()
-  playLine(text, token, finishOne)
+  playLine({ text, voice }, token, finishOne)
 }
 
-/** Speak several French lines back-to-back (used to play a whole dialogue). */
+/**
+ * Speak several French lines back-to-back (used to play a whole dialogue).
+ * Each item is a string or { text, voice }.
+ */
 export function speakFrenchSequence(texts) {
   if (!isSpeechSupported() && !canPlayAudio()) return
   halt()
   const token = run
-  const lines = texts.filter(Boolean)
+  const lines = texts.filter((t) => (typeof t === 'string' ? t : t?.text))
   queued = lines.length
   sequence = true
   notify()

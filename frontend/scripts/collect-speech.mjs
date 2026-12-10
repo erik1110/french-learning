@@ -1,7 +1,7 @@
 // Collect every French phrase the site can speak, so gen_audio.py can record
 // each one once with a natural neural voice.
 //
-//   node scripts/collect-speech.mjs   → scripts/speech-texts.json  { key: text }
+//   node scripts/collect-speech.mjs   → scripts/speech-texts.json  { key: text | {text, voice:'m'} }
 //
 // Loads the app's own modules through Vite (JSON + JSX imports just work), and
 // runs each phrase through the exact same transforms the UI uses before it
@@ -57,7 +57,7 @@ try {
       addLine(o)
     }
   }
-  for (const name of ['a1', 'a2', 'b1', 'course', 'dialogues', 'game', 'grammar', 'lessons', 'speaking', 'units', 'verbs', 'realWorld']) {
+  for (const name of ['a1', 'a2', 'b1', 'course', 'dialogues', 'game', 'grammar', 'lessons', 'speaking', 'units', 'verbs', 'realWorld', 'lessonUnits']) {
     walk(await json(name), null)
   }
 
@@ -77,6 +77,14 @@ try {
     const cleaned = speech.cleanForSpeech(t)
     if (!text.hasFrench(cleaned)) continue
     out[audioKey(cleaned)] = cleaned
+  }
+  // Male dialogue lines get their own clip in the male voice.
+  for (const u of Object.values(await json('lessonUnits'))) {
+    for (const line of u.dialogue) {
+      if (line.s !== 'm') continue
+      const cleaned = speech.cleanForSpeech(line.fr)
+      if (text.hasFrench(cleaned)) out[audioKey(cleaned, 'm')] = { text: cleaned, voice: 'm' }
+    }
   }
   const file = path.join(here, 'speech-texts.json')
   writeFileSync(file, JSON.stringify(out, null, 0))

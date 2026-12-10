@@ -28,9 +28,15 @@ function cyrb53(str, seed = 0) {
   return 4294967296 * (2097151 & h2) + (h1 >>> 0)
 }
 
-/** File key for an already-cleaned phrase, e.g. "1k3x9z0a2b". */
-export function audioKey(cleanedText) {
-  return cyrb53(normalizeForAudio(cleanedText)).toString(36)
+/**
+ * File key for an already-cleaned phrase, e.g. "1k3x9z0a2b".
+ * voice: 'f' (default, the female voice used site-wide) or 'm' (the male
+ * voice used for dialogue lines). Female keys are unchanged so existing
+ * clips stay valid; male keys hash a prefixed string.
+ */
+export function audioKey(cleanedText, voice = 'f') {
+  const norm = normalizeForAudio(cleanedText)
+  return cyrb53(voice === 'm' ? `m|${norm}` : norm).toString(36)
 }
 
 /** Path of the clip, relative to the site root (two-char shard folders). */
