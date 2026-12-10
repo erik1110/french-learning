@@ -197,6 +197,8 @@
 @media (max-width: 1100px) {
   .split,
   .view-lessons .split { grid-template-columns: minmax(0, 1fr); }
+  /* one column: a sticky list would float over the content below it */
+  .split-list-wrap { position: static; }
 }
 
 .picker-toggle {
@@ -809,3 +811,41 @@
   display: block; width: 100%; height: 12px; border-radius: var(--r-full);
   background: linear-gradient(90deg, var(--success) var(--p), var(--surface-3) 0);
 }
+
+/* ---------- Lessons: review count ---------- */
+.review-count {
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: var(--r-full);
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.review-tally {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.review-tally-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+.review-tally-info b { color: var(--success); }
+.review-undo {
+  border: none;
+  background: none;
+  padding: 2px 4px;
+  border-radius: var(--r-sm);
+  font: inherit;
+  font-size: var(--fs-xs);
+  color: var(--muted);
+  cursor: pointer;
+}
+.review-undo:hover { color: var(--danger); background: var(--danger-soft); }
+.unit-kicker-count { color: var(--success); }

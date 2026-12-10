@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LESSONS, LESSON_TOPICS, getReviewedLessons, toggleLessonReviewed, topicOfLesson } from '../lib/store'
+import { LESSONS, LESSON_TOPICS, addLessonReview, getLessonReviews, topicOfLesson, undoLessonReview } from '../lib/store'
 import { navigate } from '../app/router'
 import {
   EmptyState,
@@ -95,7 +95,7 @@ function LessonCalendar({ byDate, selected, onPick }) {
 
 function TopicList({ current, reviewed, onPick }) {
   const total = LESSON_TOPICS.reduce((n, t) => n + t.lessons.length, 0)
-  const done = LESSON_TOPICS.reduce((n, t) => n + t.lessons.filter((l) => reviewed.has(l.id)).length, 0)
+  const done = LESSON_TOPICS.reduce((n, t) => n + t.lessons.filter((l) => reviewed[l.id]).length, 0)
   const navRef = useRef(null)
   // Keep the current lesson visible inside the list (without scrolling the page).
   useEffect(() => {
@@ -113,7 +113,7 @@ function TopicList({ current, reviewed, onPick }) {
         建議由上往下讀，每個主題內也照順序。已複習 {done} / {total} 個單元
       </p>
       {LESSON_TOPICS.map((t, ti) => {
-        const n = t.lessons.filter((l) => reviewed.has(l.id)).length
+        const n = t.lessons.filter((l) => reviewed[l.id]).length
         return (
           <div key={t.id} className="topic-group">
             <div className="topic-head">
@@ -132,11 +132,18 @@ function TopicList({ current, reviewed, onPick }) {
                 className={l.id === current ? 'split-item topic-item active' : 'split-item topic-item'}
                 onClick={() => onPick(l.id)}
               >
-                <span className={reviewed.has(l.id) ? 'topic-mark done' : 'topic-mark'} aria-hidden="true">
-                  {reviewed.has(l.id) ? '✓' : i + 1}
+                <span className={reviewed[l.id] ? 'topic-mark done' : 'topic-mark'} aria-hidden="true">
+                  {reviewed[l.id] ? '✓' : i + 1}
                 </span>
                 <span className="topic-item-text">
-                  <span className="split-item-title">{l.title}</span>
+                  <span className="split-item-title">
+                    {l.title}
+                    {reviewed[l.id]?.count > 0 && (
+                      <span className="review-count" title={`已複習 ${reviewed[l.id].count} 次`}>
+                        ×{reviewed[l.id].count}
+                      </span>
+                    )}
+                  </span>
                   <span className="split-item-sub">{l.focus}</span>
                 </span>
               </button>
@@ -148,9 +155,10 @@ function TopicList({ current, reviewed, onPick }) {
   )
 }
 
-function TopicNav({ lesson, reviewed, onToggle, onPick }) {
+function TopicNav({ lesson, reviewed, onReview, onUndo, onPick }) {
   const where = topicOfLesson(lesson.id)
-  const isDone = reviewed.has(lesson.id)
+  const entry = reviewed[lesson.id]
+  const count = entry?.count ?? 0
   const prev = where?.topic.lessons[where.index - 1]
   const next = where?.topic.lessons[where.index + 1]
   // After the last lesson of a topic, point to the first lesson of the next topic.
@@ -168,14 +176,24 @@ function TopicNav({ lesson, reviewed, onToggle, onPick }) {
         <button type="button" className="btn btn-sm" disabled={!prev} onClick={() => prev && onPick(prev.id)}>
           ‹ 上一單元
         </button>
-        <button
-          type="button"
-          className={isDone ? 'btn btn-sm topic-done on' : 'btn btn-sm topic-done'}
-          aria-pressed={isDone}
-          onClick={() => onToggle(lesson.id)}
-        >
-          {isDone ? '✓ 已複習' : '標記為已複習'}
-        </button>
+        <span className="review-tally">
+          <button
+            type="button"
+            className={count ? 'btn btn-sm topic-done on' : 'btn btn-sm topic-done'}
+            title="每複習完一次就按一下"
+            onClick={() => onReview(lesson.id)}
+          >
+            {count ? `✓ 再完成一次（第 ${count + 1} 次）` : '✓ 完成一次複習'}
+          </button>
+          {count > 0 && (
+            <span className="review-tally-info">
+              已複習 <b>{count}</b> 次{entry.last ? ` · 上次 ${entry.last.slice(5).replace('-', '/')}` : ''}
+              <button type="button" className="review-undo" title="按錯了？減掉一次" onClick={() => onUndo(lesson.id)}>
+                ↶ 撤銷
+              </button>
+            </span>
+          )}
+        </span>
         {next ? (
           <button type="button" className="btn btn-sm" onClick={() => onPick(next.id)}>
             下一單元 ›
@@ -370,7 +388,7 @@ function LessonDrill({ lesson }) {
 
 export default function LessonsView({ route }) {
   const [view, setView] = useState('topics')
-  const [reviewed, setReviewed] = useState(() => getReviewedLessons())
+  const [reviewed, setReviewed] = useState(() => getLessonReviews())
   // Which part of the lesson is showing; kept when moving between lessons so
   // you can quiz yourself lesson after lesson.
   const [tab, setTab] = useState('dialogue')
@@ -381,7 +399,8 @@ export default function LessonsView({ route }) {
       document.querySelector('.lesson-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
     )
   }
-  const toggleReviewed = (id) => setReviewed(new Set(toggleLessonReviewed(id)))
+  const review = (id) => setReviewed(addLessonReview(id))
+  const undoReview = (id) => setReviewed(undoLessonReview(id))
   const pick = (id) => {
     navigate(`/lessons/${encodeURIComponent(id)}`)
     setTab('dialogue') // every unit starts from its dialogue
@@ -521,7 +540,10 @@ export default function LessonsView({ route }) {
           <section className="panel">
             <div className="panel-head">
               <div>
-                <p className="unit-kicker">{unitLabel(lesson.id, LESSON_TOPICS)}</p>
+                <p className="unit-kicker">
+                  {unitLabel(lesson.id, LESSON_TOPICS)}
+                  {reviewed[lesson.id]?.count > 0 && <span className="unit-kicker-count"> · 已複習 {reviewed[lesson.id].count} 次</span>}
+                </p>
                 <h2 className="panel-title">{lesson.title}</h2>
                 <p className="panel-sub">
                   {lesson.date} · {lesson.summary}
@@ -583,7 +605,7 @@ export default function LessonsView({ route }) {
               </div>
             )}
 
-            <TopicNav lesson={lesson} reviewed={reviewed} onToggle={toggleReviewed} onPick={pick} />
+            <TopicNav lesson={lesson} reviewed={reviewed} onReview={review} onUndo={undoReview} onPick={pick} />
           </section>
         </div>
       </div>

@@ -18,6 +18,7 @@ export const NAV = [
       { tab: 'cards', path: '/cards', icon: '📇', label: '單字卡' },
       { tab: 'quiz', path: '/quiz', icon: '✏️', label: '牛刀小試' },
       { tab: 'bank', path: '/bank', icon: '⭐', label: '我的單字庫' },
+      { tab: 'sentences', path: '/sentences', icon: '💭', label: '我的句子' },
     ],
   },
   {

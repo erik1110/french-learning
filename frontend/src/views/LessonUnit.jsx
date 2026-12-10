@@ -4,7 +4,7 @@
 import unitsData from '../data/lessonUnits.json'
 import { LESSONS, topicOfLesson } from '../lib/store'
 import { speakFrench, speakFrenchSequence, stopSpeaking } from '../lib/speech'
-import { RealVoiceButton, StudyItems, WordText, useSpeaking } from '../components'
+import { RealVoiceButton, SaveSentenceButton, StudyItems, WordText, useSpeaking } from '../components'
 
 const CAST = { f: 'Léa', m: 'Hugo' }
 
@@ -54,6 +54,7 @@ export function UnitDialogue({ unit }) {
                   🔊
                 </button>
                 <RealVoiceButton text={l.fr} className="speak-mini rv-mini" label="🎬" title="聽真人怎麼講" />
+                <SaveSentenceButton fr={l.fr} zh={l.zh} voice={l.s} label="對話" />
               </div>
             </div>
           </li>

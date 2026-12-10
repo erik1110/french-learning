@@ -8,6 +8,7 @@ import { frenchFromLine, hasFrench } from '../lib/text'
 import { CopyButton } from './CopyButton'
 import { genderInfo } from './Flashcard'
 import { WordText } from './WordText'
+import { SaveSentenceButton } from './SaveSentence'
 
 // A term is a row with two controls (speak + copy), so the clickable area is a
 // nested <button> rather than the row itself — no button-inside-button.
@@ -120,6 +121,7 @@ export function StudyLine({ fr, zh, n }) {
             </button>
           )}
           {speakable && <CopyButton text={speech} label={`複製「${speech}」`} className="sline-copy" />}
+          {speakable && <SaveSentenceButton fr={speech} zh={zh} />}
         </div>
       </div>
 

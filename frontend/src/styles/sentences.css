@@ -1,0 +1,99 @@
+/* ☆ save-sentence toggle + 我的句子 page. */
+
+.save-sent {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0 4px;
+  border-radius: var(--r-sm);
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--muted);
+  opacity: 0.6;
+  transition: transform 0.12s ease, opacity 0.15s ease, color 0.15s ease;
+}
+.save-sent:hover { opacity: 1; transform: scale(1.18); color: var(--warn); }
+.save-sent.on { opacity: 1; color: var(--warn); }
+.save-sent:focus-visible { outline: none; box-shadow: var(--ring); }
+/* a saved line keeps its ★ visible even when the row's tools are hidden */
+.sline:has(.save-sent.on) .sline-tools { opacity: 1; }
+@media (hover: none) {
+  .save-sent { opacity: 0.85; }
+}
+
+.sent-body { margin-top: var(--sp-4); }
+
+/* practice card */
+.sent-prompt {
+  margin: var(--sp-4) 0 var(--sp-2);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
+  text-align: center;
+}
+.sent-fr {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+.sent-hint {
+  margin: var(--sp-2) 0 var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  text-align: center;
+}
+.sent-listen {
+  display: flex;
+  justify-content: center;
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+.sent-play-big { font-size: var(--fs-lg); padding: 12px 22px; }
+
+/* list */
+.sent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.sent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+}
+.sent-row + .sent-row { border-top: 1px solid var(--border); }
+.sent-text { flex: 1; min-width: 0; }
+.sent-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin: 4px 0 0;
+  font-size: var(--fs-xs);
+}
+.sent-from {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--brand);
+  cursor: pointer;
+}
+.sent-from:hover { text-decoration: underline; }
+.sent-remove {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: var(--r-sm);
+}
+.sent-remove:hover { background: var(--danger-soft); color: var(--danger); }

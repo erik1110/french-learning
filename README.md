@@ -24,6 +24,7 @@ for free on GitHub Pages (no backend or database required).
 | 📇 Flashcards | A1 (515 words), A2 (503), B1 (200); filter by level, topic tag, or study state (not started / learning / starred), search inside the level, flip for the translation + example, nouns tagged masculine/feminine, and add your own cards. Rendered in batches so big levels stay fast |
 | ✏️ Quiz | Three modes — 法→中, 中→法 and 🎧 listening (pick the word you hear). Scope it to a level, your word bank, or just what's due. Answers feed back into the review schedule. Keyboard: 1–4 to answer, Enter for the next question |
 | ⭐ Word bank | Everything you starred plus your custom cards, grouped by mastery (due / not yet reviewed / learning / mastered) |
+| 💭 My sentences | Sentences saved with ☆ from lesson dialogues, grammar examples, drills and 情境對話. Practise them on the same spaced-repetition schedule: 看中文說法文 or 🎧 聽法文想意思, or drill all of them in a shuffled round |
 | 🔢 Themed units | Numbers 0–100, the clock, days, months, dates, money and basic sentence patterns — each line speaks individually or all at once |
 | 📘 Grammar | 10 topics each for A1/A2, searchable, with explanations and **spoken French examples** |
 | 🔧 Verb conjugation | Conjugation rules (the 3 groups, présent / passé composé / futur) plus a searchable lookup for 20 common verbs, every form speakable |
@@ -116,6 +117,8 @@ Run `npm run build` again after editing.
 | Key | What it stores |
 | --- | --- |
 | `fl_unfamiliar` | ids of starred (word bank) cards |
+| `fl_sentences` | saved sentences (我的句子); their schedule lives in `fl_srs` under `sent:<id>` |
+| `fl_lesson_reviews` | how many times each 課程複習 unit was reviewed, and when last (`{ id: { count, last } }`; older `fl_lessons_reviewed` is read once as one review each) |
 | `fl_custom_cards` | your own flashcards |
 | `fl_course_done` | completed learning-path lessons |
 | `fl_srs` | per-card review box + next due date |

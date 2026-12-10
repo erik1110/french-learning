@@ -4,6 +4,7 @@ import { frenchFromLine, hasFrench } from '../lib/text'
 import { CopyButton } from './CopyButton'
 import { PlayAllButton, SpeakButton } from './speech'
 import { StudyItems } from './study'
+import { SaveSentenceButton } from './SaveSentence'
 
 /** Grammar body, one 🔊 per line that actually contains French. */
 export function GrammarContent({ text }) {
@@ -59,6 +60,7 @@ export function DialogueLines({ lines }) {
               <span>{line.french}</span>
               <SpeakButton text={line.french} />
               <CopyButton text={line.french} label={`複製「${line.french}」`} />
+              <SaveSentenceButton fr={line.french} zh={line.translation} />
             </div>
             <div className="dlg-zh">{line.translation}</div>
           </div>

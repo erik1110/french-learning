@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { speakFrench, stopSpeaking } from '../lib/speech'
 import REAL_WORLD from '../data/realWorld.json'
+import { SaveSentenceButton } from './SaveSentence'
 
 const SCRIPT_SRC = 'https://youglish.com/public/emb/widget.js'
 
@@ -183,6 +184,7 @@ export function RealWorldBlock({ lessonId }) {
             </button>
             <span className="rw-zh">{p.zh}</span>
             <RealVoiceButton text={p.fr} label="🎬 真人" className="btn btn-sm rw-real" />
+            <SaveSentenceButton fr={p.fr} zh={p.zh} label="本課在真實世界" />
           </li>
         ))}
       </ul>

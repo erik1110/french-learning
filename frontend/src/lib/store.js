@@ -356,17 +356,41 @@ export function toggleLessonDone(id) {
   write(K_COURSE_DONE, [...set])
 }
 
-// --- in-class lesson review progress (reviewed lesson ids) ---
-export function getReviewedLessons() {
-  return new Set(read(K_LESSONS_REVIEWED, []))
+// --- in-class lesson review progress ---
+// fl_lesson_reviews { [lessonId]: { count, last: 'YYYY-MM-DD' } } — how many
+// times each unit was reviewed. Replaces the older fl_lessons_reviewed (a set
+// of ids): each id there counts as one review.
+const K_LESSON_REVIEWS = 'fl_lesson_reviews'
+
+function today() {
+  const d = new Date()
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
 
-export function toggleLessonReviewed(id) {
-  const set = getReviewedLessons()
-  if (set.has(id)) set.delete(id)
-  else set.add(id)
-  write(K_LESSONS_REVIEWED, [...set])
-  return set
+export function getLessonReviews() {
+  const log = read(K_LESSON_REVIEWS, null)
+  if (log) return log
+  const migrated = {}
+  for (const id of read(K_LESSONS_REVIEWED, [])) migrated[id] = { count: 1, last: null }
+  return migrated
+}
+
+/** Record one more completed review of a unit. Returns the updated log. */
+export function addLessonReview(id) {
+  const log = { ...getLessonReviews() }
+  log[id] = { count: (log[id]?.count ?? 0) + 1, last: today() }
+  write(K_LESSON_REVIEWS, log)
+  return log
+}
+
+/** Take back the last review (for an accidental click). Returns the updated log. */
+export function undoLessonReview(id) {
+  const log = { ...getLessonReviews() }
+  const n = (log[id]?.count ?? 0) - 1
+  if (n > 0) log[id] = { ...log[id], count: n }
+  else delete log[id]
+  write(K_LESSON_REVIEWS, log)
+  return log
 }
 
 export function toggleUnfamiliar(id) {
