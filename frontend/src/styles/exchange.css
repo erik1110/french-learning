@@ -12,6 +12,8 @@
 }
 .xprogress .progress-track { flex: 1; }
 
+.xlevel { margin-bottom: var(--sp-3); }
+
 .xgroup { margin-bottom: var(--sp-5); }
 .xgroup-title {
   margin: 0 0 var(--sp-2);

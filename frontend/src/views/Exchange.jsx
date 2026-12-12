@@ -1,16 +1,23 @@
-// 語言交換: sentences to bring to a language-exchange meetup. No audio on
+// 語言交換: sentences to bring to a language-exchange meetup. The easy-*
+// groups are copied from 課程複習 (review: true); the rest are composed. No audio on
 // purpose — the French partner reads them aloud. Each sentence can be ticked
 // off once practised and carry a note (corrections, how they said it).
 
 import { useEffect, useState } from 'react'
 import { navigate } from '../app/router'
-import { PageHeader, ProgressBar, SaveSentenceButton } from '../components'
+import { PageHeader, ProgressBar, SaveSentenceButton, Segmented } from '../components'
 import GROUPS from '../data/exchange.json'
 import LESSONS from '../data/lessons.json'
 
 const K_STATE = 'fl_exchange'
 const LESSON_TITLE = new Map(LESSONS.map((l) => [l.id, l.title.split(/\s*—\s*/)[0]]))
 const ALL = GROUPS.flatMap((g) => g.items)
+const isEasy = (g) => g.id.startsWith('easy-')
+const LEVELS = [
+  { key: 'all', label: '全部' },
+  { key: 'easy', label: '🌱 簡單（課程原句）' },
+  { key: 'more', label: '🚀 進階' },
+]
 
 function loadState() {
   try {
@@ -48,7 +55,7 @@ function ExchangeLine({ item, n, done, note, hideFr, onToggle, onNote }) {
           <p className="xline-zh">{item.zh}</p>
           {item.lesson && LESSON_TITLE.has(item.lesson) && (
             <button type="button" className="xline-lesson" onClick={() => navigate(`/lessons/${item.lesson}`)}>
-              📅 {LESSON_TITLE.get(item.lesson)}
+              {item.review ? '📅 課程原句' : '📅 相關課程'} · {LESSON_TITLE.get(item.lesson)}
             </button>
           )}
           {note && !editing && <p className="xline-note">📝 {note}</p>}
@@ -86,12 +93,14 @@ function ExchangeLine({ item, n, done, note, hideFr, onToggle, onNote }) {
 export default function ExchangeView() {
   const [state, setState] = useState(loadState)
   const [group, setGroup] = useState('all')
+  const [level, setLevel] = useState('all')
   const [hideFr, setHideFr] = useState(false)
 
   useEffect(() => localStorage.setItem(K_STATE, JSON.stringify(state)), [state])
 
   const doneCount = ALL.filter((i) => state.done[i.fr]).length
-  const shown = group === 'all' ? GROUPS : GROUPS.filter((g) => g.id === group)
+  const inLevel = GROUPS.filter((g) => level === 'all' || (level === 'easy') === isEasy(g))
+  const shown = group === 'all' ? inLevel : inLevel.filter((g) => g.id === group)
   let n = 0
   const offsets = new Map(GROUPS.map((g) => [g.id, (n += g.items.length) - g.items.length]))
 
@@ -110,7 +119,7 @@ export default function ExchangeView() {
       <PageHeader
         icon="🤝"
         title="語言交換"
-        description={`整理最近課程學到的 ${ALL.length} 句常用句子。這頁不放發音——請法國朋友念給你聽，跟著念、打勾，順便把他的糾正記在 📝。`}
+        description={`${ALL.length} 句常用句子：🌱 簡單句直接取自課程複習的原句，🚀 進階句是用最近課程的文法組成的。這頁不放發音——請法國朋友念給你聽，跟著念、打勾，順便把他的糾正記在 📝。`}
         actions={
           <>
             <button type="button" className={hideFr ? 'btn btn-sm btn-primary' : 'btn btn-sm btn-ghost'} onClick={() => setHideFr((h) => !h)}>
@@ -130,11 +139,23 @@ export default function ExchangeView() {
         </div>
       </PageHeader>
 
+      <div className="xlevel">
+        <Segmented
+          ariaLabel="難度"
+          options={LEVELS}
+          value={level}
+          onChange={(k) => {
+            setLevel(k)
+            setGroup('all')
+          }}
+        />
+      </div>
+
       <div className="chip-row">
         <button type="button" className={group === 'all' ? 'chip active' : 'chip'} onClick={() => setGroup('all')}>
-          全部 <span className="chip-count">{ALL.length}</span>
+          全部 <span className="chip-count">{inLevel.reduce((n, g) => n + g.items.length, 0)}</span>
         </button>
-        {GROUPS.map((g) => (
+        {inLevel.map((g) => (
           <button
             key={g.id}
             type="button"
