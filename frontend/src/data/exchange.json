@@ -6,60 +6,70 @@
     "items": [
       {
         "fr": "Comment ça va ?",
+        "en": "How are you?",
         "zh": "你好嗎？",
         "lesson": "aller-lieu",
         "review": true
       },
       {
         "fr": "Je vais bien.",
+        "en": "I'm fine.",
         "zh": "我很好。",
         "lesson": "aller-lieu",
         "review": true
       },
       {
         "fr": "Comment tu t'appelles ?",
+        "en": "What's your name?",
         "zh": "你叫什麼名字？",
         "lesson": "verbes-pronominaux",
         "review": true
       },
       {
         "fr": "Tu as quel âge ?",
+        "en": "How old are you?",
         "zh": "你幾歲？",
         "lesson": "self-intro-questions",
         "review": true
       },
       {
         "fr": "Et toi ?",
+        "en": "And you?",
         "zh": "那你呢？",
         "lesson": "aimer-gouts",
         "review": true
       },
       {
         "fr": "Est-ce que tu habites à Paris ?",
+        "en": "Do you live in Paris?",
         "zh": "你住在巴黎嗎？",
         "lesson": "self-intro-questions",
         "review": true
       },
       {
         "fr": "Où est-ce que tu travailles ?",
+        "en": "Where do you work?",
         "zh": "你在哪裡工作？",
         "lesson": "self-intro-questions",
         "review": true
       },
       {
         "fr": "Tu es étudiant ?",
+        "en": "Are you a student?",
         "zh": "你是學生嗎？",
         "lesson": "etre",
         "review": true
       },
       {
         "fr": "Je suis de bonne humeur.",
+        "en": "I'm in a good mood.",
         "zh": "我心情很好。",
         "lesson": "avoir-possession",
         "review": true
       },
       {
         "fr": "Ça fait longtemps !",
+        "en": "It's been a long time!",
         "zh": "好久不見！",
         "lesson": "ca-fait-que",
         "review": true
@@ -72,72 +82,84 @@
     "items": [
       {
         "fr": "Qu'est-ce que tu aimes ?",
+        "en": "What do you like?",
         "zh": "你喜歡什麼？",
         "lesson": "aimer-jaime-jenaimepas",
         "review": true
       },
       {
         "fr": "Tu aimes le café ?",
+        "en": "Do you like coffee?",
         "zh": "你喜歡咖啡嗎？",
         "lesson": "aimer-themes-ca-preferer",
         "review": true
       },
       {
         "fr": "Oui, j'adore ça.",
+        "en": "Yes, I love it.",
         "zh": "喜歡，我超愛。",
         "lesson": "aimer-themes-ca-preferer",
         "review": true
       },
       {
         "fr": "Non, je déteste ça.",
+        "en": "No, I hate it.",
         "zh": "不，我討厭。",
         "lesson": "aimer-themes-ca-preferer",
         "review": true
       },
       {
         "fr": "Tu aimes lire ?",
+        "en": "Do you like reading?",
         "zh": "你喜歡閱讀嗎？",
         "lesson": "aimer-themes-ca-preferer",
         "review": true
       },
       {
         "fr": "J'aime les voyages.",
+        "en": "I like travelling.",
         "zh": "我喜歡旅行。",
         "lesson": "aimer-gouts",
         "review": true
       },
       {
         "fr": "J'aime la musique.",
+        "en": "I like music.",
         "zh": "我喜歡音樂。",
         "lesson": "aimer-gouts",
         "review": true
       },
       {
         "fr": "Je n'aime pas le sport.",
+        "en": "I don't like sport.",
         "zh": "我不喜歡運動。",
         "lesson": "aimer-gouts",
         "review": true
       },
       {
         "fr": "Ça te plaît ?",
+        "en": "Do you like it?",
         "zh": "你喜歡嗎？",
         "lesson": "falloir-plaire-pleuvoir",
         "review": true
       },
       {
         "fr": "Le film m'a plu.",
+        "en": "I liked the film.",
         "zh": "我喜歡那部電影。",
         "lesson": "falloir-plaire-pleuvoir",
         "review": true
       },
       {
         "fr": "Je fais la cuisine.",
+        "en": "I do the cooking.",
         "zh": "我做飯。",
         "lesson": "faire-jouer",
         "review": true
       },
       {
         "fr": "Qu'est-ce que tu fais le week-end ?",
+        "en": "What do you do at the weekend?",
         "zh": "你週末都做什麼？",
         "lesson": "faire-jouer",
         "review": true
@@ -150,66 +172,77 @@
     "items": [
       {
         "fr": "Quel jour on est aujourd'hui ?",
+        "en": "What day is it today?",
         "zh": "今天星期幾？",
         "lesson": "la-date",
         "review": true
       },
       {
         "fr": "On est le combien ?",
+        "en": "What's the date today?",
         "zh": "今天幾號？",
         "lesson": "la-date",
         "review": true
       },
       {
         "fr": "Il est quelle heure ?",
+        "en": "What time is it?",
         "zh": "現在幾點？",
         "lesson": "le-temps-heure",
         "review": true
       },
       {
         "fr": "Il est huit heures et demie.",
+        "en": "It's half past eight.",
         "zh": "現在八點半。",
         "lesson": "le-temps-heure",
         "review": true
       },
       {
         "fr": "C'est quand, ton anniversaire ?",
+        "en": "When is your birthday?",
         "zh": "你生日什麼時候？",
         "lesson": "le-temps-date",
         "review": true
       },
       {
         "fr": "Quelle est ta saison préférée ?",
+        "en": "What's your favourite season?",
         "zh": "你最喜歡哪個季節？",
         "lesson": "le-temps-complet",
         "review": true
       },
       {
         "fr": "Quel temps fait-il ?",
+        "en": "What's the weather like?",
         "zh": "天氣如何？",
         "lesson": "la-meteo-saisons",
         "review": true
       },
       {
         "fr": "Il fait beau.",
+        "en": "The weather is nice.",
         "zh": "天氣很好。",
         "lesson": "la-meteo-saisons",
         "review": true
       },
       {
         "fr": "Il fait froid.",
+        "en": "It's cold.",
         "zh": "很冷。",
         "lesson": "la-meteo-saisons",
         "review": true
       },
       {
         "fr": "Il va pleuvoir.",
+        "en": "It's going to rain.",
         "zh": "要下雨了。",
         "lesson": "aller-pays-transport",
         "review": true
       },
       {
         "fr": "Ça prend combien de temps ?",
+        "en": "How long does it take?",
         "zh": "這要花多久時間？",
         "lesson": "le-temps-journee",
         "review": true
@@ -222,54 +255,63 @@
     "items": [
       {
         "fr": "Qu'est-ce que tu as fait hier ?",
+        "en": "What did you do yesterday?",
         "zh": "你昨天做了什麼？",
         "lesson": "passe-compose-avoir",
         "review": true
       },
       {
         "fr": "Tu as vu le film ?",
+        "en": "Did you see the film?",
         "zh": "你看了那部電影嗎？",
         "lesson": "participes-passes-groupes",
         "review": true
       },
       {
         "fr": "J'ai mangé une pizza.",
+        "en": "I ate a pizza.",
         "zh": "我吃了一個披薩。",
         "lesson": "passe-compose-avoir",
         "review": true
       },
       {
         "fr": "Je suis allé au cinéma.",
+        "en": "I went to the cinema.",
         "zh": "我去看電影了。",
         "lesson": "temps-indicatif-resume",
         "review": true
       },
       {
         "fr": "Je suis arrivé hier.",
+        "en": "I arrived yesterday.",
         "zh": "我昨天到的。",
         "lesson": "temps-indicatif-resume",
         "review": true
       },
       {
         "fr": "Ça s'est bien passé.",
+        "en": "It went well.",
         "zh": "進行得很順利。",
         "lesson": "verbes-pronominaux",
         "review": true
       },
       {
         "fr": "Tu vas où en vacances ?",
+        "en": "Where are you going on holiday?",
         "zh": "你放假要去哪裡？",
         "lesson": "aller-pays-transport",
         "review": true
       },
       {
         "fr": "Je vais rentrer chez moi.",
+        "en": "I'm going to go home.",
         "zh": "我要回家了。",
         "lesson": "aller-pays-transport",
         "review": true
       },
       {
         "fr": "Tu vas partir quand ?",
+        "en": "When are you leaving?",
         "zh": "你什麼時候要出發？",
         "lesson": "aller-pays-transport",
         "review": true
@@ -282,60 +324,70 @@
     "items": [
       {
         "fr": "Je ne comprends pas.",
+        "en": "I don't understand.",
         "zh": "我不懂。",
         "lesson": "falloir-plaire-pleuvoir",
         "review": true
       },
       {
         "fr": "Tu as compris ?",
+        "en": "Did you understand?",
         "zh": "你聽懂了嗎？",
         "lesson": "falloir-plaire-pleuvoir",
         "review": true
       },
       {
         "fr": "Qu'est-ce qu'il y a ?",
+        "en": "What's wrong?",
         "zh": "怎麼了？",
         "lesson": "pronoms-demonstratifs",
         "review": true
       },
       {
         "fr": "Il n'y a pas de problème.",
+        "en": "No problem.",
         "zh": "沒問題。",
         "lesson": "pronoms-demonstratifs",
         "review": true
       },
       {
         "fr": "C'est loin ?",
+        "en": "Is it far?",
         "zh": "很遠嗎？",
         "lesson": "les-directions",
         "review": true
       },
       {
         "fr": "Non, c'est tout près.",
+        "en": "No, it's very close.",
         "zh": "不，很近。",
         "lesson": "les-directions",
         "review": true
       },
       {
         "fr": "C'est la première fois.",
+        "en": "It's the first time.",
         "zh": "這是第一次。",
         "lesson": "nombres-ordinaux",
         "review": true
       },
       {
         "fr": "Bon courage !",
+        "en": "Good luck! / Hang in there!",
         "zh": "加油！",
         "lesson": "les-directions",
         "review": true
       },
       {
         "fr": "On se voit demain ?",
+        "en": "Shall we see each other tomorrow?",
         "zh": "我們明天見？",
         "lesson": "verbes-pronominaux",
         "review": true
       },
       {
         "fr": "À bientôt, on se rappelle !",
+        "en": "See you soon, let's keep in touch!",
         "zh": "回頭見，再聯絡！",
         "lesson": "verbes-pronominaux",
         "review": true
@@ -349,26 +401,31 @@
     "items": [
       {
         "fr": "Salut ! Enchanté, je m'appelle Erik.",
+        "en": "Hi! Nice to meet you, my name is Erik.",
         "zh": "嗨！很高興認識你，我叫 Erik。",
         "lesson": "self-intro-questions"
       },
       {
         "fr": "Je suis taïwanais, je viens de Taipei.",
+        "en": "I'm Taiwanese, I'm from Taipei.",
         "zh": "我是台灣人，我來自台北。",
         "lesson": "pays-nationalite"
       },
       {
         "fr": "J'apprends le français depuis six mois.",
+        "en": "I've been learning French for six months.",
         "zh": "我學法文六個月了。",
         "lesson": "duree-prepositions"
       },
       {
         "fr": "Ça fait longtemps que tu habites ici ?",
+        "en": "Have you lived here for a long time?",
         "zh": "你住在這裡很久了嗎？",
         "lesson": "ca-fait-que"
       },
       {
         "fr": "Qu'est-ce que tu fais dans la vie ?",
+        "en": "What do you do for a living?",
         "zh": "你是做什麼工作的？",
         "lesson": "professions"
       }
@@ -381,34 +438,42 @@
     "items": [
       {
         "fr": "Tu peux répéter, s'il te plaît ?",
+        "en": "Can you repeat that, please?",
         "zh": "你可以再說一次嗎？"
       },
       {
         "fr": "Tu peux parler un peu plus lentement ?",
+        "en": "Can you speak a little more slowly?",
         "zh": "你可以說慢一點嗎？"
       },
       {
         "fr": "Comment on dit « 謝謝 » en français ?",
+        "en": "How do you say \"thank you\" (謝謝) in French?",
         "zh": "「謝謝」法文怎麼說？"
       },
       {
         "fr": "Comment ça se prononce ?",
+        "en": "How do you pronounce it?",
         "zh": "這個怎麼念？"
       },
       {
         "fr": "Qu'est-ce que ça veut dire ?",
+        "en": "What does that mean?",
         "zh": "這是什麼意思？"
       },
       {
         "fr": "Est-ce que c'est correct, ma phrase ?",
+        "en": "Is my sentence correct?",
         "zh": "我這句話對嗎？"
       },
       {
         "fr": "N'hésite pas à me corriger !",
+        "en": "Feel free to correct me!",
         "zh": "儘管糾正我，不用客氣！"
       },
       {
         "fr": "Je n'ai pas compris, désolé.",
+        "en": "Sorry, I didn't understand.",
         "zh": "抱歉，我沒聽懂。",
         "lesson": "passe-compose-avoir"
       }
@@ -421,26 +486,31 @@
     "items": [
       {
         "fr": "Qu'est-ce que tu as fait ce week-end ?",
+        "en": "What did you do this weekend?",
         "zh": "你這個週末做了什麼？",
         "lesson": "passe-compose-avoir"
       },
       {
         "fr": "Samedi, j'ai visité un musée avec des amis.",
+        "en": "On Saturday, I visited a museum with friends.",
         "zh": "星期六我和朋友去參觀了一間博物館。",
         "lesson": "passe-compose-avoir"
       },
       {
         "fr": "Dimanche, je suis allé au marché.",
+        "en": "On Sunday, I went to the market.",
         "zh": "星期天我去了市場。",
         "lesson": "passe-compose-etre"
       },
       {
         "fr": "Je suis arrivé en France il y a deux mois.",
+        "en": "I arrived in France two months ago.",
         "zh": "我兩個月前到法國的。",
         "lesson": "pour-en-duree"
       },
       {
         "fr": "Hier soir, je me suis couché très tard.",
+        "en": "Last night, I went to bed very late.",
         "zh": "我昨晚很晚才睡。",
         "lesson": "verbes-pronominaux"
       }
@@ -452,31 +522,37 @@
     "items": [
       {
         "fr": "Je me lève à sept heures tous les jours.",
+        "en": "I get up at seven o'clock every day.",
         "zh": "我每天七點起床。",
         "lesson": "verbes-pronominaux"
       },
       {
         "fr": "J'aime beaucoup la cuisine française, surtout le fromage.",
+        "en": "I really like French food, especially cheese.",
         "zh": "我很喜歡法國菜，尤其是起司。",
         "lesson": "aimer-gouts"
       },
       {
         "fr": "Je préfère le thé au café.",
+        "en": "I prefer tea to coffee.",
         "zh": "比起咖啡，我比較喜歡茶。",
         "lesson": "aimer-themes-ca-preferer"
       },
       {
         "fr": "Le week-end, je fais du sport et je joue au badminton.",
+        "en": "At the weekend, I do sport and play badminton.",
         "zh": "週末我會運動，打羽毛球。",
         "lesson": "faire-jouer"
       },
       {
         "fr": "Il me faut un café le matin !",
+        "en": "I need a coffee in the morning!",
         "zh": "我早上一定要來杯咖啡！",
         "lesson": "falloir-plaire-pleuvoir"
       },
       {
         "fr": "Paris me plaît beaucoup.",
+        "en": "I really like Paris.",
         "zh": "我很喜歡巴黎。",
         "lesson": "falloir-plaire-pleuvoir"
       }
@@ -488,21 +564,25 @@
     "items": [
       {
         "fr": "Qu'est-ce que tu vas faire pendant les vacances ?",
+        "en": "What are you going to do during the holidays?",
         "zh": "你假期打算做什麼？",
         "lesson": "aller-pays-transport"
       },
       {
         "fr": "Je vais rentrer à Taïwan dans trois semaines.",
+        "en": "I'm going back to Taiwan in three weeks.",
         "zh": "我三週後要回台灣。",
         "lesson": "duree-prepositions"
       },
       {
         "fr": "Je vais à Lyon en train pour le week-end.",
+        "en": "I'm going to Lyon by train for the weekend.",
         "zh": "我週末要搭火車去里昂。",
         "lesson": "aller-pays-transport"
       },
       {
         "fr": "Tu es déjà allé en Asie ?",
+        "en": "Have you ever been to Asia?",
         "zh": "你去過亞洲嗎？",
         "lesson": "passe-compose-etre"
       }
@@ -514,21 +594,25 @@
     "items": [
       {
         "fr": "Excuse-moi, la station de métro, c'est loin d'ici ?",
+        "en": "Excuse me, is the metro station far from here?",
         "zh": "不好意思，地鐵站離這裡遠嗎？",
         "lesson": "les-directions"
       },
       {
         "fr": "Tu vas tout droit jusqu'au feu, puis tu tournes à gauche.",
+        "en": "Go straight on to the traffic lights, then turn left.",
         "zh": "你直走到紅綠燈，然後左轉。",
         "lesson": "demander-son-chemin"
       },
       {
         "fr": "C'est la deuxième rue à droite.",
+        "en": "It's the second street on the right.",
         "zh": "是右邊第二條路。",
         "lesson": "nombres-ordinaux"
       },
       {
         "fr": "J'habite au cinquième étage, sans ascenseur !",
+        "en": "I live on the fifth floor, with no lift!",
         "zh": "我住在六樓（法國的 5ᵉ étage），沒有電梯！",
         "lesson": "nombres-ordinaux"
       }
@@ -541,26 +625,31 @@
     "items": [
       {
         "fr": "Ce livre, c'est le mien ou le tien ?",
+        "en": "This book, is it mine or yours?",
         "zh": "這本書是我的還是你的？",
         "lesson": "les-possessifs"
       },
       {
         "fr": "Ma sœur habite à Taipei avec ses enfants.",
+        "en": "My sister lives in Taipei with her children.",
         "zh": "我姊姊和她的孩子住在台北。",
         "lesson": "les-possessifs"
       },
       {
         "fr": "Je téléphone à mes parents le dimanche. Je leur parle en chinois.",
+        "en": "I call my parents on Sundays. I speak to them in Chinese.",
         "zh": "我星期天會打電話給爸媽，用中文跟他們講話。",
         "lesson": "pronoms-coi"
       },
       {
         "fr": "Moi, je suis d'accord. Et toi ?",
+        "en": "Me, I agree. And you?",
         "zh": "我是同意的。那你呢？",
         "lesson": "pronoms-toniques"
       },
       {
         "fr": "Tu préfères ce café-ci ou celui-là ?",
+        "en": "Do you prefer this café or that one?",
         "zh": "你比較喜歡這家咖啡店還是那家？",
         "lesson": "pronoms-demonstratifs"
       }
@@ -572,25 +661,30 @@
     "items": [
       {
         "fr": "Il fait froid aujourd'hui, il pleut depuis ce matin.",
+        "en": "It's cold today, it has been raining since this morning.",
         "zh": "今天好冷，從早上就一直下雨。",
         "lesson": "la-meteo-saisons"
       },
       {
         "fr": "À Taïwan, il fait chaud et humide en été.",
+        "en": "In Taiwan, it's hot and humid in summer.",
         "zh": "台灣夏天又熱又濕。",
         "lesson": "la-meteo-saisons"
       },
       {
         "fr": "Il est quelle heure ? Je dois partir à six heures et demie.",
+        "en": "What time is it? I have to leave at half past six.",
         "zh": "現在幾點？我六點半得走。",
         "lesson": "le-temps-heure"
       },
       {
         "fr": "Merci beaucoup, c'était super sympa !",
+        "en": "Thank you so much, it was really nice!",
         "zh": "非常謝謝，今天很愉快！"
       },
       {
         "fr": "On se revoit la semaine prochaine ?",
+        "en": "Shall we meet again next week?",
         "zh": "我們下週再見面好嗎？",
         "lesson": "verbes-pronominaux"
       }

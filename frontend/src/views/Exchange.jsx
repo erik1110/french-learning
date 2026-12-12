@@ -10,6 +10,13 @@ import GROUPS from '../data/exchange.json'
 import LESSONS from '../data/lessons.json'
 
 const K_STATE = 'fl_exchange'
+const K_LANG = 'fl_exchange_lang'
+// The partner is French and reads English, so each sentence carries both.
+const LANGS = [
+  { key: 'both', label: 'English + 中文' },
+  { key: 'en', label: 'English' },
+  { key: 'zh', label: '中文' },
+]
 const LESSON_TITLE = new Map(LESSONS.map((l) => [l.id, l.title.split(/\s*—\s*/)[0]]))
 const ALL = GROUPS.flatMap((g) => g.items)
 const isEasy = (g) => g.id.startsWith('easy-')
@@ -27,7 +34,7 @@ function loadState() {
   }
 }
 
-function ExchangeLine({ item, n, done, note, hideFr, onToggle, onNote }) {
+function ExchangeLine({ item, n, done, note, hideFr, lang, onToggle, onNote }) {
   const [editing, setEditing] = useState(false)
   const [peek, setPeek] = useState(false)
   const showFr = !hideFr || peek
@@ -52,7 +59,12 @@ function ExchangeLine({ item, n, done, note, hideFr, onToggle, onNote }) {
               先自己說說看，再點這裡看法文
             </button>
           )}
-          <p className="xline-zh">{item.zh}</p>
+          {lang !== 'zh' && item.en && (
+            <p className="xline-en" lang="en">
+              {item.en}
+            </p>
+          )}
+          {lang !== 'en' && <p className="xline-zh">{item.zh}</p>}
           {item.lesson && LESSON_TITLE.has(item.lesson) && (
             <button type="button" className="xline-lesson" onClick={() => navigate(`/lessons/${item.lesson}`)}>
               {item.review ? '📅 課程原句' : '📅 相關課程'} · {LESSON_TITLE.get(item.lesson)}
@@ -95,6 +107,8 @@ export default function ExchangeView() {
   const [group, setGroup] = useState('all')
   const [level, setLevel] = useState('all')
   const [hideFr, setHideFr] = useState(false)
+  const [lang, setLang] = useState(() => localStorage.getItem(K_LANG) || 'both')
+  useEffect(() => localStorage.setItem(K_LANG, lang), [lang])
 
   useEffect(() => localStorage.setItem(K_STATE, JSON.stringify(state)), [state])
 
@@ -123,7 +137,7 @@ export default function ExchangeView() {
         actions={
           <>
             <button type="button" className={hideFr ? 'btn btn-sm btn-primary' : 'btn btn-sm btn-ghost'} onClick={() => setHideFr((h) => !h)}>
-              {hideFr ? '顯示法文' : '只看中文'}
+              {hideFr ? '顯示法文' : '隱藏法文'}
             </button>
             <button type="button" className="btn btn-sm btn-ghost" onClick={reset}>
               清除打勾
@@ -140,6 +154,7 @@ export default function ExchangeView() {
       </PageHeader>
 
       <div className="xlevel">
+        <Segmented ariaLabel="翻譯 / Translation" options={LANGS} value={lang} onChange={setLang} />
         <Segmented
           ariaLabel="難度"
           options={LEVELS}
@@ -180,6 +195,7 @@ export default function ExchangeView() {
                 done={Boolean(state.done[item.fr])}
                 note={state.notes[item.fr] || ''}
                 hideFr={hideFr}
+                lang={lang}
                 onToggle={() => toggle(item.fr)}
                 onNote={(text) => setNote(item.fr, text)}
               />

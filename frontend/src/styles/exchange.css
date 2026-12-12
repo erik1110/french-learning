@@ -12,7 +12,12 @@
 }
 .xprogress .progress-track { flex: 1; }
 
-.xlevel { margin-bottom: var(--sp-3); }
+.xlevel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  margin-bottom: var(--sp-3);
+}
 
 .xgroup { margin-bottom: var(--sp-5); }
 .xgroup-title {
@@ -68,6 +73,12 @@
   font-weight: 600;
   line-height: 1.5;
   color: var(--text);
+}
+.xline-en {
+  margin-top: 2px;
+  font-size: var(--fs-md);
+  line-height: 1.6;
+  color: var(--text-2);
 }
 .xline-zh {
   margin-top: 2px;
