@@ -1,8 +1,8 @@
 [
   {
     "id": "easy-hello",
-    "title": "🌱 簡單：打招呼・認識彼此",
-    "tip": "這幾組都是課程複習裡的原句，短、好念，適合先暖身。",
+    "title": "🌱 Easy · Greetings & getting to know each other",
+    "tip": "These come straight from my French classes: short and easy, good for warming up.",
     "items": [
       {
         "fr": "Comment ça va ?",
@@ -78,7 +78,7 @@
   },
   {
     "id": "easy-likes",
-    "title": "🌱 簡單：喜歡・不喜歡",
+    "title": "🌱 Easy · Likes & dislikes",
     "items": [
       {
         "fr": "Qu'est-ce que tu aimes ?",
@@ -168,7 +168,7 @@
   },
   {
     "id": "easy-time",
-    "title": "🌱 簡單：時間・天氣",
+    "title": "🌱 Easy · Time & weather",
     "items": [
       {
         "fr": "Quel jour on est aujourd'hui ?",
@@ -251,7 +251,7 @@
   },
   {
     "id": "easy-past",
-    "title": "🌱 簡單：做了什麼・要去哪",
+    "title": "🌱 Easy · What I did & where I'm going",
     "items": [
       {
         "fr": "Qu'est-ce que tu as fait hier ?",
@@ -320,7 +320,7 @@
   },
   {
     "id": "easy-chat",
-    "title": "🌱 簡單：聊天時的短回應",
+    "title": "🌱 Easy · Short replies",
     "items": [
       {
         "fr": "Je ne comprends pas.",
@@ -396,8 +396,8 @@
   },
   {
     "id": "intro",
-    "title": "👋 開場・自我介紹",
-    "tip": "第一次見面用 tu 就可以，語言交換通常都很輕鬆。",
+    "title": "👋 Introductions",
+    "tip": "We can use tu: a language exchange is relaxed.",
     "items": [
       {
         "fr": "Salut ! Enchanté, je m'appelle Erik.",
@@ -433,8 +433,8 @@
   },
   {
     "id": "exchange",
-    "title": "🗣️ 語言交換好用句",
-    "tip": "明天請他念的時候，這組最常用到。",
+    "title": "🗣️ Language-exchange phrases",
+    "tip": "The phrases I'll use most when asking you to read things aloud.",
     "items": [
       {
         "fr": "Tu peux répéter, s'il te plaît ?",
@@ -481,8 +481,8 @@
   },
   {
     "id": "past",
-    "title": "⏪ 最近做了什麼（passé composé）",
-    "tip": "這幾句同時練 avoir 和 être 兩種助動詞，可以請他聽聽 -é 的結尾念得對不對。",
+    "title": "⏪ What I did recently (passé composé)",
+    "tip": "Mixes avoir and être; please listen to whether I pronounce the -é endings right.",
     "items": [
       {
         "fr": "Qu'est-ce que tu as fait ce week-end ?",
@@ -518,7 +518,7 @@
   },
   {
     "id": "daily",
-    "title": "☀️ 日常生活與喜好",
+    "title": "☀️ Daily life & likes",
     "items": [
       {
         "fr": "Je me lève à sept heures tous les jours.",
@@ -560,7 +560,7 @@
   },
   {
     "id": "plans",
-    "title": "⏩ 計畫與未來（aller + 原形）",
+    "title": "⏩ Plans (aller + infinitive)",
     "items": [
       {
         "fr": "Qu'est-ce que tu vas faire pendant les vacances ?",
@@ -590,7 +590,7 @@
   },
   {
     "id": "city",
-    "title": "🗺️ 城市・問路・序數",
+    "title": "🗺️ The city · directions · ordinal numbers",
     "items": [
       {
         "fr": "Excuse-moi, la station de métro, c'est loin d'ici ?",
@@ -620,8 +620,8 @@
   },
   {
     "id": "people",
-    "title": "👥 代名詞・所有格",
-    "tip": "lui / leur、moi / toi 這些短字最容易念得太快，可以請他放慢示範。",
+    "title": "👥 Pronouns & possessives",
+    "tip": "Short words like lui / leur and moi / toi are easy to say too fast: please say them slowly.",
     "items": [
       {
         "fr": "Ce livre, c'est le mien ou le tien ?",
@@ -657,7 +657,7 @@
   },
   {
     "id": "weather",
-    "title": "🌦️ 天氣・時間・收尾",
+    "title": "🌦️ Weather · time · goodbyes",
     "items": [
       {
         "fr": "Il fait froid aujourd'hui, il pleut depuis ce matin.",
