@@ -1,0 +1,96 @@
+[
+  {
+    "id": "intro",
+    "title": "👋 開場・自我介紹",
+    "tip": "第一次見面用 tu 就可以，語言交換通常都很輕鬆。",
+    "items": [
+      { "fr": "Salut ! Enchanté, je m'appelle Erik.", "zh": "嗨！很高興認識你，我叫 Erik。", "lesson": "self-intro-questions" },
+      { "fr": "Je suis taïwanais, je viens de Taipei.", "zh": "我是台灣人，我來自台北。", "lesson": "pays-nationalite" },
+      { "fr": "J'apprends le français depuis six mois.", "zh": "我學法文六個月了。", "lesson": "duree-prepositions" },
+      { "fr": "Ça fait longtemps que tu habites ici ?", "zh": "你住在這裡很久了嗎？", "lesson": "ca-fait-que" },
+      { "fr": "Qu'est-ce que tu fais dans la vie ?", "zh": "你是做什麼工作的？", "lesson": "professions" }
+    ]
+  },
+  {
+    "id": "exchange",
+    "title": "🗣️ 語言交換好用句",
+    "tip": "明天請他念的時候，這組最常用到。",
+    "items": [
+      { "fr": "Tu peux répéter, s'il te plaît ?", "zh": "你可以再說一次嗎？" },
+      { "fr": "Tu peux parler un peu plus lentement ?", "zh": "你可以說慢一點嗎？" },
+      { "fr": "Comment on dit « 謝謝 » en français ?", "zh": "「謝謝」法文怎麼說？" },
+      { "fr": "Comment ça se prononce ?", "zh": "這個怎麼念？" },
+      { "fr": "Qu'est-ce que ça veut dire ?", "zh": "這是什麼意思？" },
+      { "fr": "Est-ce que c'est correct, ma phrase ?", "zh": "我這句話對嗎？" },
+      { "fr": "N'hésite pas à me corriger !", "zh": "儘管糾正我，不用客氣！" },
+      { "fr": "Je n'ai pas compris, désolé.", "zh": "抱歉，我沒聽懂。", "lesson": "passe-compose-avoir" }
+    ]
+  },
+  {
+    "id": "past",
+    "title": "⏪ 最近做了什麼（passé composé）",
+    "tip": "這幾句同時練 avoir 和 être 兩種助動詞，可以請他聽聽 -é 的結尾念得對不對。",
+    "items": [
+      { "fr": "Qu'est-ce que tu as fait ce week-end ?", "zh": "你這個週末做了什麼？", "lesson": "passe-compose-avoir" },
+      { "fr": "Samedi, j'ai visité un musée avec des amis.", "zh": "星期六我和朋友去參觀了一間博物館。", "lesson": "passe-compose-avoir" },
+      { "fr": "Dimanche, je suis allé au marché.", "zh": "星期天我去了市場。", "lesson": "passe-compose-etre" },
+      { "fr": "Je suis arrivé en France il y a deux mois.", "zh": "我兩個月前到法國的。", "lesson": "pour-en-duree" },
+      { "fr": "Hier soir, je me suis couché très tard.", "zh": "我昨晚很晚才睡。", "lesson": "verbes-pronominaux" }
+    ]
+  },
+  {
+    "id": "daily",
+    "title": "☀️ 日常生活與喜好",
+    "items": [
+      { "fr": "Je me lève à sept heures tous les jours.", "zh": "我每天七點起床。", "lesson": "verbes-pronominaux" },
+      { "fr": "J'aime beaucoup la cuisine française, surtout le fromage.", "zh": "我很喜歡法國菜，尤其是起司。", "lesson": "aimer-gouts" },
+      { "fr": "Je préfère le thé au café.", "zh": "比起咖啡，我比較喜歡茶。", "lesson": "aimer-themes-ca-preferer" },
+      { "fr": "Le week-end, je fais du sport et je joue au badminton.", "zh": "週末我會運動，打羽毛球。", "lesson": "faire-jouer" },
+      { "fr": "Il me faut un café le matin !", "zh": "我早上一定要來杯咖啡！", "lesson": "falloir-plaire-pleuvoir" },
+      { "fr": "Paris me plaît beaucoup.", "zh": "我很喜歡巴黎。", "lesson": "falloir-plaire-pleuvoir" }
+    ]
+  },
+  {
+    "id": "plans",
+    "title": "⏩ 計畫與未來（aller + 原形）",
+    "items": [
+      { "fr": "Qu'est-ce que tu vas faire pendant les vacances ?", "zh": "你假期打算做什麼？", "lesson": "aller-pays-transport" },
+      { "fr": "Je vais rentrer à Taïwan dans trois semaines.", "zh": "我三週後要回台灣。", "lesson": "duree-prepositions" },
+      { "fr": "Je vais à Lyon en train pour le week-end.", "zh": "我週末要搭火車去里昂。", "lesson": "aller-pays-transport" },
+      { "fr": "Tu es déjà allé en Asie ?", "zh": "你去過亞洲嗎？", "lesson": "passe-compose-etre" }
+    ]
+  },
+  {
+    "id": "city",
+    "title": "🗺️ 城市・問路・序數",
+    "items": [
+      { "fr": "Excuse-moi, la station de métro, c'est loin d'ici ?", "zh": "不好意思，地鐵站離這裡遠嗎？", "lesson": "les-directions" },
+      { "fr": "Tu vas tout droit jusqu'au feu, puis tu tournes à gauche.", "zh": "你直走到紅綠燈，然後左轉。", "lesson": "demander-son-chemin" },
+      { "fr": "C'est la deuxième rue à droite.", "zh": "是右邊第二條路。", "lesson": "nombres-ordinaux" },
+      { "fr": "J'habite au cinquième étage, sans ascenseur !", "zh": "我住在五樓（法國算法），沒有電梯！", "lesson": "nombres-ordinaux" }
+    ]
+  },
+  {
+    "id": "people",
+    "title": "👥 代名詞・所有格",
+    "tip": "lui / leur、moi / toi 這些短字最容易念得太快，可以請他放慢示範。",
+    "items": [
+      { "fr": "Ce livre, c'est le mien ou le tien ?", "zh": "這本書是我的還是你的？", "lesson": "les-possessifs" },
+      { "fr": "Ma sœur habite à Taipei avec ses enfants.", "zh": "我姊姊和她的孩子住在台北。", "lesson": "les-possessifs" },
+      { "fr": "Je téléphone à mes parents le dimanche. Je leur parle en chinois.", "zh": "我星期天會打電話給爸媽，用中文跟他們講話。", "lesson": "pronoms-coi" },
+      { "fr": "Moi, je suis d'accord. Et toi ?", "zh": "我是同意的。那你呢？", "lesson": "pronoms-toniques" },
+      { "fr": "Tu préfères ce café-ci ou celui-là ?", "zh": "你比較喜歡這家咖啡店還是那家？", "lesson": "pronoms-demonstratifs" }
+    ]
+  },
+  {
+    "id": "weather",
+    "title": "🌦️ 天氣・時間・收尾",
+    "items": [
+      { "fr": "Il fait froid aujourd'hui, il pleut depuis ce matin.", "zh": "今天好冷，從早上就一直下雨。", "lesson": "la-meteo-saisons" },
+      { "fr": "À Taïwan, il fait chaud et humide en été.", "zh": "台灣夏天又熱又濕。", "lesson": "la-meteo-saisons" },
+      { "fr": "Il est quelle heure ? Je dois partir à six heures et demie.", "zh": "現在幾點？我六點半得走。", "lesson": "le-temps-heure" },
+      { "fr": "Merci beaucoup, c'était super sympa !", "zh": "非常謝謝，今天很愉快！" },
+      { "fr": "On se revoit la semaine prochaine ?", "zh": "我們下週再見面好嗎？", "lesson": "verbes-pronominaux" }
+    ]
+  }
+]

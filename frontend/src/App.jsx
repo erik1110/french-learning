@@ -22,6 +22,7 @@ import GameView from './views/Game'
 import SpeakingView from './views/Speaking'
 import SearchView from './views/Search'
 import SentencesView from './views/Sentences'
+import ExchangeView from './views/Exchange'
 /* --------------------------------- shell ---------------------------------- */
 
 export default function App() {
@@ -180,6 +181,7 @@ export default function App() {
           {route.tab === 'quiz' && <QuizView cards={cards} route={route} />}
           {route.tab === 'bank' && <BankView cards={cards} reload={reload} />}
           {route.tab === 'sentences' && <SentencesView />}
+          {route.tab === 'exchange' && <ExchangeView />}
           {route.tab === 'units' && <UnitsView route={route} />}
           {route.tab === 'grammar' && <GrammarView route={route} />}
           {route.tab === 'verbs' && <VerbsView route={route} />}

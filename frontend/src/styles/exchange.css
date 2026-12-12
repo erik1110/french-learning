@@ -1,0 +1,122 @@
+/* 語言交換 page: sentence rows with a tick box and notes, no audio. */
+
+.xprogress {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+  max-width: 360px;
+  font-size: var(--fs-sm);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.xprogress .progress-track { flex: 1; }
+
+.xgroup { margin-bottom: var(--sp-5); }
+.xgroup-title {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--text);
+}
+.xgroup-tip {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+.xline {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.xline:hover { border-color: var(--brand); }
+.xline.done { background: var(--success-soft); border-color: color-mix(in srgb, var(--success) 35%, transparent); }
+
+.xline-main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: 10px var(--sp-3);
+}
+.xline-main .sline-n { margin-top: 8px; }
+
+.xline-check {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin-top: 3px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--border-strong);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.xline-check:hover { border-color: var(--success); }
+.xline-check.on { background: var(--success); border-color: var(--success); }
+.xline-check:focus-visible { outline: none; box-shadow: var(--ring); }
+
+.xline-text { flex: 1; min-width: 0; }
+.xline-fr {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text);
+}
+.xline-zh {
+  margin-top: 2px;
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+  color: var(--muted);
+}
+.xline-hidden {
+  padding: 6px 12px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+.xline-lesson {
+  margin-top: 4px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--brand);
+  font-size: var(--fs-xs);
+  cursor: pointer;
+}
+.xline-lesson:hover { text-decoration: underline; }
+.xline-note {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: var(--r-sm);
+  background: var(--warn-soft);
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  white-space: pre-wrap;
+}
+.xline-input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--brand);
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-sm);
+  resize: vertical;
+}
+
+.xline-tools {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}

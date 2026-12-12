@@ -7,6 +7,7 @@ export const NAV = [
       { tab: 'home', path: '/home', icon: '🏠', label: '首頁' },
       { tab: 'course', path: '/course', icon: '🗺️', label: '學習路徑' },
       { tab: 'lessons', path: '/lessons', icon: '📅', label: '課程複習' },
+      { tab: 'exchange', path: '/exchange', icon: '🤝', label: '語言交換' },
     ],
   },
   {

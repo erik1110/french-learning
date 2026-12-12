@@ -8,7 +8,7 @@
 //   #/lessons             #/lessons/etre
 //   #/cards?level=A1&tag=動物&q=chat&filter=bank
 //   #/review?scope=bank   #/quiz?mode=fr-zh&scope=A1
-//   #/bank
+//   #/bank                #/exchange
 //   #/units/numbers       #/grammar/A1/3       #/verbs/aller
 //   #/dialogues/12        #/search?q=國籍
 //   #/game                #/game/cafe-bonjour
