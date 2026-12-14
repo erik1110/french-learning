@@ -17830,8 +17830,8 @@
         "visual": "chemin-actions"
       },
       {
-        "heading": "④ 看地圖指路：怎麼去市政府？",
-        "note": "課本練習 2：把七個句子照路線排好。地圖上的圓圈編號就是步驟，點圖上的法文可以聽發音。",
+        "heading": "④ 看地圖指路：怎麼去市政府？（正確順序）",
+        "note": "課本練習 2：把七個句子照路線排好。下面就是老師藍字的正確順序，地圖上的圓圈編號就是步驟。最後一句把七步連起來，可以整段聽一次。",
         "items": [
           {
             "fr": "Vous longez la rivière.",
@@ -17860,6 +17860,10 @@
           {
             "fr": "À gauche, sur le trottoir de droite, vous avez la mairie.",
             "zh": "⑦ 左轉，市政府就在右側的人行道上。"
+          },
+          {
+            "fr": "Vous longez la rivière, vous traversez le pont et vous allez tout droit jusqu'au carrefour. Vous descendez l'avenue. Au bout, vous tournez à gauche, puis vous prenez la deuxième à droite. À gauche, sur le trottoir de droite, vous avez la mairie.",
+            "zh": "整段連起來：沿著河走、過橋、直走到十字路口；沿大道往下，走到底左轉，再走右邊第二條路，左轉後市政府就在右側人行道。"
           }
         ],
         "visual": "itineraire-mairie"
@@ -18233,48 +18237,52 @@
         "visual": "ordinaux-regle"
       },
       {
-        "heading": "② 1ᵉʳ～10ᵉ",
-        "note": "縮寫：1ᵉʳ＝premier、1ʳᵉ＝première，其他都是數字加 ᵉ（2ᵉ、3ᵉ）。deuxième、sixième、dixième 的 x 唸 [z]；septième 的 p 不唸；second 的 c 唸 [g]。",
+        "heading": "② 1ᵉʳ～10ᵉ 怎麼念",
+        "note": "全部的 -ième 都唸 [jɛm]（像「葉姆」，重音在最後）。★ deuxième、sixième、dixième 的 x 唸 [z]；septième 的 p 不唸；cinquième 的 qu 唸 [k]；neuvième 的 f 變 v 也唸 [v]；second 的 c 唸 [g]。縮寫：1ᵉʳ＝premier、1ʳᵉ＝première，其他是數字加 ᵉ。",
         "items": [
           {
             "fr": "premier, première",
-            "zh": "第一（1ᵉʳ／1ʳᵉ）"
+            "zh": "第一 [pʁəmje]／[pʁəmjɛʁ]：陽性尾音像「耶」，陰性多一個 r"
           },
           {
-            "fr": "deuxième, second",
-            "zh": "第二（只有兩個時傳統上用 second）"
+            "fr": "deuxième",
+            "zh": "第二 [døzjɛm]：x 唸 [z]"
+          },
+          {
+            "fr": "second, seconde",
+            "zh": "第二 [səgɔ̃]／[səgɔ̃d]：c 唸 [g]（只有兩個時傳統上用 second）"
           },
           {
             "fr": "troisième",
-            "zh": "第三"
+            "zh": "第三 [tʁwazjɛm]：s 在母音之間唸 [z]"
           },
           {
             "fr": "quatrième",
-            "zh": "第四"
+            "zh": "第四 [katʁijɛm]：tr 後面多一個「i」的音"
           },
           {
             "fr": "cinquième",
-            "zh": "第五"
+            "zh": "第五 [sɛ̃kjɛm]：qu 唸 [k]，鼻音 cin"
           },
           {
             "fr": "sixième",
-            "zh": "第六"
+            "zh": "第六 [sizjɛm]：x 唸 [z]"
           },
           {
             "fr": "septième",
-            "zh": "第七"
+            "zh": "第七 [sɛtjɛm]：★ p 不唸"
           },
           {
             "fr": "huitième",
-            "zh": "第八"
+            "zh": "第八 [ɥitjɛm]：t 要唸"
           },
           {
             "fr": "neuvième",
-            "zh": "第九"
+            "zh": "第九 [nœvjɛm]：f 變 v，唸 [v]"
           },
           {
             "fr": "dixième",
-            "zh": "第十"
+            "zh": "第十 [dizjɛm]：x 唸 [z]"
           }
         ]
       },
